@@ -1,0 +1,439 @@
+{
+ "image": "rosie_b1128_hook.jpg",
+ "cx": 0.0,
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pill": "SEASON 1  •  BONUS",
+ "accent": [
+  214,
+  58,
+  58
+ ],
+ "hook": [
+  "Onion test. 6 AM.",
+  "No crying.",
+  "Onion #1: sobbing."
+ ],
+ "hook_emoji": "🧅",
+ "name_line": "Saturday.",
+ "sub_line": "Bonus  •  19 days to the cook-off",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Julian",
+  "msg": "dee's onion test? sharpen ur knife.",
+  "emoji": "",
+  "color": [
+   90,
+   150,
+   240
+  ]
+ },
+ "notif_line": 2,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "👕",
+   "New fit"
+  ],
+  [
+   "🪒",
+   "Fix the eyebrows"
+  ],
+  [
+   "💬",
+   "Reply to Maya"
+  ],
+  [
+   "🏋️",
+   "Gym, day 3"
+  ],
+  [
+   "😁",
+   "Fix the smile"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Tomorrow at six, a cook-off judge watches her dice an onion. No crying."
+   ],
+   [
+    0.1,
+    "Practice onion number one. She was sobbing by the second cut."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Dee: six A M. Dice an onion in front of me. No crying."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Onion two. Pink ski goggles. Chef Marco asked who died."
+   ],
+   [
+    0.1,
+    "Onion three. Sharp knife. Slow cuts. Dry eyes."
+   ],
+   [
+    0.1,
+    "Then Julian texted. Dee's onion test? Sharpen your knife. She told no one."
+   ],
+   [
+    0.1,
+    "Marco: How does Julian know about Dee? In the dish pit, a phone lit up."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Study food science on IntelliStudy, or confront the dishwasher? What should Rosie do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "19",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "SKILL",
+    "value": "78%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "BUZZ",
+    "value": "35/100",
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "dee",
+   "onion",
+   "crying",
+   "sobbing",
+   "goggles",
+   "marco",
+   "sharp",
+   "knife",
+   "slow",
+   "julian",
+   "dish",
+   "pit",
+   "six"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 3.0,
+   "kind": "calendar",
+   "text": "19",
+   "label": "COOK-OFF IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "-900 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 600,
+   "angle": -5,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.6
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "THE JUDGE. AT 6 AM.",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 62,
+   "hold": 1.8,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "WHO DIED?",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.4,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "THE TRICK: SHARP KNIFE, SLOW CUTS",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 760,
+   "angle": -3,
+   "size": 52,
+   "hold": 2.4,
+   "delay": 0.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "(CORNELL STUDY, 2025)",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 880,
+   "angle": -3,
+   "size": 40,
+   "hold": 2.0,
+   "delay": 1.0,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "HOW DOES JULIAN KNOW? (x4)",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 60,
+   "hold": 1.6,
+   "delay": 0.8
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 1170,
+   "angle": -2,
+   "size": 56,
+   "hold": 3.0,
+   "delay": 0.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO CRIES AT ONIONS",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 42,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "THE ONION TEST"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Dee",
+  "sub": "cook-off judge, 12 yrs",
+  "msgs": [
+   [
+    "them",
+    "tomorrow. 6am."
+   ],
+   [
+    "them",
+    "dice an onion in front of me."
+   ],
+   [
+    "them",
+    "no crying."
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "HER MOVE?",
+  "hint": "INTELLISTUDY  or  CONFRONT HIM"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "rosie_b1128_phone.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "rosie_b1128_goggles.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "rosie_b1128_knife.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "rosie_b1128_julian.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "rosie_b1128_pit.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "rosie_b1128_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "rosie_b1128_goggles.jpg"
+}

@@ -1,0 +1,430 @@
+{
+ "image": "malik_b1128_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "pill": "SEASON 1  •  BONUS",
+ "accent": [
+  232,
+  120,
+  30
+ ],
+ "hook": [
+  "Left hand only.",
+  "All day.",
+  "Cereal: floor."
+ ],
+ "hook_emoji": "🥣",
+ "name_line": "Saturday.",
+ "sub_line": "Bonus  •  6 days to the tourney",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Dez",
+  "msg": "film's still up",
+  "emoji": "",
+  "color": [
+   235,
+   80,
+   95
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "👕",
+   "New fit"
+  ],
+  [
+   "🪒",
+   "Fix the eyebrows"
+  ],
+  [
+   "💬",
+   "Reply to Maya"
+  ],
+  [
+   "🏋️",
+   "Gym, day 3"
+  ],
+  [
+   "😁",
+   "Fix the smile"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Saturday. His coach said: left hand only. All day."
+   ],
+   [
+    0.1,
+    "Breakfast. The cereal went on the table. Then the floor."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Coach Reyes texted. Left hand only. That includes your phone."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Toothbrush. Left hand. Straight into the gums."
+   ],
+   [
+    0.1,
+    "The park. First left-handed layup. It went in. That's one."
+   ],
+   [
+    0.1,
+    "Then he texted Tyler, left-handed. You're going down. It went to Jada."
+   ],
+   [
+    0.1,
+    "Jada: excuse me? Sunday still? And Dez: film's still up."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Study with Jada on Sunday, or scout Dez's film? What should Malik do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAY",
+    "value": "10/30",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "OVR",
+    "value": "76",
+    "color": [
+     255,
+     150,
+     60
+    ]
+   },
+   {
+    "label": "HYPE",
+    "value": "36/100",
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "left",
+   "hand",
+   "cereal",
+   "floor",
+   "toothbrush",
+   "gums",
+   "layup",
+   "one",
+   "tyler",
+   "jada",
+   "sunday",
+   "dez",
+   "film"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "6",
+   "label": "TOURNEY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "*CRUNCH*",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 0.4
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "EVEN THE PHONE",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 64,
+   "hold": 1.8,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "-400 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 600,
+   "angle": 5,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.3
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "THAT'S ONE...",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 600,
+   "angle": -3,
+   "size": 72,
+   "hold": 1.6,
+   "delay": 1.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "WRONG CHAT",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 600,
+   "angle": -5,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "-2,000 AURA",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 780,
+   "angle": 4,
+   "size": 80,
+   "hold": 1.6,
+   "delay": 2.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 1170,
+   "angle": -2,
+   "size": 56,
+   "hold": 3.0,
+   "delay": 0.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO TEXTS THE WRONG CHAT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 38,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "WRONG CHAT"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Coach Reyes",
+  "sub": "JV coach",
+  "msgs": [
+   [
+    "them",
+    "left hand only today. all day."
+   ],
+   [
+    "them",
+    "that includes ur phone."
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "STUDY W/ JADA  or  DEZ'S FILM"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "malik_b1128_phone.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "malik_b1128_teeth.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "malik_b1128_layup.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "malik_b1128_jada.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "malik_b1128_two.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "malik_b1128_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "malik_b1128_jada.jpg"
+}
