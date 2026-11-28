@@ -1,0 +1,389 @@
+{
+ "image": "theo_d11_hook.jpg",
+ "cx": -0.12,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "pill": "SEASON 1  •  DAYS 11-12 / 30",
+ "accent": [
+  214,
+  48,
+  64
+ ],
+ "hook": [
+  "He scrubbed off",
+  "the Sharpie brow.",
+  "It turned grey."
+ ],
+ "hook_emoji": "",
+ "name_line": "Days 11-12: The brow.",
+ "sub_line": "You voted  •  fix the brow",
+ "stats": [
+  [
+   "Hair",
+   7
+  ],
+  [
+   "Skin",
+   7
+  ],
+  [
+   "Style",
+   7
+  ],
+  [
+   "Fitness",
+   8
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "is that MY brow pencil",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 0,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "22 days.",
+   "Smile: fixed."
+  ],
+  "Top comment = tomorrow's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment 1 or 2"
+ ],
+ "options": [
+  [
+   "🤵",
+   "Tell Maya who the suit is for"
+  ],
+  [
+   "💈",
+   "Get a real haircut"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: fix the brow for real. He scrubbed off the Sharpie. It turned grey. A storm cloud."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Then Maya texted. So who is the suit for? Also, what is your eyebrow?"
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Fix one: Mom's brow pencil. The shade was called autumn blaze."
+   ],
+   [
+    0.1,
+    "Fix two: brow serum. Results in six weeks. The party is in eighteen days."
+   ],
+   [
+    0.1,
+    "Day twelve: a real brow tint. Both brows. Finally."
+   ],
+   [
+    0.1,
+    "Then Maya sat down two chairs over. Wait. Theo? Okay. Who is the suit for?"
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Tell Maya who the suit is for, or get a real haircut? What should Theo do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "19",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "78%",
+    "from": "74%",
+    "at": [
+     "s3",
+     2
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "94/100",
+    "from": "89/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1520,
+  "keywords": [
+   "mom's",
+   "pencil",
+   "autumn",
+   "blaze",
+   "serum",
+   "six",
+   "weeks",
+   "eighteen",
+   "tint",
+   "both",
+   "brows",
+   "maya",
+   "theo",
+   "suit"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "user": "ivannn_720",
+   "text": "Fix the eye brow for REAL!!!",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.2
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "19",
+   "label": "PARTY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "STORM CLOUD",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 1150,
+   "angle": -3,
+   "size": 80,
+   "hold": 1.6,
+   "delay": 3.6,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "-3,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.4
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "ORANGE",
+   "bg": [
+    217,
+    119,
+    43
+   ],
+   "y": 800,
+   "angle": -5,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.8
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "6 WEEKS??",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 800,
+   "angle": 4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.0
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "GLOW-UP +4%",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 800,
+   "angle": -3,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 0.8
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO DRAWS THEIR BROWS",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 38,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 12",
+  "STORM CLOUD"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Maya",
+  "sub": "the ex",
+  "msgs": [
+   [
+    "them",
+    "so who is the suit for"
+   ],
+   [
+    "them",
+    "also what is ur eyebrow"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "TELL MAYA  or  REAL HAIRCUT"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "theo_d11_chat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "theo_d11_orange.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "theo_d11_serum.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "theo_d11_fixed.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "theo_d11_maya.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "theo_d11_hook.jpg"
+  }
+ ],
+ "notif_y": 380,
+ "motion": true,
+ "cover_image": "theo_d11_hook.jpg"
+}

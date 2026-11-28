@@ -1,0 +1,405 @@
+{
+ "image": "malik_d11_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "pill": "SEASON 1  •  DAYS 11-12 / 30",
+ "accent": [
+  232,
+  120,
+  30
+ ],
+ "hook": [
+  "Study date.",
+  "With his ex.",
+  "Left hand only."
+ ],
+ "hook_emoji": "",
+ "name_line": "Days 11-12: Study with Jada.",
+ "sub_line": "Crowd's choice  •  study with Jada",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   9
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "chem test. MONDAY. no C no tourney",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 1,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🎟️",
+   "Ask Jada to the tourney"
+  ],
+  [
+   "🎥",
+   "Watch Dez's film tonight"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Nobody voted, so the crowd's choice: study with Jada. His ex. And Coach said left hand only."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Jada texted. Library, two p.m. Bring your notes. And your left hand. L O L."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Left-handed notes. Mole became M zero L three."
+   ],
+   [
+    0.1,
+    "Then Tyler texted. Is this a date? I'm at table three. Watching."
+   ],
+   [
+    0.1,
+    "Then Jada quizzed him. Five out of five. That's one... that's five."
+   ],
+   [
+    0.1,
+    "Then her phone lit up. Dez. You're studying with him?"
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Ask Jada to the tourney, or watch Dez's film tonight? What should Malik do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAY",
+    "value": "12/30",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "OVR",
+    "value": "78",
+    "from": "76",
+    "at": [
+     "s3",
+     2
+    ],
+    "color": [
+     255,
+     150,
+     60
+    ]
+   },
+   {
+    "label": "HYPE",
+    "value": "37/100",
+    "from": "36/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "jada",
+   "ex",
+   "left",
+   "hand",
+   "mole",
+   "zero",
+   "three",
+   "tyler",
+   "date",
+   "table",
+   "five",
+   "one",
+   "dez",
+   "phone"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "6",
+   "label": "TOURNEY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 470,
+   "angle": -2,
+   "size": 56,
+   "hold": 2.2,
+   "delay": 0.1,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "STUDY DATE??",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 72,
+   "hold": 1.8,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "-800 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 800,
+   "angle": 5,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "TABLE 3",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "THAT'S FIVE...",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 800,
+   "angle": -3,
+   "size": 80,
+   "hold": 1.6,
+   "delay": 1.8,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "DEZ??",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 800,
+   "angle": 4,
+   "size": 110,
+   "hold": 1.6,
+   "delay": 1.0
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO YOUR STUDY BUDDY",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 44,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 12",
+  "TABLE 3"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Jada",
+  "sub": "the ex",
+  "msgs": [
+   [
+    "them",
+    "library. 2pm. bring ur notes"
+   ],
+   [
+    "them",
+    "and ur LEFT hand lol"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "ASK JADA  or  DEZ'S FILM"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "malik_d11_jada.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "malik_d11_left.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "malik_d11_tyler.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "malik_d11_cards.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "malik_d11_dez.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "malik_d11_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "malik_d11_tyler.jpg"
+}

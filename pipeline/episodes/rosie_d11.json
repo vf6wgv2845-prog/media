@@ -1,0 +1,405 @@
+{
+ "image": "rosie_d11_hook.jpg",
+ "cx": 0.0,
+ "voice": "af_heart",
+ "speed": 1.1,
+ "pill": "DAY 11 / 30",
+ "accent": [
+  214,
+  64,
+  46
+ ],
+ "hook": [
+  "The leak was",
+  "the dishwasher.",
+  "He's Julian's brother."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 11: The dishwasher.",
+ "sub_line": "Crowd's choice  •  confront him",
+ "stats": [
+  [
+   "Knife skills",
+   6
+  ],
+  [
+   "Flavor",
+   9
+  ],
+  [
+   "Plating",
+   8
+  ],
+  [
+   "Speed",
+   8
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Chef Marco",
+  "msg": "who is crying in my dish pit",
+  "emoji": "",
+  "color": [
+   214,
+   64,
+   46
+  ]
+ },
+ "notif_line": 2,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "22 days.",
+   "Skill 74%."
+  ],
+  "Top comment = tonight's dish.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🍜",
+   "Make the ramen for real"
+  ],
+  [
+   "🕵️",
+   "Feed Julian more fake tips"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Nobody voted, so the crowd's choice: confront the dishwasher. Julian's little brother. The leak."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Julian texted first. Heard you're confronting my brother. Be nice. He's sixteen."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "She said hi. Milo started sobbing."
+   ],
+   [
+    0.1,
+    "Julian pays him five dollars per tip. Every tip."
+   ],
+   [
+    0.1,
+    "So she made him a grilled cheese. Counter-offer. Now he works for her."
+   ],
+   [
+    0.1,
+    "Milo's first fake tip: she's making ramen. Julian: ramen?? Milo, answer me."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Make the ramen for real, or feed Julian more fake tips? What should Rosie do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "20",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "SKILL",
+    "value": "80%",
+    "from": "78%",
+    "at": [
+     "s3",
+     2
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "BUZZ",
+    "value": "51/100",
+    "from": "35/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "dishwasher",
+   "julian's",
+   "brother",
+   "leak",
+   "milo",
+   "sobbing",
+   "five",
+   "dollars",
+   "tip",
+   "grilled",
+   "cheese",
+   "counter-offer",
+   "ramen",
+   "julian"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "20",
+   "label": "COOK-OFF IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 470,
+   "angle": -2,
+   "size": 56,
+   "hold": 2.2,
+   "delay": 0.1,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "HE'S 16",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 80,
+   "hold": 1.8,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "*SOBBING*",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 800,
+   "angle": 5,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 0.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "$5 PER TIP",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 1.0
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "THE TRICK: BUTTER THE OUTSIDE, LOW HEAT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 960,
+   "angle": -3,
+   "size": 44,
+   "hold": 2.2,
+   "delay": 1.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "DOUBLE AGENT",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 800,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.6,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO SPILLS EVERYTHING",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 38,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 11",
+  "HE CRIED"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Julian",
+  "sub": "the ex · the favorite",
+  "msgs": [
+   [
+    "them",
+    "heard ur \"confronting\" my brother"
+   ],
+   [
+    "them",
+    "be nice. he's 16"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "RAMEN  or  MORE FAKE TIPS"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "rosie_d11_julian.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "rosie_d11_cry.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "rosie_d11_five.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "rosie_d11_cheese.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "rosie_d11_ramen.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "rosie_d11_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "rosie_d11_cry.jpg"
+}

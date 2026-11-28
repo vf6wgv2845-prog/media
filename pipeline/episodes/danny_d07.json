@@ -1,0 +1,428 @@
+{
+ "image": "danny_d07_hook.jpg",
+ "cx": -0.12,
+ "voice": "am_adam",
+ "speed": 1.1,
+ "pill": "DAY 7 / 30",
+ "accent": [
+  90,
+  150,
+  240
+ ],
+ "hook": [
+  "Bar tab: $1,140.",
+  "Danny has $11.",
+  "Side hustle time."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 7: Side hustle.",
+ "sub_line": "You voted  •  side hustle",
+ "stats": [
+  [
+   "Body",
+   5
+  ],
+  [
+   "Money",
+   6
+  ],
+  [
+   "Style",
+   3
+  ],
+  [
+   "Lies",
+   8
+  ],
+  [
+   "Confidence",
+   8
+  ]
+ ],
+ "notif": {
+  "from": "Reunion group chat",
+  "msg": "brock: push-ups tomorrow. bring cash",
+  "emoji": "",
+  "color": [
+   90,
+   150,
+   240
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "27 days.",
+   "Lies true: 0.75/3."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "📚",
+   "Study business on IntelliStudy"
+  ],
+  [
+   "💪",
+   "Ask Tara to coach his push-ups"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: side hustle. The reunion bar tab is eleven forty. Danny has eleven dollars."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Brock texted. Heard you sell cocoa now. See you tomorrow. One hundred."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Hustle one: dog walking. Six dogs. One Danny. One fountain."
+   ],
+   [
+    0.1,
+    "Hustle two: hot cocoa, three dollars, outside Brock's gym. Brock bought one."
+   ],
+   [
+    0.1,
+    "Then left a review. One star. Hot. Rude. Would come back."
+   ],
+   [
+    0.1,
+    "Then Tara ordered thirty cocoas for her run club. Is this a date, or a business?"
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Study business on IntelliStudy, or ask Tara to coach his push-ups? What should Danny do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "24",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "MONEY",
+    "value": "6/10",
+    "from": "5/10",
+    "at": [
+     "s3",
+     3
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "from": "90/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "eleven",
+   "forty",
+   "dollars",
+   "dog",
+   "six",
+   "fountain",
+   "cocoa",
+   "three",
+   "brock",
+   "review",
+   "one",
+   "star",
+   "rude",
+   "tara",
+   "thirty",
+   "date",
+   "business"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "user": "daniel_o0112",
+   "text": "Skip the date and continue to work on himself",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "delay": 0.2,
+   "user": "h.nguy3n07",
+   "text": "he could do 89",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.0
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "24",
+   "label": "REUNION IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "PUSH-UPS: TOMORROW",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 64,
+   "hold": 1.8,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "SPLASH",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 600,
+   "angle": 5,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "+$3",
+   "bg": [
+    120,
+    225,
+    120
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "1 STAR",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "+$90",
+   "bg": [
+    120,
+    225,
+    120
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "STILL OWES $1,039",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 950,
+   "angle": 3,
+   "size": 64,
+   "hold": 1.6,
+   "delay": 2.4
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO YOUR BROKE FRIEND",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 44,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 7",
+  "ONE STAR"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Brock",
+  "sub": "the bully",
+  "msgs": [
+   [
+    "them",
+    "heard u sell cocoa now"
+   ],
+   [
+    "them",
+    "see u tomorrow. 100."
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "INTELLISTUDY  or  TARA COACHES"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "danny_d07_brock.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "danny_d07_dogs.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "danny_d07_cocoa.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "danny_d07_review.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "danny_d07_tara.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "danny_d07_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "danny_d07_review.jpg"
+}
