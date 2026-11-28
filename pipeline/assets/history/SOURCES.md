@@ -38,3 +38,7 @@ Note: images.metmuseum.org and Wikimedia are blocked/rate-limited from the cloud
 - whistler_policeman_1855.jpg: James McNeill Whistler, Policeman and Citizen, 1854/55 (AIC 50743, public domain) [a drawing, not a Philadelphia officer]
 - pennell_chestnut_st_philadelphia_1884.jpg: Joseph Pennell, Below Chestnut Street Bridge, Philadelphia, 1884 (AIC 104117, public domain) [downloaded, not used]
 - callot_football_1622.jpg reused [a 1622 Florence football game, shown as art, not Army-Navy]
+## E8 The Pig War (Nov 28)
+- daubigny_pig_orchard_1860.jpg: Charles-François Daubigny, Pig in an Orchard, c. 1860 (AIC 43354, public domain)
+- vandevelde_two_frigates.jpg: attributed to Willem van de Velde II, Two Frigates Under Full Sail, n.d. (AIC 84012, public domain)
+- jacque_herd_of_pigs_1850.jpg: Charles Émile Jacque, Herd of Pigs, 1850 (AIC 45668, public domain)
