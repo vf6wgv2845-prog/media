@@ -5,7 +5,7 @@
    "ig_account": "17841469930455212",
    "profile": {
     "name": "Theo's 30-Day Glow Up",
-    "bio": "30 days until he sees his ex at the Christmas party \ud83c\udf84\nYou vote 1 fix a day in the comments \ud83d\uddf3\ufe0f\nNew episode daily \u00b7 Start at Day 1 \ud83d\udccc",
+    "bio": "30 days until he sees his ex at the Christmas party 🎄\nYou vote 1 fix a day in the comments 🗳️\nNew episode daily · Start at Day 1 📌",
     "note": "Boris sets these in the app (Windsor can't edit profiles)."
    }
   },
@@ -13,8 +13,8 @@
    "handle": "thes.portsdesk",
    "ig_account": "17841421046278483",
    "profile": {
-    "name": "Malik Rowe \u00b7 Road to the NBA",
-    "bio": "Cut from varsity. Now YOU run his career \ud83c\udfc0\nComment to vote his next move\nJV \u2192 varsity \u2192 college \u2192 the league \u00b7 Day 1 \ud83d\udccc",
+    "name": "Malik Rowe · Road to the NBA",
+    "bio": "Cut from varsity. Now YOU run his career 🏀\nComment to vote his next move\nJV → varsity → college → the league · Day 1 📌",
     "note": "Boris sets these in the app (Windsor can't edit profiles)."
    }
   },
@@ -22,8 +22,8 @@
    "handle": "whatfordinnerfr",
    "ig_account": "17841466134167305",
    "profile": {
-    "name": "Rosie \u00b7 30 Days to Cook-off",
-    "bio": "19-year-old line cook vs the city cook-off \ud83c\udfc6\nYou pick what she cooks \ud83d\uddf3\ufe0f\nReal recipe in every post \ud83d\udcd6 \u00b7 Day 1 \ud83d\udccc",
+    "name": "Rosie · 30 Days to Cook-off",
+    "bio": "19-year-old line cook vs the city cook-off 🏆\nYou pick what she cooks 🗳️\nReal recipe in every post 📖 · Day 1 📌",
     "note": "Boris sets these in the app (Windsor can't edit profiles)."
    }
   },
@@ -31,8 +31,8 @@
    "handle": "thetrashhorde",
    "ig_account": "17841451573084295",
    "profile": {
-    "name": "The Trash Horde \u00b7 Litter Game",
-    "bio": "Pick up litter IRL = damage the zombie horde \ud83e\udddf\n1 piece = 1 dmg \u00b7 1 lb = 10 dmg\nComment your haul + city \ud83d\udc47 Gloves on \ud83e\udde4",
+    "name": "The Trash Horde · Litter Game",
+    "bio": "Pick up litter IRL = damage the zombie horde 🧟\n1 piece = 1 dmg · 1 lb = 10 dmg\nComment your haul + city 👇 Gloves on 🧤",
     "note": "Boris sets these in the app (Windsor can't edit profiles)."
    }
   },
@@ -40,8 +40,8 @@
    "handle": "30da.ystothewedding",
    "ig_account": "17841442735015958",
    "profile": {
-    "name": "Jess \u00b7 30 Days to the Wedding",
-    "bio": "Her ex is the best man at her sister's wedding \ud83d\udc8d\nYou vote 1 glow-up fix a day \ud83d\uddf3\ufe0f\nNew episode daily \u00b7 Day 1 \ud83d\udccc",
+    "name": "Jess · 30 Days to the Wedding",
+    "bio": "Her ex is the best man at her sister's wedding 💍\nYou vote 1 glow-up fix a day 🗳️\nNew episode daily · Day 1 📌",
     "note": "Boris sets these in the app (Windsor can't edit profiles)."
    }
   },
@@ -49,8 +49,8 @@
    "handle": "30daystothereunion",
    "ig_account": "17841464934053013",
    "profile": {
-    "name": "Danny \u00b7 30 Days to Reunion",
-    "bio": "10-year reunion in 30 days. His bully RSVP'd yes \ud83d\ude2c\nYou vote 1 fix a day \ud83d\uddf3\ufe0f\nNew episode daily \u00b7 Day 1 \ud83d\udccc",
+    "name": "Danny · 30 Days to Reunion",
+    "bio": "10-year reunion in 30 days. His bully RSVP'd yes 😬\nYou vote 1 fix a day 🗳️\nNew episode daily · Day 1 📌",
     "note": "Boris sets these in the app (Windsor can't edit profiles)."
    }
   },
@@ -59,7 +59,7 @@
    "ig_account": "17841455002578933",
    "profile": {
     "name": "That Really Happened",
-    "bio": "True stories from history you weren't taught \ud83d\udcdc\nFact-checked, sources in every caption\nComment which story we tell next \ud83d\udc47",
+    "bio": "True stories from history you weren't taught 📜\nFact-checked, sources in every caption\nComment which story we tell next 👇",
     "note": "Boris sets these in the app (Windsor can't edit profiles)."
    }
   },
@@ -2039,7 +2039,7 @@
   "Nov 21 evening (Boris asked to fix the ~7-11 s drop on Jess/Danny/Theo): stayers leave ~11 s. Causes: hook text not fully on screen until 3-4 s (engine bug, fixed), 4-5 s of admin voice lines after the hook (countdown + 'stay to the end'), the next line restating the hook, one static picture. Fixes in RUNBOOK 3c1: hook text in 0.8 s, line 2 = new joke, no repeats, 'beats' picture swaps every ~3 s, the chat beat at ~8-10 s, 20-24 s total. Priority accounts: Jess, Theo, Danny.",
   "Nov 22 AM extras: Horde still 0 comments after 8 Reels (~1,000 views total). Testing an even lower-barrier comment ask: 'comment I'M IN' (no cleanup, no city). Fact Reels keep the best Horde reach (fact #2 182 views, #1 115) vs battle 107-110 and challenge 135, so the morning slot stays a fact. Theo bonus: single moment + 3c1 rules (hook in 0.8 s, line 2 new joke, Mom chat at ~12 s) + open vote sv, 24 s.",
   "Nov 22 main run: toon accounts keep winning at ~20h: Jess D1 1,594 views / 3 shares / 4 saves / 4 real comments (best post on any account ever), Danny D1 799 views / 12.1 s avg watch (best avg watch). Theo Sunday bonus 747 views in 5 h (best Theo reach) after the 3c1 fixes. 3D Malik/Rosie stuck at ~120 views, 0 comments, 50%+ skip. Applied to every episode today: 3c1 hook (text in 0.8 s, line 2 = new joke), a chat with the ex/rival at ~10-13 s, toon beats every ~3 s for Jess/Danny, 24-28 s.",
-  "Nov 22: comment cards stacked at y 760 covered the hook text; second card goes at y ~1650. Emoji inside chat/notif text render as boxes (\u2728, \ud83e\udd70, \ud83d\ude02): keep chat text emoji-free. Stickers at y 900 cover toon faces: use y ~1250.",
+  "Nov 22: comment cards stacked at y 760 covered the hook text; second card goes at y ~1650. Emoji inside chat/notif text render as boxes (✨, 🥰, 😂): keep chat text emoji-free. Stickers at y 900 cover toon faces: use y ~1250.",
   "Nov 22: History E1 got 5 views in 20 h (new account, 0 followers) but 13.2 s avg watch. E2 posted at 59 s; if it also stalls under 20 views, try a 25-30 s cut.",
   "Nov 22 midday extras: Horde still 0 comments after 10 Reels. Fact #5 ties the fact to the current boss (Butt Goblin = cigarette butts) so the fact and the game read as one story; compare its 24h reach vs facts #1-#4 (115-182 views). Weekend early main runs squeeze the extras slot: with the 2 h spacing rule only 1 midday Horde Reel fits, so the 5/day test is effectively 3-4/day on weekends.",
   "Nov 22 evening: Day 2 episodes of the toon pages fell well below their Day 1s at ~5 h (Jess 359 vs D1 1,624 at 24 h; Danny 135 vs 832) and Theo's morning bonus (820) beat his Day 6 (206) again. Single-moment Reels with one absurd beat keep out-reaching full episodes; Theo night check applies it (one gag chain: face-accept -> 23-week-old like -> Jake's 'formal' DM -> Maya typing). Windsor's comment cache can lag hours behind media_comments_count: query comments with a narrow date_from/date_to (today) and an account filter to get a fresh pull, and compare against media_comments_count before declaring no missed comments.",
@@ -2048,7 +2048,7 @@
   "Nov 23 PM (Boris live: 'whatever you need to make it go better, but it's doing great'): Jess is the model account (every Reel 1,400-1,700 views; 3 of top 4 posts). Keep her format unchanged; only fix her low comments with a 2-choice 'comment 1 or 2' ask + leading comment card by ~10 s; copy her mechanics (one-line premise, 3-4 looks per Reel, 2-choice ask) to Danny and Theo. RUNBOOK 5h.",
   "Nov 23 main run: applied RUNBOOK 5h to every story series (not only Jess): 2-choice 'comment 1 or 2' ask in voice + vote-screen title + caption line 1, leading real comment card in the first 2 s. Check tomorrow whether comments per 1,000 views rise vs Day 2s (Jess D2: 2 per 1,400; Danny D2: 4 per 139). Also: Jess's morning bonus (34.7% skip, 13.1 s avg) beats every evening episode on watch time again; single-moment Reels keep winning. History E3 is at 70% skip / 4.4 s after 5 h (E2: 48.7% / 10.8 s): the archival-photo opening may be losing people; compare at 24 h before changing.",
   "Nov 24 AM extras: morning bonuses beat their own evening episodes on watch time again on all three glow-up pages (Jess 13.0 s vs D3 11.9 s; Theo 9.8 vs 6.2; Danny 8.6 vs 6.7) and on skip rate. The 5h '1 or 2' ask got Theo's first fast vote replies (2 '2's within 6 h on D7) and 1 on Jess D3 at 1,383 views: still ~1 comment per 1,000 views on Jess, so the 2-day check in RUNBOOK 5h stays open. Applied today: leading real comment card at ~9 s (chat line 3) + again on the vote screen; props drawn into toon looks (toon.py 'extra' SVG) so the gag is visible, not only narrated. Contact-sheet catch: toon props at x>750 or y<600 get cropped by the cx -0.12 zoom; keep props within x 0-750, y 650-1500, and put stickers at y 560 when a prop sits at chest height.",
-  "Nov 24 midday extras: Malik, Rosie, History and Horde still have 0 comments ever on recent posts (Malik/Rosie Reels ~120-160 views each, flat for 4 days), so the 1-or-2 ask hasn't moved them yet; the toon pages' picture changes (3-4 looks) aren't possible for Malik/Rosie (one 3D image each) -> ask Boris in a live session for 3-4 new Malik/Rosie scene images in the same style. History E4 tests a well-known, funny story (Emu War) with a 'the emus won' hook vs E3's archival-disaster opening (60.6% skip): compare 24 h skip/avg watch. Glyph catch: emoji/arrow characters inside sticker text (e.g. '\u2b05', '\u23f1') render as empty boxes; keep sticker text plain ASCII.",
+  "Nov 24 midday extras: Malik, Rosie, History and Horde still have 0 comments ever on recent posts (Malik/Rosie Reels ~120-160 views each, flat for 4 days), so the 1-or-2 ask hasn't moved them yet; the toon pages' picture changes (3-4 looks) aren't possible for Malik/Rosie (one 3D image each) -> ask Boris in a live session for 3-4 new Malik/Rosie scene images in the same style. History E4 tests a well-known, funny story (Emu War) with a 'the emus won' hook vs E3's archival-disaster opening (60.6% skip): compare 24 h skip/avg watch. Glyph catch: emoji/arrow characters inside sticker text (e.g. '⬅', '⏱') render as empty boxes; keep sticker text plain ASCII.",
   "Nov 24 main run: Jess's 2-choice ask got 3 hair votes (2 commenters + 1 like) vs 1 on D2/D3 at similar views - still ~1-2 comments per 1,000 views, so RUNBOOK 5h's 2-day check is now due: next Jess episode also puts the cameo ask in the voice line ('want to be in it? comment the job you'd do'). Applied today: notification card moved off the face (new cfg 'notif_y', e.g. 1060-1080) on the 3D characters so the visual gag stays visible (Theo's missing eyebrow, Rosie's face); keep the default (top) on toons, where y~1080 covers the mouth. Theo got his first visible change in the cloud (OpenCV brow removal + drawn brow): compare D8 skip/avg watch vs D7 (54.8% / 6.2 s). History E4 (well-known funny story) beats E3 at 5 h (52.6% vs 58.8% skip, 8.5 vs 7.6 s): keep famous-but-weird stories.",
   "Nov 25 AM extras: Theo D8 (visible change: a missing eyebrow) and Danny D4 (concrete money hook '$12 became $3') each did ~2.3-2.4x their previous episode, and Jess's mop bonus hit 1,803 (record): a visible, specific prop/change on screen beats narrated change. Applied today: every bonus has a visible prop in the picture (Theo's Thanksgiving card frame, Jess's glued place cards, Danny's receipt + 1-star review sign) and leans on the Thanksgiving trend (Nov 26). Engine catches: cover_title lines over ~9 characters overflow the 1080 frame ('WEDNESDAY' did) -> keep cover line 1 <= 8 chars; toon props drawn near the frame edges or below y~1450 get cropped/darkened by the engine framing, keep props within x 200-880, y 1000-1450; captions default y 1500 covers props at chest height -> move captions to y ~1760 when the prop is there. make_cover can be re-run alone (Episode(...).load_timing(); build_layers(); build_extras(); make_cover()).",
   "Nov 25 (Boris live: niche research): our own 59 Reels show a hard gate: skip <= 40% AND avg watch >= 10 s -> 800-1,800 views (all 6 Jess Reels, Danny D1, Theo Sun bonus); everything else ~100-250 (avg 50% / 6.8 s). Platform write-ups agree watch time first, then DM sends per reach. Decisions (Boris): Jess protected + one-lever A/B tests on the morning bonus (T1 send prompt first); Malik + Rosie redrawn as toons; Theo stays 3D with drawn props; Trash Horde becomes a story (Wes, 30 days of litter duty) with real hauls still the only source of Horde damage. RUNBOOK 5i.",
@@ -2375,6 +2375,11 @@
     "file": "jess/d06.mp4",
     "day": 6,
     "note": "catch-up; sent 13:48 UTC. Nov 28 YouTube quota (2) used; rolling window frees ~13:49 UTC Nov 29."
+   },
+   {
+    "date": "2026-11-28",
+    "channel": "youtube 6b07924c8541f09ecba7f889",
+    "note": "evening cross-post run (23:42 UTC): skipped YouTube; rolling 24 h quota used by D5/D6 (13:47-13:48 UTC). Next: d07 (Days 7-8) in Nov 29 AM run, no earlier than 13:49 UTC."
    }
   ]
  },
@@ -2452,8 +2457,8 @@
   ],
   "note": "RUNBOOK 5q",
   "catchup": {
-   "jess_tiktok_next": "caught up through d06 + bonus_1128 (Nov 28 AM). d07 not built yet; next run: d07 once it's live on IG, then bonus_1129 etc.",
-   "jess_youtube_next": "d07 (D1-D6 up). Nov 28 quota used (D5, D6 at 13:47-13:48 UTC); next YouTube posts no earlier than 13:50 UTC Nov 29 (AM run 8:41 ET = 13:41 UTC may need to wait ~9 min).",
+   "jess_tiktok_next": "caught up through d07 (Days 7-8, Nov 28 PM). Next: bonus_1129 once live on IG, then d08 (next Day episode; file numbering follows episode files, d07 = Days 7-8).",
+   "jess_youtube_next": "d07 (Days 7-8; D1-D6 up). Nov 29 AM: post d07 no earlier than 13:49 UTC (rolling 24 h from D5/D6); 2nd slot that day: d08 if live, else nothing (bonuses wait until every Day is up).",
    "youtube_daily_limit": 2,
    "youtube_rule": "YouTube takes only 2 posts/day: post Day episodes only there (oldest unposted first, max 2 per day across both runs), skip bonuses until all Days are up. Nov 27 quota used (D3, D4, AM run); Nov 28 AM: post D5 + D6. Limit is a ROLLING 24 h window (Nov 28: post at 13:43 UTC failed because Nov 27's D3 went 13:43:40 UTC). In the AM run, wait until 24 h after the previous day's 1st YouTube post before posting.",
    "tiktok_bonus_backlog_skipped": [
@@ -2540,6 +2545,14 @@
    "file": "jess/bonus_1128.mp4",
    "day": "bonus 11-28",
    "note": "new (IG bonus this morning, T3 Grandma replied all); sent, tiktok.com/@jessweddingglowup/video/7713217255902825759"
+  },
+  {
+   "date": "2026-11-28",
+   "channel": "jessweddingglowup",
+   "buffer_post_id": "6b0b66ff5e276ead9fe27e64",
+   "file": "jess/d07.mp4",
+   "day": "7-8",
+   "note": "new (IG Days 7-8 time jump tonight, media 18062468099653302); sent 23:44 UTC, tiktok.com/@jessweddingglowup/video/7713371953049914637"
   }
  ],
  "autonomy_audit_nov26": {
