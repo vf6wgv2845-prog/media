@@ -377,3 +377,14 @@ Then message Boris: what posted on each account, the vote counts that decided ea
 - Never post photos of real people (athletes etc.) or fake AI photos of real people.
 - Never pretend AI food photos are real food someone cooked; note "AI image" in captions.
 - Never post the same episode twice. If a post fails, retry once, then report.
+
+## 5w-2026-11-29 Weekly review (first Sunday review; numbers in state.weekly_reviews[0])
+Median views Nov 23-29: Jess 1,517 · Danny 342 · Theo 181 · Malik 172 · Rosie 166 · History 150 · Horde 131. Every 1,000+ Reel cleared skip <= ~33% and avg watch >= ~11.5 s; breakouts outside Jess: Theo D9, Danny D5/D6, Malik Sat bonus + D11-12, Rosie D11. Changes for Nov 30 - Dec 6 (max 2 per page):
+- Jess: T5 review Mon AM, then T4 (loop ending) on the next bonus; Day episodes 35-40 s.
+- Theo: bonus hooks = a physical, countable fail on a new edited frame (PIL/warp like `assets/theo_haircut.jpg`), never a feeling line; keep asking Boris for new 3D images.
+- Danny: bonuses open on the Tara/Brock chat; time jump every other evening.
+- Malik: drama-first + one physical gag in every hook; IntelliStudy option ~Dec 1-2.
+- Rosie: Julian/Milo rivalry hooks, recipe in caption + one THE TRICK sticker; midday bonus stays.
+- Horde (Wes): hooks lead with Brooke/Cole + a physical gag; if the AM + midday Wes beats stay ~130 views through Wed, drop to one extra beat a day (5d).
+- History: Gus's first line = the most absurd object/number; watch for another <30-view post (Pig War got 26).
+Layout fixes learned tonight (non-Jess): calendar sticker at x230/y1480; s3 stickers at y 560-600 (y800 lands on faces after the push); comment cards before notif_line; hook lines <= ~17 chars.
