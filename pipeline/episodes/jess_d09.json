@@ -1,0 +1,475 @@
+{
+ "image": "jess_d09_hook.jpg",
+ "cx": -0.12,
+ "voice": "af_bella",
+ "speed": 1.18,
+ "pill": "DAY 9 / 30",
+ "accent": [
+  236,
+  110,
+  160
+ ],
+ "hook": [
+  "Dance lesson one.",
+  "Partner: Walter, 81.",
+  "She broke his shoe."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 9: Dance lessons.",
+ "sub_line": "You voted  •  dance with Walter",
+ "stats": [
+  [
+   "Hair",
+   6
+  ],
+  [
+   "Skin",
+   8
+  ],
+  [
+   "Style",
+   6
+  ],
+  [
+   "Fitness",
+   6
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Grandma",
+  "msg": "I'm bringing my lawn chair. I want to watch.",
+  "emoji": "",
+  "color": [
+   150,
+   110,
+   220
+  ]
+ },
+ "notif_line": 1,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "25 days.",
+   "Confidence: 8/10."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🥂",
+   "Brunch with Sienna (get the tea)"
+  ],
+  [
+   "💃",
+   "Practice the bridal dance with Ryan"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: dance lessons with Walter, eighty-one. Grandma's living room."
+   ],
+   [
+    0.1,
+    "Ten minutes in, she broke his shoe."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Then Ryan texted. Chloe sent the schedule. Bridal party dance. You and me."
+   ],
+   [
+    0.1,
+    "She sent: ha. Thirteenth time."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Attempt one: the waltz. She stepped on Walter's flat shoes. Fourteen times."
+   ],
+   [
+    0.1,
+    "Attempt two: Walter tried the dip. His back clicked. Then hers."
+   ],
+   [
+    0.1,
+    "Attempt three: Grandma took over. From a lawn chair. Count out loud, Jessica."
+   ],
+   [
+    0.1,
+    "End of the hour: one clean box step. Walter: now do it with the young man."
+   ],
+   [
+    0.1,
+    "Then Sienna texted. Ryan asked me to teach him. Two left feet."
+   ],
+   [
+    0.1,
+    "So both of them are practicing. For each other."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Brunch with Sienna, or practice the dance with Ryan?"
+   ],
+   [
+    0.1,
+    "Comment one or two."
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "22",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "70%",
+    "from": "68%",
+    "at": [
+     "s3",
+     3
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1500,
+  "keywords": [
+   "waltz",
+   "fourteen",
+   "walter's",
+   "dip",
+   "clicked",
+   "hers",
+   "grandma",
+   "lawn",
+   "chair",
+   "jessica",
+   "box",
+   "step",
+   "young",
+   "man",
+   "sienna",
+   "ryan",
+   "two",
+   "left",
+   "feet"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "mads.xoxo14",
+   "text": "dance lessons",
+   "likes": 0,
+   "y": 1450,
+   "hold": 2.2
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.5,
+   "user": "mysdeefyme",
+   "text": "Dance lessons",
+   "likes": 0,
+   "y": 1620,
+   "hold": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "delay": 0.3,
+   "user": "mysdeefyme",
+   "text": "Dance lessons",
+   "likes": 0,
+   "y": 1650,
+   "hold": 2.0
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "22",
+   "y": 1400,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "CRACK",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 520,
+   "angle": -5,
+   "size": 100,
+   "hold": 1.4,
+   "delay": 0.6
+  },
+  {
+   "scene": "sc",
+   "line": 1,
+   "text": "HA #13",
+   "bg": [
+    190,
+    195,
+    205
+   ],
+   "y": 1000,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.2,
+   "fg": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "STEPPED ON: 14",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 540,
+   "angle": 4,
+   "size": 76,
+   "hold": 1.4,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "-5,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 540,
+   "angle": -4,
+   "size": 84,
+   "hold": 1.4,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "1... 2... 3...",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 540,
+   "angle": 3,
+   "size": 84,
+   "hold": 1.4,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "GLOW-UP +2%",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 540,
+   "angle": -3,
+   "size": 84,
+   "hold": 1.4,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "TWO LEFT FEET",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 540,
+   "angle": 4,
+   "size": 80,
+   "hold": 1.4,
+   "delay": 1.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO CAN'T DANCE",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 44,
+   "hold": 2.6,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 9",
+  "STEP #14"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Ryan",
+  "sub": "the ex · best man",
+  "msgs": [
+   [
+    "them",
+    "chloe sent the schedule"
+   ],
+   [
+    "them",
+    "bridal party dance"
+   ],
+   [
+    "them",
+    "u and me"
+   ],
+   [
+    "me",
+    "ha"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "1 OR 2?",
+  "hint": "1 = BRUNCH   2 = DANCE W/ RYAN"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "jess_d09_chat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "jess_d09_steps.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "jess_d09_dip.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "jess_d09_grandma.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "jess_d09_box.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "jess_d09_sienna.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "jess_d09_hook.jpg"
+  }
+ ],
+ "notif_y": -600,
+ "cover_image": "jess_d09_hook.jpg"
+}

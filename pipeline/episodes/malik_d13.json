@@ -1,0 +1,398 @@
+{
+ "image": "malik_d13_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "pill": "SEASON 1  •  DAY 13 / 30",
+ "accent": [
+  232,
+  120,
+  30
+ ],
+ "hook": [
+  "He asked his ex",
+  "to the tourney.",
+  "Left hand only."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 13: Ask Jada.",
+ "sub_line": "You voted  •  ask Jada",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   9
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "chem test is TOMORROW. why are you in the gym",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 1,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🧪",
+   "Cram chem with Tyler tonight"
+  ],
+  [
+   "🎥",
+   "Watch Dez's film tonight"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: ask Jada to the tourney. Coach says left hand only. So he wrote her a note. Left-handed."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Jada texted. Did you write this with your foot? Come to your turkey?"
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Attempt two: Tyler's plan. Spell it in basketballs on the court. They ran out at T."
+   ],
+   [
+    0.1,
+    "Attempt three: he just asked. Out loud. In the library. The librarian shushed him."
+   ],
+   [
+    0.1,
+    "Jada said: okay. Front row. Ace your test first. Coach Reyes: that's one."
+   ],
+   [
+    0.1,
+    "Then her phone lit up. Dez. Saved you a seat. On our side."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Cram chem with Tyler tonight, or watch Dez's film? What should Malik do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAY",
+    "value": "13/30",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "OVR",
+    "value": "78",
+    "color": [
+     255,
+     150,
+     60
+    ]
+   },
+   {
+    "label": "HYPE",
+    "value": "85/100",
+    "from": "37/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "jada",
+   "tourney",
+   "left",
+   "note",
+   "tyler",
+   "basketballs",
+   "t",
+   "library",
+   "librarian",
+   "front",
+   "row",
+   "test",
+   "one",
+   "dez",
+   "seat",
+   "side"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "kennydaakidd",
+   "text": "Jada ig",
+   "likes": 1,
+   "y": 470,
+   "hold": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "delay": 0.3,
+   "user": "kennydaakidd",
+   "text": "Jada ig",
+   "likes": 1,
+   "y": 470,
+   "hold": 2.0
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "5",
+   "label": "TOURNEY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "TURKEY??",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 96,
+   "hold": 1.8,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "OUT OF BALLS",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 5,
+   "size": 84,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "SHHHHH",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.6,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "THAT'S ONE.",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 2.4
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "OUR SIDE??",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO ASKS IN PUBLIC",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 38,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 13",
+  "C0ME 2 MY T"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Jada",
+  "sub": "the ex",
+  "msgs": [
+   [
+    "them",
+    "did u write this w ur foot"
+   ],
+   [
+    "them",
+    "come to ur TURKEY??"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "CRAM W/ TYLER  or  DEZ'S FILM"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "malik_d13_jada.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "malik_d13_balls.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "malik_d13_shh.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "malik_d13_yes.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "malik_d13_dez.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "malik_d13_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "malik_d13_hook.jpg"
+}

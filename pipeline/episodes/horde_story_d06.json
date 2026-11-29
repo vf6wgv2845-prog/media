@@ -1,0 +1,421 @@
+{
+ "image": "wes_d06_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_fenrir",
+ "speed": 1.15,
+ "pill": "SEASON 1  •  DAY 6 / 30",
+ "accent": [
+  140,
+  255,
+  90
+ ],
+ "hook": [
+  "Why he threw it:",
+  "it was THEIR cup.",
+  "First date order."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 6: The truth.",
+ "sub_line": "Crowd's choice  •  tell Brooke why",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Ranger Cole",
+  "msg": "WES. IS SHE CRYING OR LAUGHING.",
+  "emoji": "",
+  "color": [
+   60,
+   110,
+   71
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🤝",
+   "Ask Cole for a truce"
+  ],
+  [
+   "🔦",
+   "Night patrol with Brooke"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Nobody voted, so the crowd's choice: tell Brooke why he threw the cup. It was their cup. Their first date order."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Brooke texted. Okay. Playground. Six P M. The truth this time."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "He rehearsed. Nine times. To the trash can."
+   ],
+   [
+    0.1,
+    "The truth: a red light. Her, in Cole's truck. Their lemonade in his hand. He panicked. He threw."
+   ],
+   [
+    0.1,
+    "Brooke: you threw our cup at my boyfriend?"
+   ],
+   [
+    0.1,
+    "Then Cole. Wes. Is she crying or laughing. Which one."
+   ],
+   [
+    0.1,
+    "Midnight: the Butt Goblin's deadline. Real hits from you: zero. He survived. The Wrapper Wraith is next."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Ask Cole for a truce, or night patrol with Brooke? What should Wes do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "24",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "PARK CLEAN",
+    "value": "12%",
+    "from": "9%",
+    "at": [
+     "s3",
+     1
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "HORDE HP",
+    "value": "2,200",
+    "from": "2,700",
+    "at": [
+     "s3",
+     4
+    ],
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "rehearsed",
+   "nine",
+   "trash",
+   "can",
+   "red",
+   "light",
+   "cole's",
+   "truck",
+   "lemonade",
+   "panicked",
+   "threw",
+   "our",
+   "cup",
+   "boyfriend",
+   "crying",
+   "laughing",
+   "butt",
+   "goblin",
+   "zero",
+   "wrapper",
+   "wraith"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "24",
+   "label": "DAYS LEFT",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 470,
+   "angle": -2,
+   "size": 56,
+   "hold": 2.2,
+   "delay": 0.1,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "THE TRUTH",
+   "bg": [
+    224,
+    90,
+    140
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.8,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "REHEARSAL #9",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": 5,
+   "size": 84,
+   "hold": 1.6,
+   "delay": 1.0,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "-6,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 3.0
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "OUR CUP??",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.8
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "REAL HAULS ONLY: COMMENT YOURS + CITY",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 40,
+   "hold": 2.4,
+   "delay": 2.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO PANICS AT RED LIGHTS",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 36,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 6",
+  "THEIR CUP"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Brooke",
+  "sub": "the ex",
+  "msgs": [
+   [
+    "them",
+    "ok. playground. 6pm."
+   ],
+   [
+    "them",
+    "the truth this time"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "TRUCE W/ COLE  or  PATROL W/ BROOKE"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "wes_d06_brooke.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "wes_d06_can.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "wes_d06_light.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "wes_d06_told.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "wes_d06_cole.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "wes_d06_goblin.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "wes_d06_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "wes_d06_hook.jpg"
+}

@@ -1,0 +1,428 @@
+{
+ "image": "rosie_d12_hook.jpg",
+ "cx": 0.0,
+ "voice": "af_heart",
+ "speed": 1.1,
+ "pill": "DAY 12 / 30",
+ "accent": [
+  214,
+  64,
+  46
+ ],
+ "hook": [
+  "Ramen for real.",
+  "Noodles in the broth.",
+  "Now it's mud."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 12: Ramen.",
+ "sub_line": "You voted  •  classic ramen",
+ "stats": [
+  [
+   "Knife skills",
+   6
+  ],
+  [
+   "Flavor",
+   10
+  ],
+  [
+   "Plating",
+   8
+  ],
+  [
+   "Speed",
+   8
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Chef Marco",
+  "msg": "why does my kitchen smell like ramen",
+  "emoji": "",
+  "color": [
+   214,
+   64,
+   46
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "22 days.",
+   "Skill 74%."
+  ],
+  "Top comment = tonight's dish.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🍽️",
+   "Invite judge Dee to taste it"
+  ],
+  [
+   "🕵️",
+   "Send Milo to spy on Julian's dish"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: make the ramen for real. Classic. She cooked the noodles in the broth. Now it's mud."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Julian texted. Milo says the ramen is fake. So why does your kitchen smell like ramen?"
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "The trick: cook the noodles in their own pot. Broth stays clear."
+   ],
+   [
+    0.1,
+    "Egg one: twelve minutes. A rubber ball."
+   ],
+   [
+    0.1,
+    "Egg two: six and a half minutes, then ice. Jammy."
+   ],
+   [
+    0.1,
+    "Chef Marco tasted it. Silence. Who taught you this?"
+   ],
+   [
+    0.1,
+    "Then the back door opened. Julian. Milo. Home. Now."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Invite judge Dee to taste it, or send Milo to spy on Julian's dish? What should Rosie do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "19",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "SKILL",
+    "value": "82%",
+    "from": "80%",
+    "at": [
+     "s3",
+     2
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "BUZZ",
+    "value": "95/100",
+    "from": "51/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "noodles",
+   "broth",
+   "mud",
+   "own",
+   "pot",
+   "clear",
+   "twelve",
+   "rubber",
+   "six",
+   "half",
+   "ice",
+   "jammy",
+   "marco",
+   "silence",
+   "julian",
+   "milo",
+   "home"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "i_jess_1996_i",
+   "text": "Ramen",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.8,
+   "user": "i_jess_1996_i",
+   "text": "Classic",
+   "likes": 0,
+   "y": 600,
+   "hold": 1.8
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "19",
+   "label": "COOK-OFF IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "BUSTED",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 96,
+   "hold": 1.8,
+   "delay": 1.8
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "THE TRICK: NOODLES IN THEIR OWN POT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 44,
+   "hold": 2.2,
+   "delay": 0.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "BOING",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 5,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.8
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "6.5 MIN + ICE",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 84,
+   "hold": 1.6,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "+3,000 AURA",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.4
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "MILO. HOME. NOW.",
+   "bg": [
+    74,
+    108,
+    247
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 76,
+   "hold": 1.6,
+   "delay": 1.2
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO LIVES ON INSTANT RAMEN",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 34,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 12",
+  "RAMEN MUD"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Julian",
+  "sub": "the ex · the favorite",
+  "msgs": [
+   [
+    "them",
+    "milo says the ramen is fake"
+   ],
+   [
+    "them",
+    "so why does ur kitchen smell like ramen"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "DEE TASTES IT  or  MILO SPIES"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "rosie_d12_julian.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "rosie_d12_hook.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "rosie_d12_egg.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "rosie_d12_jammy.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "rosie_d12_marco.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "rosie_d12_door.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "rosie_d12_jammy.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "rosie_d12_hook.jpg"
+}

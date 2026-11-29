@@ -1,0 +1,407 @@
+{
+ "image": "theo_d13_hook.jpg",
+ "cx": -0.12,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "pill": "SEASON 1  •  DAY 13 / 30",
+ "accent": [
+  214,
+  48,
+  64
+ ],
+ "hook": [
+  "Real haircut.",
+  "The barber sneezed.",
+  "Racing stripe."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 13: The haircut.",
+ "sub_line": "You voted  •  a real haircut",
+ "stats": [
+  [
+   "Hair",
+   9
+  ],
+  [
+   "Skin",
+   7
+  ],
+  [
+   "Style",
+   7
+  ],
+  [
+   "Fitness",
+   8
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "finals friday. no B = no party.",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 4,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "22 days.",
+   "Smile: fixed."
+  ],
+  "Top comment = tomorrow's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment 1 or 2"
+ ],
+ "options": [
+  [
+   "📚",
+   "Study for finals on IntelliStudy"
+  ],
+  [
+   "🤵",
+   "Tell Maya the suit is for her"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: a real haircut. The eight dollar barber sneezed. Now Theo has a racing stripe."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Then Maya texted. My mom says you booked a barber. For the suit person?"
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Fix one: a hat. Maya's mom: hats off at the party, honey."
+   ],
+   [
+    0.1,
+    "Fix two: a real barber. The only open chair was next to Jake."
+   ],
+   [
+    0.1,
+    "Jake filmed the whole thing. Twenty minutes later: a real fade."
+   ],
+   [
+    0.1,
+    "Then Maya texted. Jake says you got a haircut for someone. Is it me?"
+   ],
+   [
+    0.1,
+    "Then Mom: finals Friday. No B, no party."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Study for finals on IntelliStudy, or tell Maya the suit is for her? What should Theo do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "18",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "82%",
+    "from": "78%",
+    "at": [
+     "s3",
+     2
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "from": "94/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1180,
+  "keywords": [
+   "eight",
+   "dollar",
+   "sneezed",
+   "racing",
+   "stripe",
+   "hat",
+   "honey",
+   "barber",
+   "jake",
+   "filmed",
+   "fade",
+   "maya",
+   "me",
+   "finals",
+   "friday",
+   "party"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "5sta.r.angel",
+   "text": "get a real haircut",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "delay": 0.3,
+   "user": "5sta.r.angel",
+   "text": "get a real haircut",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.0
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "18",
+   "label": "PARTY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "-4,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "HATS OFF",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": -5,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 1.4
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "NEXT TO JAKE??",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 80,
+   "hold": 1.6,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "GLOW-UP +4%",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 86,
+   "hold": 1.6,
+   "delay": 1.4
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "IS IT ME",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WITH A BAD BARBER",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 38,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 13",
+  "RACING STRIPE"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Maya",
+  "sub": "the ex",
+  "msgs": [
+   [
+    "them",
+    "my mom says u booked a barber"
+   ],
+   [
+    "them",
+    "for the suit person??"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "INTELLISTUDY  or  TELL MAYA"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "theo_d13_chat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "theo_d13_hat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "theo_d13_jake.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "theo_d13_fade.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "theo_d13_maya.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "theo_d13_fade.jpg"
+  }
+ ],
+ "notif_y": 380,
+ "motion": true,
+ "cover_image": "theo_d13_hook.jpg"
+}

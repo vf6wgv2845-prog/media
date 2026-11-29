@@ -1,0 +1,450 @@
+{
+ "image": "danny_d08_hook.jpg",
+ "cx": -0.12,
+ "voice": "am_adam",
+ "speed": 1.1,
+ "pill": "DAYS 8-9 / 30",
+ "accent": [
+  90,
+  150,
+  240
+ ],
+ "hook": [
+  "100 push-ups due.",
+  "Danny did 52.",
+  "Brock: one arm."
+ ],
+ "hook_emoji": "",
+ "name_line": "Days 8-9: The rematch.",
+ "sub_line": "Crowd's choice  •  Tara coaches",
+ "stats": [
+  [
+   "Body",
+   6
+  ],
+  [
+   "Money",
+   6
+  ],
+  [
+   "Style",
+   3
+  ],
+  [
+   "Lies",
+   8
+  ],
+  [
+   "Confidence",
+   8
+  ]
+ ],
+ "notif": {
+  "from": "Reunion group chat",
+  "msg": "brock: danny paying double lmaooo",
+  "emoji": "",
+  "color": [
+   90,
+   150,
+   240
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "27 days.",
+   "Lies true: 0.75/3."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🍝",
+   "Say yes to dinner with Tara"
+  ],
+  [
+   "🤥",
+   "Tell Tara the CEO thing is a lie"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Nobody voted, so the crowd's choice: Tara coaches the rematch. A hundred push-ups, or he pays the tab twice."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Brock texted. Fifty-two? Tab's double now. Twenty-two eighty, CEO."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Day eight. Coach Tara. No cocoa. Her garage, ninety degrees: the chamber."
+   ],
+   [
+    0.1,
+    "Noon, the old school gym. Push-up fifty-two: face, meet mat."
+   ],
+   [
+    0.1,
+    "Brock did a hundred. One arm. While texting."
+   ],
+   [
+    0.1,
+    "Day nine. He owes twenty-two eighty. He has a hundred and one."
+   ],
+   [
+    0.1,
+    "Then Tara. Fifty-two is a garage record. Dinner Friday? Not a business meeting."
+   ],
+   [
+    0.1,
+    "Then Brock. She told me. Friday. I'm coming."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Say yes to dinner with Tara, or tell her the CEO thing is a lie? What should Danny do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "22",
+    "from": "24",
+    "at": [
+     "s3",
+     3
+    ],
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "MONEY",
+    "value": "6/10",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "tara",
+   "cocoa",
+   "garage",
+   "ninety",
+   "chamber",
+   "fifty-two",
+   "mat",
+   "brock",
+   "hundred",
+   "one",
+   "arm",
+   "texting",
+   "record",
+   "dinner",
+   "friday",
+   "coming"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s3",
+   "line": 0,
+   "delay": 0.3,
+   "user": "h.nguy3n07",
+   "text": "He's gonna go into a hyperbolic time chamber and train",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.4
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "22",
+   "label": "REUNION IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 470,
+   "angle": -2,
+   "size": 56,
+   "hold": 2.2,
+   "delay": 0.1,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "$2,280",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.8,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "-9,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 5,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.4
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "ONE. ARM.",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 0.8,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "HAS: $101",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "NOT A BUSINESS MEETING",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 56,
+   "hold": 1.6,
+   "delay": 2.4
+  },
+  {
+   "scene": "s3",
+   "line": 5,
+   "text": "I'M COMING.",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 0.8
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO YOUR GYM BUDDY",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 44,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 9",
+  "FACE, MEET MAT"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Brock",
+  "sub": "the bully",
+  "msgs": [
+   [
+    "them",
+    "52?"
+   ],
+   [
+    "them",
+    "tab's double now"
+   ],
+   [
+    "them",
+    "$2,280 ceo"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "DINNER W/ TARA  or  TELL THE TRUTH"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "danny_d08_brock.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "danny_d08_chamber.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "danny_d08_mat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "danny_d08_hook.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "danny_d08_wallet.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "danny_d08_tara.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 5,
+   "image": "danny_d08_coming.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "danny_d08_tara.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "danny_d08_mat.jpg"
+}
