@@ -2450,6 +2450,14 @@
     "date": "2026-11-28",
     "channel": "youtube 6b07924c8541f09ecba7f889",
     "note": "evening cross-post run (23:42 UTC): skipped YouTube; rolling 24 h quota used by D5/D6 (13:47-13:48 UTC). Next: d07 (Days 7-8) in Nov 29 AM run, no earlier than 13:49 UTC."
+   },
+   {
+    "date": "2026-11-29",
+    "channel": "youtube 6b07924c8541f09ecba7f889",
+    "buffer_post_id": "6b0c2da529c771e720a87aae",
+    "file": "jess/d07.mp4",
+    "day": "7-8",
+    "note": "catch-up; sent 13:50:30 UTC. 1 of 2 in rolling 24 h; next YouTube slot: d08 when live on IG (evening run OK, window has 1 free slot until 13:50 UTC Nov 30)."
    }
   ]
  },
@@ -2527,8 +2535,8 @@
   ],
   "note": "RUNBOOK 5q",
   "catchup": {
-   "jess_tiktok_next": "caught up through d07 (Days 7-8, Nov 28 PM). Next: bonus_1129 once live on IG, then d08 (next Day episode; file numbering follows episode files, d07 = Days 7-8).",
-   "jess_youtube_next": "d07 (Days 7-8; D1-D6 up). Nov 29 AM: post d07 no earlier than 13:49 UTC (rolling 24 h from D5/D6); 2nd slot that day: d08 if live, else nothing (bonuses wait until every Day is up).",
+   "jess_tiktok_next": "caught up through bonus_1129 (Nov 29 AM). Next: d08 (next Day episode) once live on IG tonight.",
+   "jess_youtube_next": "d08 (D1-D6 + d07 Days 7-8 up). d07 went 13:50:30 UTC Nov 29, so 1 YouTube slot remains in the rolling 24 h: post d08 in the Nov 29 PM run if live; after that, next slot opens ~13:51 UTC Nov 30.",
    "youtube_daily_limit": 2,
    "youtube_rule": "YouTube takes only 2 posts/day: post Day episodes only there (oldest unposted first, max 2 per day across both runs), skip bonuses until all Days are up. Nov 27 quota used (D3, D4, AM run); Nov 28 AM: post D5 + D6. Limit is a ROLLING 24 h window (Nov 28: post at 13:43 UTC failed because Nov 27's D3 went 13:43:40 UTC). In the AM run, wait until 24 h after the previous day's 1st YouTube post before posting.",
    "tiktok_bonus_backlog_skipped": [
@@ -2623,6 +2631,14 @@
    "file": "jess/d07.mp4",
    "day": "7-8",
    "note": "new (IG Days 7-8 time jump tonight, media 18062468099653302); sent 23:44 UTC, tiktok.com/@jessweddingglowup/video/7713371953049914637"
+  },
+  {
+   "date": "2026-11-29",
+   "channel": "jessweddingglowup",
+   "buffer_post_id": "6b0c2bdafdca5b4894d09172",
+   "file": "jess/bonus_1129.mp4",
+   "day": "bonus 11-29",
+   "note": "new (IG bonus this morning, T5 '3 AM u up / Sienna brunch'); sent 13:43 UTC, tiktok.com/@jessweddingglowup/video/7713588225733922062"
   }
  ],
  "autonomy_audit_nov26": {
