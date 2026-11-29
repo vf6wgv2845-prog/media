@@ -1,0 +1,462 @@
+{
+ "image": "malik_b1129m_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "pill": "SEASON 1  •  BONUS",
+ "accent": [
+  232,
+  120,
+  30
+ ],
+ "hook": [
+  "Chem test tomorrow.",
+  "Mom froze his ball.",
+  "Ransom: 10/10."
+ ],
+ "hook_emoji": "🧊",
+ "name_line": "Sunday.",
+ "sub_line": "Bonus  •  5 days to the tourney",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Dez",
+  "msg": "film's still up. scared?",
+  "emoji": "",
+  "color": [
+   235,
+   80,
+   95
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "👕",
+   "New fit"
+  ],
+  [
+   "🪒",
+   "Fix the eyebrows"
+  ],
+  [
+   "💬",
+   "Reply to Maya"
+  ],
+  [
+   "🏋️",
+   "Gym, day 3"
+  ],
+  [
+   "😁",
+   "Fix the smile"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Chem test tomorrow. No C, no tourney. So Mom froze his basketball."
+   ],
+   [
+    0.1,
+    "Ransom: ten out of ten on moles."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Mom: ten out of ten, or it stays in the freezer. Love you."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Quiz one. Four out of ten. The ball got frost."
+   ],
+   [
+    0.1,
+    "Quiz two. Tyler on FaceTime got eight. Tyler doesn't take chem."
+   ],
+   [
+    0.1,
+    "Quiz three. One mole: six point oh two times ten to the twenty-third. Nine. That's nine."
+   ],
+   [
+    0.1,
+    "Then Jada: good luck tomorrow. And Dez: film's still up. Scared?"
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Ask Jada to the tourney, or watch Dez's film? What should Malik do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAY",
+    "value": "12/30",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "OVR",
+    "value": "78",
+    "color": [
+     255,
+     150,
+     60
+    ]
+   },
+   {
+    "label": "HYPE",
+    "value": "37/100",
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "chem",
+   "test",
+   "tomorrow",
+   "freezer",
+   "ten",
+   "moles",
+   "four",
+   "frost",
+   "tyler",
+   "eight",
+   "mole",
+   "nine",
+   "jada",
+   "dez",
+   "film"
+  ]
+ },
+ "comments": [
+  {
+   "user": "kennydaakidd",
+   "text": "Jada ig",
+   "likes": 1,
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "y": 1450,
+   "hold": 2.2
+  },
+  {
+   "user": "kennydaakidd",
+   "text": "Jada ig",
+   "likes": 1,
+   "scene": "s3",
+   "line": 1,
+   "delay": 0.2,
+   "y": 1450,
+   "hold": 2.2
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "delay": 0.4,
+   "kind": "calendar",
+   "text": "5",
+   "label": "TOURNEY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "BALL: FROZEN",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 0.3
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "LOVE U (THREATENING)",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 56,
+   "hold": 1.8,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "-1,500 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 800,
+   "angle": 5,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 0.3
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "HE DOESN'T TAKE CHEM",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 800,
+   "angle": -3,
+   "size": 60,
+   "hold": 1.6,
+   "delay": 2.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "THE TRICK: 1 MOLE = 6.022 x 10^23 PARTICLES",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 800,
+   "angle": -3,
+   "size": 40,
+   "hold": 2.4,
+   "delay": 0.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "THAT'S NINE...",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 960,
+   "angle": 3,
+   "size": 70,
+   "hold": 1.6,
+   "delay": 2.6,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "ASK JADA LEADS 1-0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 1170,
+   "angle": -2,
+   "size": 56,
+   "hold": 3.0,
+   "delay": 0.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO STUDIES THE NIGHT BEFORE",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 36,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "BALL IN THE FREEZER"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Mom",
+  "sub": "chem test tmrw",
+  "msgs": [
+   [
+    "them",
+    "ball's in the freezer."
+   ],
+   [
+    "them",
+    "10/10 on moles or it stays there."
+   ],
+   [
+    "them",
+    "love u"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "ASK JADA  or  DEZ'S FILM"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "malik_b1129m_phone.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "malik_b1129m_four.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "malik_b1129m_tyler.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "malik_b1129m_nine.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "malik_b1129m_two.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "malik_b1129m_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "malik_b1129m_hook.jpg"
+}

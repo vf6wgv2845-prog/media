@@ -1,0 +1,473 @@
+{
+ "image": "rosie_b1129m_hook.jpg",
+ "cx": 0.0,
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pill": "SEASON 1  •  BONUS",
+ "accent": [
+  214,
+  58,
+  58
+ ],
+ "hook": [
+  "6 AM. The judge.",
+  "One onion.",
+  "Eyes: dry."
+ ],
+ "hook_emoji": "🧅",
+ "name_line": "Sunday.",
+ "sub_line": "Bonus  •  20 days to the cook-off",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Julian",
+  "msg": "heard u SOBBED at dee's test lol",
+  "emoji": "",
+  "color": [
+   90,
+   150,
+   240
+  ]
+ },
+ "notif_line": 2,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "👕",
+   "New fit"
+  ],
+  [
+   "🪒",
+   "Fix the eyebrows"
+  ],
+  [
+   "💬",
+   "Reply to Maya"
+  ],
+  [
+   "🏋️",
+   "Gym, day 3"
+  ],
+  [
+   "😁",
+   "Fix the smile"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Six A M. A cook-off judge watched her dice one onion. No crying allowed."
+   ],
+   [
+    0.1,
+    "Sharp knife. Slow cuts. Her eyes: dry."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Dee texted. Good. Now forty more. Same rule."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Onion twelve. Still dry. Chef Marco walked in and started sobbing."
+   ],
+   [
+    0.1,
+    "Onion forty. Milo walked in. He cried too. He always cries."
+   ],
+   [
+    0.1,
+    "Then Julian texted. Heard you sobbed at Dee's test. Milo told me."
+   ],
+   [
+    0.1,
+    "Milo told him that. Fake tip number two. Rosie didn't even smile. Much."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Make the ramen for real, or feed Julian more fake tips? What should Rosie do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "20",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "SKILL",
+    "value": "80%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "BUZZ",
+    "value": "51/100",
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "six",
+   "judge",
+   "onion",
+   "crying",
+   "sharp",
+   "knife",
+   "slow",
+   "dry",
+   "forty",
+   "marco",
+   "sobbing",
+   "milo",
+   "julian",
+   "dee",
+   "fake",
+   "tip"
+  ]
+ },
+ "comments": [
+  {
+   "user": "i_jess_1996_i",
+   "text": "Ramen",
+   "likes": 0,
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "y": 1450,
+   "hold": 2.2
+  },
+  {
+   "user": "i_jess_1996_i",
+   "text": "Ramen",
+   "likes": 0,
+   "scene": "s3",
+   "line": 0,
+   "delay": 0.3,
+   "y": 1450,
+   "hold": 2.2
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "delay": 0.6,
+   "kind": "calendar",
+   "text": "20",
+   "label": "COOK-OFF IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "TEARS: 0",
+   "bg": [
+    120,
+    225,
+    120
+   ],
+   "y": 600,
+   "angle": -5,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 0.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "40. MORE. ONIONS.",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 64,
+   "hold": 1.8,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "+900 AURA",
+   "bg": [
+    120,
+    225,
+    120
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "MARCO: SOBBING",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 70,
+   "hold": 1.6,
+   "delay": 2.0
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "MILO: SOBBING (AGAIN)",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 64,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "THE TRICK: SHARP KNIFE, SLOW CUTS",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 800,
+   "angle": -3,
+   "size": 48,
+   "hold": 2.2,
+   "delay": 1.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "FAKE TIP #2",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 800,
+   "angle": 4,
+   "size": 84,
+   "hold": 1.6,
+   "delay": 0.3
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "RAMEN LEADS 1-0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 1170,
+   "angle": -2,
+   "size": 56,
+   "hold": 3.0,
+   "delay": 0.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO CRIES AT ONIONS",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 42,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "40 ONIONS. 0 TEARS"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Dee",
+  "sub": "cook-off judge, 12 yrs",
+  "msgs": [
+   [
+    "them",
+    "good."
+   ],
+   [
+    "them",
+    "now 40 more."
+   ],
+   [
+    "them",
+    "same rule."
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "HER MOVE?",
+  "hint": "RAMEN  or  MORE FAKE TIPS"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "rosie_b1129m_phone.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "rosie_b1129m_marco.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "rosie_b1129m_milo.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "rosie_b1129m_julian.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "rosie_b1129m_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "rosie_b1129m_marco.jpg"
+}

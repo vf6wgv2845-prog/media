@@ -1,0 +1,339 @@
+{
+ "image": "wes_b1129m_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_fenrir",
+ "speed": 1.15,
+ "motion": true,
+ "pill": "THE TRASH HORDE  •  BONUS",
+ "accent": [
+  140,
+  255,
+  90
+ ],
+ "hook": [
+  "Noon. Cole's office.",
+  "No Cole.",
+  "Just the cup."
+ ],
+ "hook_emoji": "🥤",
+ "name_line": "Friday, 6 AM.",
+ "sub_line": "Bonus  •  Day 4 tonight",
+ "stats": [
+  [
+   "Park",
+   4
+  ]
+ ],
+ "notif": {
+  "from": "Brooke",
+  "msg": "cole's having lunch at my place",
+  "emoji": "",
+  "color": [
+   236,
+   110,
+   160
+  ]
+ },
+ "notif_line": 0,
+ "notif_y": 380,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "27 days.",
+   "Park: 4%"
+  ],
+  "Top comment decides.",
+  [
+   "Start from Day 1,",
+   "it's on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight?",
+  "Tell us"
+ ],
+ "options": [
+  [
+   "🤝",
+   "Let Brooke help"
+  ],
+  [
+   "✋",
+   "Tell her no"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Noon. Cole's office. Cole wasn't there. The cup was. In his chair."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Ranger Cole: Don't sit in my chair. I'm at lunch."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Then Brooke texted. Cole's having lunch at my place. Why did you throw the cup?"
+   ],
+   [
+    0.1,
+    "The cup sat in Cole's chair. Smiling."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Tell Brooke why, or ask Cole for a truce? What should Wes do? And real litter you pick up hits the Horde."
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "25",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "PARK CLEAN",
+    "value": "9%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "HORDE HP",
+    "value": "2,700",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "noon",
+   "cole",
+   "office",
+   "cup",
+   "chair",
+   "lunch",
+   "brooke",
+   "throw",
+   "smiling"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "WHERE'S COLE?",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 80,
+   "hold": 1.6,
+   "delay": 1.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "ALL CAPS AGAIN",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 64,
+   "hold": 1.6,
+   "delay": 1.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "AT HIS EX'S PLACE??",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 76,
+   "hold": 1.6,
+   "delay": 2.0
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "BUTT GOBLIN: 2,700 HP. DEADLINE TONIGHT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1420,
+   "angle": 3,
+   "size": 36,
+   "hold": 2.0,
+   "delay": 0.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 585,
+   "angle": -3,
+   "size": 66,
+   "hold": 2.0,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND TO THE FRIEND WHOSE EX MOVED ON FAST",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1250,
+   "angle": -3,
+   "size": 36,
+   "hold": 2.6,
+   "delay": 0.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "THE CUP TOOK HIS CHAIR"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Ranger Cole",
+  "sub": "his boss (her bf)",
+  "msgs": [
+   [
+    "them",
+    "WES."
+   ],
+   [
+    "them",
+    "DON'T SIT IN MY CHAIR."
+   ],
+   [
+    "them",
+    "I'M AT LUNCH."
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "TELL BROOKE WHY  or  TRUCE W/ COLE"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "wes_b1129m_cole.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "wes_b1129m_brooke.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "wes_b1129m_chair.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "wes_b1129m_hook.jpg"
+  }
+ ],
+ "cover_image": "wes_b1129m_hook.jpg"
+}

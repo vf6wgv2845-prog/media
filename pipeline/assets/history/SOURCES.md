@@ -42,3 +42,7 @@ Note: images.metmuseum.org and Wikimedia are blocked/rate-limited from the cloud
 - daubigny_pig_orchard_1860.jpg: Charles-François Daubigny, Pig in an Orchard, c. 1860 (AIC 43354, public domain)
 - vandevelde_two_frigates.jpg: attributed to Willem van de Velde II, Two Frigates Under Full Sail, n.d. (AIC 84012, public domain)
 - jacque_herd_of_pigs_1850.jpg: Charles Émile Jacque, Herd of Pigs, 1850 (AIC 45668, public domain)
+## E9 The Great Stink (Nov 29)
+- whistler_black_lion_wharf_1859.jpg: James McNeill Whistler, Black Lion Wharf (Thames Set), 1859 (AIC 50837, public domain) [the Thames in 1859]
+- monet_parliament_1900.jpg: Claude Monet, Houses of Parliament, London, 1900-01 (AIC 16584, public domain) [painted later, shown as art]
+- baxter_parliament_1851.jpg: George Baxter, The Houses of Parliament, 1851 (AIC 54199, public domain)
