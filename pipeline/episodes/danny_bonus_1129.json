@@ -1,0 +1,420 @@
+{
+ "image": "danny_b1129_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_adam",
+ "speed": 1.18,
+ "motion": true,
+ "pill": "DAY 7 / 30  •  BONUS",
+ "accent": [
+  47,
+  158,
+  143
+ ],
+ "hook": [
+  "8 hrs push-ups.",
+  "8 hrs cocoa.",
+  "Same 8 hours."
+ ],
+ "hook_emoji": "☕",
+ "name_line": "Sunday morning.",
+ "sub_line": "Bonus  •  Day 8 drops tonight",
+ "stats": [
+  [
+   "Body",
+   5
+  ],
+  [
+   "Money",
+   5
+  ],
+  [
+   "Style",
+   3
+  ],
+  [
+   "Lies",
+   8
+  ],
+  [
+   "Confidence",
+   8
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "why is the CEO doing push-ups at the stand",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 4,
+ "notif_y": 380,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "24 days.",
+   "Money: 5/10."
+  ],
+  "Top comment = tonight.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight?",
+  "Tell us"
+ ],
+ "options": [
+  [
+   "💌",
+   "Real date"
+  ],
+  [
+   "💸",
+   "Side hustle"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Rematch day. A hundred push-ups by noon, or he pays his bully's bar tab twice."
+   ],
+   [
+    0.1,
+    "A commenter said: do both. So he did. At once."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Brock: noon. Bring your wallet."
+   ],
+   [
+    0.1,
+    "CEO."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "The plan: one push-up, one cocoa. Push-up one. Cocoa one. Cocoa on the customer."
+   ],
+   [
+    0.1,
+    "Then Brock walked by, bought a cocoa, and left a review."
+   ],
+   [
+    0.1,
+    "One star. Still hot. Still rude. See you at noon."
+   ],
+   [
+    0.1,
+    "Then Tara texted. Noon, right? Want a coach? Not for free."
+   ],
+   [
+    0.1,
+    "Final tally: thirty-one push-ups. Nine cocoas. One burn. Eleven fifty-nine."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Study business on IntelliStudy, or ask Tara to coach his push-ups? What should Danny do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "24",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "MONEY",
+    "value": "6/10",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "push-up",
+   "cocoa",
+   "customer",
+   "brock",
+   "review",
+   "one",
+   "star",
+   "noon",
+   "tara",
+   "coach",
+   "free",
+   "thirty-one",
+   "nine",
+   "burn"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "delay": 0.2,
+   "user": "h.nguy3n07",
+   "text": "Do both 8 hours working out 8 hours side hustling",
+   "likes": 1,
+   "y": 1450,
+   "hold": 2.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "delay": 0.3,
+   "user": "h.nguy3n07",
+   "text": "Do both 8 hours working out 8 hours side hustling",
+   "likes": 1,
+   "y": 1650,
+   "hold": 2.6
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "REMATCH: NOON",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 0.1
+  },
+  {
+   "scene": "sc",
+   "line": 1,
+   "text": "+0 AURA",
+   "bg": [
+    190,
+    195,
+    205
+   ],
+   "y": 1000,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.3,
+   "delay": 0.4,
+   "fg": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "-4,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": 5,
+   "size": 90,
+   "hold": 1.3,
+   "delay": 2.4
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "★☆☆☆☆",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 560,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.4,
+   "delay": 0.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "+300 AURA",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 560,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.3,
+   "delay": 1.2
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 585,
+   "angle": -3,
+   "size": 66,
+   "hold": 2.0,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND TO YOUR FRIEND WITH 3 JOBS",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1290,
+   "angle": -3,
+   "size": 44,
+   "hold": 3.0,
+   "delay": 2.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "THE COCOA SPILL"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Brock",
+  "sub": "the bully",
+  "msgs": [
+   [
+    "them",
+    "noon."
+   ],
+   [
+    "them",
+    "bring ur wallet"
+   ],
+   [
+    "them",
+    "ceo"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "INTELLISTUDY  or  TARA COACHES"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "danny_b1129_brock.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "danny_b1129_pour.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "danny_b1129_review.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "danny_b1129_tara.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "danny_b1129_tally.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "danny_b1129_hook.jpg"
+  }
+ ],
+ "cover_image": "danny_b1129_pour.jpg"
+}

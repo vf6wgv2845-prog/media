@@ -1,0 +1,426 @@
+{
+ "image": "theo_b1129_hook.jpg",
+ "cx": -0.06,
+ "voice": "am_michael",
+ "speed": 1.18,
+ "motion": true,
+ "pill": "SEASON 1  •  SUNDAY MORNING",
+ "accent": [
+  255,
+  190,
+  80
+ ],
+ "hook": [
+  "The suit is done.",
+  "4 people asked",
+  "who it's for."
+ ],
+ "hook_emoji": "🤵",
+ "name_line": "Sunday morning.",
+ "sub_line": "Bonus  •  Day 13 drops tonight",
+ "stats": [
+  [
+   "Hair",
+   6
+  ],
+  [
+   "Skin",
+   7
+  ],
+  [
+   "Style",
+   6
+  ],
+  [
+   "Fitness",
+   8
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "SO?? WHO IS IT FOR",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 2,
+ "notif_y": 380,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "20 days.",
+   "Style: 6/10."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight?",
+  "Tell us"
+ ],
+ "options": [
+  [
+   "💬",
+   "Tell Maya"
+  ],
+  [
+   "✏️",
+   "Fix the brow"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Sunday. Theo picked up the suit for his ex's Christmas party. Four people asked who it's for."
+   ],
+   [
+    0.1,
+    "Before ten A M."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Maya: my mom says your suit is done. So?"
+   ],
+   [
+    0.1,
+    "He sent: k."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Person one: the tailor. Maya's mom. Pins in her mouth. Who's it for, honey?"
+   ],
+   [
+    0.1,
+    "Person two: Mom. In all caps. Person three: Jake. Nice suit, champ. Who's it for?"
+   ],
+   [
+    0.1,
+    "Then the mirror. Suit: ten out of ten. Brows: ten out of ten. Hair: still Day One."
+   ],
+   [
+    0.1,
+    "The tailor: nice suit. Shame about the hair."
+   ],
+   [
+    0.1,
+    "Person four: Maya. So? She's typing."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Tell Maya who the suit is for, or get a real haircut? What should Theo do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "19",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "78%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "94/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1180,
+  "keywords": [
+   "one",
+   "two",
+   "three",
+   "four",
+   "tailor",
+   "pins",
+   "honey",
+   "mom",
+   "jake",
+   "champ",
+   "mirror",
+   "ten",
+   "hair",
+   "shame",
+   "maya",
+   "typing"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "ASKED: 4",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": -5,
+   "size": 110,
+   "hold": 1.4,
+   "delay": 0.1
+  },
+  {
+   "scene": "sc",
+   "line": 1,
+   "text": "K.",
+   "bg": [
+    190,
+    195,
+    205
+   ],
+   "y": 1000,
+   "angle": 4,
+   "size": 120,
+   "hold": 1.3,
+   "delay": 0.5,
+   "fg": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "MMF?",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 560,
+   "angle": 4,
+   "size": 100,
+   "hold": 1.3,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "CHAMP.",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.3,
+   "delay": 2.6
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "-3,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 800,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 1.0
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "ANSWERED: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 800,
+   "angle": -3,
+   "size": 80,
+   "hold": 1.4,
+   "delay": 0.6,
+   "fg": [
+    255,
+    214,
+    102
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 585,
+   "angle": -3,
+   "size": 66,
+   "hold": 2.0,
+   "delay": 0.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND TO YOUR FRIEND WHO REPLIES K",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1290,
+   "angle": -3,
+   "size": 44,
+   "hold": 3.0,
+   "delay": 2.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "SHAME ABOUT THE HAIR"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Maya",
+  "sub": "",
+  "msgs": [
+   [
+    "them",
+    "my mom says ur suit is done"
+   ],
+   [
+    "them",
+    "so...?"
+   ],
+   [
+    "me",
+    "k"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "TELL MAYA  or  A REAL HAIRCUT"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "theo_b1129_maya.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "theo_b1129_tailor.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "theo_b1129_jake.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "theo_b1129_mirror.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "theo_b1129_shame.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "theo_b1129_maya.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "theo_b1129_hook.jpg"
+  }
+ ],
+ "cover_image": "theo_b1129_shame.jpg"
+}
