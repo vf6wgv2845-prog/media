@@ -337,7 +337,7 @@
      "Ask Jada to the tourney",
      "Watch Dez's film tonight"
     ],
-    "note": "Day 13 vote: count comments on Days 11-12 (18016150970988951) + Sun midday bonus. Chem test Monday (no C = no tourney); tourney Dec 4 round 1 vs Dez; Dez is texting Jada. Nov 29 AM: kennydaakidd 'Jada ig' (Nov 29 01:08 UTC, 1 like) on D11-12 = Ask Jada 1 (+1 like) -> replied by the AM extras run (reply 18122900882094155); don't reply again."
+    "note": "Day 13 vote: count comments on Days 11-12 (18016150970988951) + Sun midday bonus. Chem test Monday (no C = no tourney); tourney Dec 4 round 1 vs Dez; Dez is texting Jada. Nov 29 AM: kennydaakidd 'Jada ig' (Nov 29 01:08 UTC, 1 like) on D11-12 = Ask Jada 1 (+1 like) -> replied by the AM extras run (reply 18122900882094155); don't reply again. Nov 29 midday: no new votes (2 comments on D11-12 = kennydaakidd + our reply); bonus 18140208964630282 shows the card; count it too."
    },
    "cast": {
     "Tyler": "best friend, made varsity (loyalty tension as Malik rises)",
@@ -484,6 +484,13 @@
      "video": "malik/bonus_1128.mp4",
      "config": "pipeline/episodes/malik_bonus_1128.json",
      "note": "Midday ~1:56 PM ET bonus (NOT Day 11). Saturday: Coach Reyes 'left hand only today. all day.' / 'that includes ur phone.'; cereal on the floor, toothbrush into the gums, first left-handed layup went in ('THAT'S ONE...' callback), left-hand text meant for Tyler 'ur going down' went to Jada ('WRONG CHAT', '-2,000 AURA' joke); Jada 'excuse me??' / 'sunday still?' + Dez 'film's still up'. 0 comments on D10/bonuses since last run -> 'VOTES SO FAR: 0', vote kept open (Study with Jada Sunday vs Scout Dez's film). Send sticker 'SEND THIS TO THE FRIEND WHO TEXTS THE WRONG CHAT'. 29.7 s, motion, captions y 1200. Looks malik_b1128_* (dining + gym; pipeline/looks_1128_midday.py). Cover 'BONUS / WRONG CHAT'. Day 11 votes: count this Reel too."
+    },
+    {
+     "date": "2026-11-29",
+     "media_id": "18140208964630282",
+     "video": "malik/bonus_1129.mp4",
+     "config": "pipeline/episodes/malik_bonus_1129.json",
+     "note": "Midday ~2:10 PM ET bonus (NOT Day 13), 32.1 s. Chem test Monday: Mom froze his basketball, ransom 10/10 on moles; quiz 4/10 (ball got frost), Tyler on FaceTime got 8 (doesn't take chem), quiz 3 = 9/10 ('THAT'S NINE...' callback) with real fact sticker '1 MOLE = 6.022 x 10^23 PARTICLES'; ends on Jada 'good luck tmrw' + Dez 'film's still up. scared?'. Real comment card kennydaakidd 'Jada ig' (1 like) at 0 s and ~11 s, vote screen 'ASK JADA LEADS 1-0' (vote NOT decided). Send sticker: friend who studies the night before. Looks malik_b1129m_* (pipeline/looks_1129_midday.py). Count this Reel for the Day 13 vote."
     }
    ],
    "art_switch": {
@@ -547,7 +554,7 @@
      "Make the ramen for real",
      "Feed Julian more fake tips"
     ],
-    "note": "Day 12 vote: count comments on Day 11 (18133806323503717) + Sun midday bonus. Milo (dishwasher, 16, Julian's brother) is now Rosie's double agent. Dee's onion test Sunday 6 AM. If ramen wins: a real ramen recipe in the caption. Nov 29 AM: i_jess_1996_i 'Ramen' (Nov 29 10:18 UTC, 0 likes) on D11 = Make the ramen 1 -> replied by the AM extras run (reply 18415560592090564); don't reply again."
+    "note": "Day 12 vote: count comments on Day 11 (18133806323503717) + Sun midday bonus. Milo (dishwasher, 16, Julian's brother) is now Rosie's double agent. Dee's onion test Sunday 6 AM. If ramen wins: a real ramen recipe in the caption. Nov 29 AM: i_jess_1996_i 'Ramen' (Nov 29 10:18 UTC, 0 likes) on D11 = Make the ramen 1 -> replied by the AM extras run (reply 18415560592090564); don't reply again. Nov 29 midday: i_jess_1996_i replied 'Classic' (13:05 UTC, comment 18013826130005904) to our spicy-or-classic question = same voter, still Ramen 1 (style: classic ramen if it wins); replied 18024614909731961."
    },
    "cast": {
     "Chef Marco": "her boss, doubts her",
@@ -693,6 +700,13 @@
      "video": "rosie/bonus_1128.mp4",
      "config": "pipeline/episodes/rosie_bonus_1128.json",
      "note": "Midday ~1:56 PM ET bonus (NOT Day 11). Dee's Sunday 6 AM lesson (open since Day 6) becomes an onion test: 'tomorrow. 6am.' / 'dice an onion in front of me.' / 'no crying.'; onion #1 sobbing, #2 pink ski goggles (Marco 'who died?'), #3 sharp knife + slow cuts = dry eyes ('THE TRICK: SHARP KNIFE, SLOW CUTS' + '(CORNELL STUDY, 2025)' sticker; state.facts); Julian 'dee's onion test? sharpen ur knife.' (she told no one); Marco callback 'How does Julian know about Dee?'; dish-pit phone lights up (leak NOT confronted). 'VOTES SO FAR: 0', vote kept open (IntelliStudy vs Confront the dishwasher), vote title shortened to 'HER MOVE?' (fits). 32.2 s. Looks rosie_b1128_*. Day 11 votes: count this Reel too. Dee's actual 6 AM lesson = Sunday (open thread)."
+    },
+    {
+     "date": "2026-11-29",
+     "media_id": "18132544840890387",
+     "video": "rosie/bonus_1129.mp4",
+     "config": "pipeline/episodes/rosie_bonus_1129.json",
+     "note": "Midday ~2:10 PM ET bonus (NOT Day 12), 32.1 s. Dee's 6 AM onion test happened: 1 onion, eyes dry (sharp knife, slow cuts callback; source already in facts), Dee 'good.' / 'now 40 more.' / 'same rule.'; onion 12 Marco sobbing, onion 40 Milo sobbing (callback 'HE CRIED'); Julian 'heard u SOBBED at dee's test lol' / 'milo told me' = Milo's fake tip #2 (double agent working). Real comment card i_jess_1996_i 'Ramen' (0 likes) at 0 s and ~13 s, vote screen 'RAMEN LEADS 1-0' (vote NOT decided). Looks rosie_b1129m_*. Count this Reel for the Day 12 vote."
     }
    ],
    "art_switch": {
@@ -767,7 +781,8 @@
     "17979070025940150",
     "18113391590226114",
     "17917293333579521",
-    "17908887690355395"
+    "17908887690355395",
+    "18081918869409058"
    ],
    "image": "trash_horde.jpg",
    "accent": [
@@ -839,7 +854,8 @@
     "Nov 28 ~8:07 AM ET (extras morning): read every comment on all Horde posts Nov 26-28 (Windsor comments query: none; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (0 dmg, 0 cleaners; community-reported and verified both 0). Applied the Nov 28 regen (+100, 0 hits Nov 27): Butt Goblin 2,600 HP (deadline Sun Nov 29). Posted Wes bonus 18121862828092304 ('THE BAGS WALKED BACK', 30.1 s).",
     "Nov 28 ~1:56 PM ET (extras midday): read every comment on all Horde posts Nov 25-28 (Windsor comments query: no Horde comments; media_comments_count 0 on every Horde Reel incl. this morning's 18121862828092304) -> 0 hauls; totals unchanged (Butt Goblin 2,600 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes midday beat 17917293333579521 ('HID FOR 4 HOURS', 18.1 s). Deadline Sun Nov 29: Sunday main run does the boss result per 5c.5.",
     "Nov 28 ~6:08 PM ET (main run): read every comment on all Horde posts Nov 21-28 (Windsor comments last 7 days: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (Butt Goblin 2,600 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes Days 4-5 17908887690355395 (30.9 s, time jump) + it as a story + day card + teaser. If still 0 hits by midnight: +100 -> 2,700 (next run applies it); deadline Sunday Nov 29.",
-    "Nov 29 ~8:00 AM ET (extras morning): read every comment on all Horde posts Nov 27-29 (Windsor comments query Nov 27-29: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (0 dmg, 0 cleaners; community-reported and verified both 0). Applied the Nov 29 regen (+100, 0 hits Nov 28): Butt Goblin 2,700 HP, deadline TONIGHT (Sunday main run does the boss result per 5c.5). Posted Wes bonus 18249566914315429 ('THE CUP CAME BACK', 32.6 s)."
+    "Nov 29 ~8:00 AM ET (extras morning): read every comment on all Horde posts Nov 27-29 (Windsor comments query Nov 27-29: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (0 dmg, 0 cleaners; community-reported and verified both 0). Applied the Nov 29 regen (+100, 0 hits Nov 28): Butt Goblin 2,700 HP, deadline TONIGHT (Sunday main run does the boss result per 5c.5). Posted Wes bonus 18249566914315429 ('THE CUP CAME BACK', 32.6 s).",
+    "Nov 29 ~2:10 PM ET (extras midday): read every comment on all Horde posts Nov 28-29 (Windsor comments query Nov 28-29: no Horde comments; media_comments_count 0 on every Horde Reel incl. this morning's 18249566914315429) -> 0 hauls; totals unchanged (Butt Goblin 2,700 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes midday beat 18081918869409058 ('THE CUP TOOK HIS CHAIR', 19.3 s). Sunday main run does the boss result (5c.5)."
    ],
    "format": {
     "tiles": [
@@ -950,6 +966,13 @@
       "video": "horde/story_bonus_1129.mp4",
       "config": "pipeline/episodes/horde_story_bonus_1129.json",
       "note": "Sunday ~8:00 AM ET bonus (NOT Day 6), 32.6 s: the cup Wes threw came back (his name on it, callback); Cole 'THERE'S A CUP AT MY DOOR.' / 'IT HAS YOUR NAME ON IT.'; trash can -> it climbed out; far bin -> it was in his hoodie pocket, waiting; Brooke 'so? why did u throw the cup. call me'; Cole 'WES. MY OFFICE. NOON.' (both vote options teased, none decided). Horde HP 2,600 -> 2,700 (Nov 29 regen). Fact sticker: 9 in 10 litter pieces under 4 inches (KAB 2020, logged in facts). 0 votes, 0 hauls."
+     },
+     {
+      "date": "2026-11-29",
+      "media_id": "18081918869409058",
+      "video": "horde/story_midday_1129.mp4",
+      "config": "pipeline/episodes/horde_story_midday_1129.json",
+      "note": "Midday short beat ~2:10 PM ET, 19.3 s (<=20 s), continues the AM bonus ('WES. MY OFFICE. NOON.'): noon, Cole not there, the cup sitting in his chair; Cole 'DON'T SIT IN MY CHAIR.' / 'I'M AT LUNCH.'; Brooke 'cole's having lunch at my place' / 'why did u throw the cup'; the cup smiling in Cole's chair. Vote NOT decided (Tell Brooke why vs Truce with Cole), 'VOTES SO FAR: 0'. Sticker 'BUTT GOBLIN: 2,700 HP. DEADLINE TONIGHT' (real: 0 hits). No new fact. Looks wes_b1129m_*. Count this Reel for Day 6."
      }
     ],
     "episodes": [
@@ -1471,9 +1494,9 @@
      "#didyouknow"
     ]
    },
-   "day": 8,
-   "last_post_date": "2026-11-28",
-   "last_media_id": "18049232003829125",
+   "day": 9,
+   "last_post_date": "2026-11-29",
+   "last_media_id": "18054128780812022",
    "episodes": [
     {
      "n": 1,
@@ -1529,13 +1552,20 @@
      "media_id": "18049232003829125",
      "config": "pipeline/episodes/history_e08.json",
      "note": "Midday extras ~1:56 PM ET, 37.3 s (a bit over 35; trimmed twice). 0 comments on E7 (and E1-E6) -> we picked. Third Gus episode. Facts kept to NPS (San Juan Island NHP 'The Pig War') + The Canadian Encyclopedia ('Pig War', T. Noakes 2021): June 15 1859, Cutlar shot an HBC pig rooting in his garden; $10 offered (TCE only, caption attributes it); Pickett's 64 men landed July 27; Aug 31: 461 Americans + 14 field cannons (NPS); British: 5 warships + 1,000+ men mid-Aug (TCE), 52 guns (NPS); Baynes quote 'involve two great nations in a war over a squabble about a pig' (both); 12 years joint occupation; Oct 1872 arbitration via Kaiser Wilhelm I -> US; 'the only casualty was a pig' (NPS). Baynes first name differs (Lambert vs Robert L.) -> not used. Art: AIC public domain Daubigny Pig in an Orchard, attr. van de Velde II Two Frigates, Jacque Herd of Pigs (labelled as artworks). Cover '1859 / A WAR OVER A PIG'. HUD YEAR 1859 / CASUALTIES 1 PIG."
+    },
+    {
+     "n": 9,
+     "title": "The Great Stink (1858)",
+     "media_id": "18054128780812022",
+     "config": "pipeline/episodes/history_e09.json",
+     "note": "Midday extras ~2:10 PM ET, 36.6 s. 0 comments on E8 (and E1-E7) -> we picked. Fourth Gus episode. Facts kept to what London Museum ('The Great Stink of 1858') + Historic UK ('London's Great Stink', M. Bibby) both say: hot summer 1858, curtains/blinds soaked in chloride of lime, The Times 'each man with a handkerchief to his nose', bill became law in 18 days (London Museum: proposed by Disraeli), Bazalgette's brick-lined tunnels finished 1875 still the basis of London's sewers. Unverified (Wikipedia blocked) and NOT used: 82/1,100 miles, 318M bricks, 15 Jul-2 Aug dates. Art: Whistler Black Lion Wharf 1859, Baxter Houses of Parliament 1851, Monet Houses of Parliament 1900-01 (AIC, PD; SOURCES.md). HUD YEAR 1858 / BILL TO LAW 18 DAYS. Cover '1858 / THE GREAT STINK'."
     }
    ],
    "format": "Panel scenes p1..pN (pipeline/scenes2.py): one real public-domain artwork per beat, slow zoom, joke/fact stickers, word captions, HUD (YEAR + a counter), open vote 'top comment picks our next true story'. Facts double-checked (2 sources), uncertain claims labelled ('one chronicle says', 'some accounts'). Sources + art credits in the caption. Images: AIC open access (see assets/history/SOURCES.md).",
    "open_vote": {
     "question": "Which true story next?",
     "type": "top_comment",
-    "note": "Story #9: count comments on E8 18049232003829125 (top comment names the next true story)."
+    "note": "Story #10: count comments on E9 18054128780812022 (top comment names the next true story)."
    },
    "host": {
     "name": "Gus",
@@ -2081,6 +2111,27 @@
     "danny_bonus_1129": "18119958044011427 (33.3 s)",
     "horde_story_bonus_1129": "18249566914315429 (32.6 s)"
    }
+  },
+  {
+   "date": "2026-11-29",
+   "run": "midday extras",
+   "sat_midday_at_~24h": {
+    "malik_bonus_1128 (left hand only)": "1,780 views / 44 likes / 0 comments",
+    "rosie_bonus_1128 (onion test eve)": "141 / 3 likes",
+    "history_e08 (Pig War)": "26 views (under 20-ish distribution: likely suppressed/not pushed; not reposted)",
+    "wes_midday_1128": "134"
+   },
+   "day_episodes_~15h": {
+    "malik_d11_12": "1,749 / 26 likes / 2 comments",
+    "rosie_d11": "707 / 18 likes / 3 comments",
+    "wes_d04_05": "130"
+   },
+   "posted": {
+    "malik_bonus_1129": "18140208964630282",
+    "rosie_bonus_1129": "18132544840890387",
+    "wes_midday_1129": "18081918869409058",
+    "history_e09": "18054128780812022"
+   }
   }
  ],
  "lessons": [
@@ -2130,7 +2181,8 @@
   "Nov 28 AM extras: Jess T2 (guest list + milestone sticker) got 0 RSVP comments and 0 follows at 1,285 views -> not adopted; her audience watches (31.5% skip, 13 s) but doesn't comment, so test levers one at a time and judge comments over several days. Danny's Black Friday bonus (365 views, 38% skip, 11.7 s) beat Theo's (130, 47%, 6.2 s) again: Danny's bonuses open on a concrete number + a commenter's idea; Theo's 3D bonuses open on him alone. Applied today: Theo's hook leads with a countable joke ('37 drafts to Maya. Sent: 0.'), all four bonuses ~30-37 s with 4-6 picture changes. Contact-sheet catch: on toon pages the camera push only shows original x ~230-850 and props below y ~1250 sit under the captions; centre props at x ~560, y ~1200-1250 (Jess) and keep them short; Theo's Nov 27 Sharpie image had baked-in stickers, so build Theo variants from theo_b1128_base.jpg (clean Sharpie brow).",
   "Nov 28 midday extras: the midday slot stays at ~120-150 views on Malik/Rosie/History/Horde for a 3rd day (Fri: 124/146/118/131), below the Day episodes (Rosie D10 357, Malik D10 185) -> 5d rule: if Sat's midday Reels are also under the Day episodes, the Sunday weekly review should move these slots (e.g. to evening, 2 h after the episode) or cut them. Applied today: one relatable 'send' gag as the hook (wrong-chat text, crying at onions, hiding from your ex), the leading open loop from the AM Reel continued (Wes's car at 8:59 -> 1 PM), a real trick with a 2025 study (sharp knife) and a classic absurd true story (Pig War). Contact-sheet catches: 'WHAT SHOULD SHE DO?' still overflows the vote title (use 'HER MOVE?'), 'VOTES SO FAR' at y 1110 touches the hint line (use 1170, send sticker 1340), props below y ~1300 are darkened by the bottom gradient (put the joke in an engine sticker or keep props at y 1000-1250), and engine sticker y is shifted up by the camera push vs the prop y.",
   "Nov 28 evening main: the 35-37 s cut keeps winning on watch time where the hook is concrete: Jess T3 bonus (36.6 s) 28.6% skip / 16.6 s avg / 2 shares in ~10 h vs her 25 s episodes (~37% / 12.9 s), and Malik's Sat bonus (left hand only, 30 s) got his best skip ever (29.2%). Theo's Day 10 (62% skip, 6.7 s) is the worst Day episode this week: it opened on a plain statement ('He took a dance class') over the same 3D face. Applied today: every non-Jess Day episode 30-34 s with 5-6 picture changes, hooks that are a countable fail ('Bar tab $1,140. Danny has $11.', 'It turned grey.'), covers = the fail at the last day number ('DAY 12 / STORM CLOUD'; 'DAYS 11-12' overflowed the cover width). Contact-sheet catches: the s3 notification card sits at y ~380 and hides stickers at y 600 for the rest of s3 (put s3 stickers at y 800), the default calendar at x800/y620 covers hook line 1 (use x230/y1480), and on Jess captions at y1500 hide props at y1240+ (props at y1130-1200).",
-  "Nov 29 AM extras: Jess T3 (36.6 s bonus) PASSED at 24 h (1,445 views, 28.8% skip, 16.5 s avg, 2 shares) -> her Day episodes go 35-40 s; T5 (natural-question vote) now on the bonus. Malik broke out on Saturday (bonus 1,582 / 28% skip / 15.4 s; Days 11-12 1,743 / 30.8% / 13.6 s): both open on a concrete physical gag a stranger gets instantly (left hand only, cereal on the floor) with the ex in the frame by ~7 s and ~30 s length -> Theo (the weakest at 9 s avg) gets the same: a countable physical fail in the hook, not a feeling. Contact-sheet catches: on Jess, props must sit at y <= ~1120 (captions at y1500 hid the lower half of y1200 props); emoji in chat bubbles/stickers render as boxes (use text like 'k'); props right of x ~780 get cut by the camera push; the s3 notification hides stickers at y 560 from its line on (use y 800 after the notif line)."
+  "Nov 29 AM extras: Jess T3 (36.6 s bonus) PASSED at 24 h (1,445 views, 28.8% skip, 16.5 s avg, 2 shares) -> her Day episodes go 35-40 s; T5 (natural-question vote) now on the bonus. Malik broke out on Saturday (bonus 1,582 / 28% skip / 15.4 s; Days 11-12 1,743 / 30.8% / 13.6 s): both open on a concrete physical gag a stranger gets instantly (left hand only, cereal on the floor) with the ex in the frame by ~7 s and ~30 s length -> Theo (the weakest at 9 s avg) gets the same: a countable physical fail in the hook, not a feeling. Contact-sheet catches: on Jess, props must sit at y <= ~1120 (captions at y1500 hid the lower half of y1200 props); emoji in chat bubbles/stickers render as boxes (use text like 'k'); props right of x ~780 get cut by the camera push; the s3 notification hides stickers at y 560 from its line on (use y 800 after the notif line).",
+  "Nov 29 midday extras: Saturday's midday slot split: Malik's bonus broke out (1,780 views, 44 likes = his best post ever, beat his own Day episode) while Rosie (141), Wes (134) and History E8 (26, barely distributed) stayed under their Day episodes for a 4th day -> per 5d the Sunday weekly review should move/cut the Rosie/Wes/History midday slots, but keep Malik's. What Malik's winners share: a physical, countable fail in the first line with a family member or coach as the enforcer (left hand only, cereal on the floor) -> applied today to Malik (Mom froze his ball, 4/10 -> 9/10) and Rosie (onion test, 40 onions). Applied the 5l.4 real comment card at 0 s and ~10 s on Malik/Rosie with a 'X LEADS 1-0' vote-screen sticker. Contact-sheet catches: word captions at y1200 hide props placed at y1090-1250 on toon pages (put prop text at y<=1050 or as engine stickers at y 600/800), and props centered at y 960 cover the face."
  ],
  "facts": [
   {
@@ -2263,6 +2315,13 @@
    "source": "Keep America Beautiful, 2020 National Litter Study, Summary Report (May 2021)",
    "url": "https://kab.org/litter-study-summary-report-may-2021_final_05172021",
    "used": "Wes bonus Nov 29 (sticker + caption)",
+   "verified": "2026-11-29"
+  },
+  {
+   "fact": "Great Stink, summer 1858: the Thames stank of sewage in a hot summer; curtains/blinds in Parliament soaked in chloride of lime; The Times: members left the library 'each man with a handkerchief to his nose'; a bill to fund new sewers became law in 18 days; Bazalgette's brick-lined tunnels (completed 1875) still form the basis of London's sewers.",
+   "source": "London Museum 'The Great Stink of 1858'; Historic UK 'London's Great Stink' (Miriam Bibby)",
+   "url": "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858",
+   "used_in": "history e09 2026-11-29",
    "verified": "2026-11-29"
   }
  ],
