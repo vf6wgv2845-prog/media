@@ -78,15 +78,15 @@
  "series": {
   "theo": {
    "title": "Theo: 30 days until he sees his ex at the Christmas party",
-   "day": 13,
-   "last_post_date": "2026-11-29",
-   "last_media_id": "18136528057684067",
+   "day": 14,
+   "last_post_date": "2026-11-30",
+   "last_media_id": "18095167778222408",
    "image": "theo_haircut.jpg",
    "image_note": "Current look = theo_d02_clearskin.jpg (acne removed with an OpenCV cheek-smoothing edit). Big visual changes (hair, outfit, gym) need Leonardo in a live session; small ones can be image edits. Keep the face identical. Leonardo reference image for consistency: the original scruffy Theo generation (search 'scruffy and neglected' in Your Generations). theo_gaming.jpg = him gaming (Day 3). Nov 24: theo_d08_onebrow.jpg (left brow removed, regrowing ~2 weeks) and theo_d08_drawn.jpg (eyeliner brow) are cloud edits; a live session should give him clean, shaped brows once the story says they grew back. Nov 25: theo_d09_smile.jpg = subtle closed-mouth smile (cloud warp). Left brow still eyeliner/regrowing. Nov 26: NEW DEFAULTS theo_teeth_drawnbrow.jpg (real smile with visible teeth, eyeliner brow) and theo_teeth_clean.jpg (both brows); script pipeline/theo_teeth_edit.py <src> <out> applies the same smile to any front-facing Theo image.",
    "stats": {
     "Hair": 9,
     "Skin": 7,
-    "Style": 7,
+    "Style": 8,
     "Fitness": 8,
     "Confidence": 10
    },
@@ -103,13 +103,13 @@
     "Day 9 (Nov 25 ~5:59 PM ET) 17916808875502650: the smile. Vote: Smile 2 (5sta.r.angel 'the smile' D8 00:29 UTC, ivannn_720 latest '2' on Wed bonus 15:21 UTC = smile), Answer Maya 0. Whitening strips 3 h instead of 30 min (glowing, sore teeth; caption says don't), Maya: 'ur mom posted u' / 'why are ur teeth GLOWING' / 'they're fine'; mirror sticky notes ('smile with your eyes', looked like he saw a ghost); sister held up pizza -> real smile, Mom's take 15; Aunt Linda: 'who is this handsome stranger'. New cloud edits theo_d09_smile.jpg (OpenCV mouth-corner lift on d08_drawn), theo_d09_strips/mirror/card15 (PIL props). Style 4->5, Conf 10, glow-up 70%. 36.4 s (5j length test), speed 1.10, motion, captions y1380 (below his mouth), natural-question vote."
    ],
    "open_vote": {
-    "question": "IntelliStudy or tell Maya?",
+    "question": "Study with Maya or tailor the suit?",
     "type": "two_choice",
     "options": [
-     "Study for finals on IntelliStudy",
-     "Tell Maya the suit is for her"
+     "Study with Maya for finals",
+     "Get the suit tailored before Friday"
     ],
-    "note": "Day 14 vote: count comments on Day 13 (18136528057684067) + Mon AM bonus. Mom: finals Friday, no B = no party. Maya asked \"is it me\". If IntelliStudy wins, Day 14 genuinely shows Theo on intelli-study.com (real capture) + caption \"IntelliStudy (our own study app) link in bio\". Never resolve a 0-0 toward the app. Nov 30 AM: ivannn_720 'Tell maya' (D13, 02:02 UTC) -> Tell Maya leads 1-0."
+    "note": "Day 15 vote: count comments on Day 14 (18095167778222408) + Tue AM bonus. Finals Friday (no B = no party, suit padlocked with the grade as code). Maya: pass finals, then ask me properly. Jake asks Maya Friday. 5sta.r.angel keeps asking for study (2 'study' comments Nov 30)."
    },
    "cast": {
     "Maya": "his ex; Day 2 viewed his selfie story twice; Day 3 texted 'wait... was that you at the gym?' (first text in 4 months). New boyfriend coming to the party. Day 4: 'nice hair. you still haven't answered me' (he still hasn't replied).",
@@ -173,7 +173,8 @@
      "2026-11-24: +10 from comments=4, likes=3, shares=0, saves=0, views=399",
      "2026-11-25: +22 from comments=2, likes=2, shares=1, saves=0, views=1305",
      "2026-11-26: +5 from comments=2, likes=1, shares=0, saves=0, views=211",
-     "2026-11-28: +6 from comments=0, likes=3, shares=0, saves=0, views=381"
+     "2026-11-28: +6 from comments=0, likes=3, shares=0, saves=0, views=381",
+     "2026-11-29: +5 from comments=3, likes=1, shares=0, saves=0, views=148"
     ],
     "label": "AURA"
    },
@@ -323,6 +324,17 @@
      "length_s": 36.9,
      "cover": "DAY 13 / RACING STRIPE",
      "note": "$8 barber sneezed -> racing stripe; hat (Maya's mom: hats off at the party); only open chair next to Jake (filmed it); real fade (theo_haircut.jpg); Maya \"is it me\"; Mom notif finals Friday no B no party. IntelliStudy option in the Day 14 vote. No time jump."
+    },
+    {
+     "date": "2026-11-30",
+     "day": 14,
+     "media_id": "18095167778222408",
+     "video": "theo/day14.mp4",
+     "config": "pipeline/episodes/theo_d14.json",
+     "vote": "Tell Maya 1 (ivannn_720 'Tell maya' on D13, Nov 30 02:02 UTC) vs Study on IntelliStudy 1 (5sta.r.angel 'studyyyyy' D13 19:03 UTC + 'studyyyy' AM bonus 19:04 = 1 vote); tie -> earliest comment = Tell Maya",
+     "length_s": 36.0,
+     "cover": "DAY 14 / FOR UNCLE",
+     "note": "Autocorrect sent 'the suit is for Uncle'; locker next to Jake's; note in Jake's backpack; bus stop 'the suit's for you'; Maya: 'i know. ur mom told my mom. pass finals. then ask me'; Jake: 'i'm asking her friday'. Glow-up 84%. No IntelliStudy option in the Day 15 vote (Theo used it Nov 29)."
     }
    ],
    "image_note_nov29": "New default base: assets/theo_haircut.jpg (theo_teeth_clean warped with a vertical hair squash = the Day 13 fade; both brows). Pre-cut frames used theo_teeth_clean.jpg + an SVG \"racing stripe\"."
@@ -336,10 +348,10 @@
     "S3: 60 days recruiting, audience picks school",
     "S4: college season, then the draft"
    ],
-   "day": 13,
-   "last_post_date": "2026-11-29",
-   "last_media_id": "18018506198971305",
-   "image": "malik_d13_yes.jpg",
+   "day": 14,
+   "last_post_date": "2026-11-30",
+   "last_media_id": "18115921106182206",
+   "image": "malik_d14_film.jpg",
    "school": "Riverview High Eagles",
    "position": "guard",
    "age": 16,
@@ -347,17 +359,17 @@
     "Shooting": 5,
     "Handles": 9,
     "Defense": 6,
-    "Basketball IQ": 9,
+    "Basketball IQ": 10,
     "Confidence": 10
    },
    "open_vote": {
-    "question": "Cram with Tyler or Dez's film?",
+    "question": "IntelliStudy or Jada quizzes him?",
     "type": "two_choice",
     "options": [
-     "Cram chem with Tyler tonight",
-     "Watch Dez's film tonight"
+     "Last-minute chem review on IntelliStudy",
+     "Ask Jada to quiz him at the bus stop"
     ],
-    "note": "Day 14 vote: count comments on Day 13 (18018506198971305) + Mon midday bonus. Chem test Monday (no C = no tourney). Jada said yes: front row, ace ur test first. Dez texted her: saved u a seat on OUR side. Tourney Dec 4. IntelliStudy candidate next: Malik ~Dec 1-2. Nov 30 midday bonus: the printer ate the tests, chem test MOVED TO TUESDAY Dec 1 (tonight's vote still about tonight). Day 14 votes so far: 0 clean votes; y0ungest1ncharg3 (D13, Nov 30 13:24 UTC) said 'do chem while watching snippets of his film' = both (not counted for either side; replied asking which one). Tourney Fri Dec 4."
+    "note": "Day 15 vote (chem test Tue Dec 1; no C = no tourney Fri Dec 4): count comments on Day 14 (18115921106182206) + Tue midday bonus. If IntelliStudy wins, Day 15 shows a real intelli-study.com capture (chem: moles) + caption 'IntelliStudy (our own study app) link in bio'. Never resolve a 0-0 toward the app. Dez knows Malik studied his film (who told him?)."
    },
    "cast": {
     "Tyler": "best friend, made varsity (loyalty tension as Malik rises)",
@@ -420,7 +432,7 @@
     ]
    },
    "aura": {
-    "value": 85,
+    "value": 100,
     "max": 100,
     "label": "HYPE",
     "rules": {
@@ -459,7 +471,8 @@
      "2026-11-24: +1 from comments=0, likes=0, shares=0, saves=0, views=133",
      "2026-11-25: +7 from comments=2, likes=1, shares=0, saves=1, views=168",
      "2026-11-26: +1 from comments=0, likes=0, shares=0, saves=0, views=185",
-     "2026-11-28: +48 from comments=2, likes=26, shares=0, saves=1, views=1749"
+     "2026-11-28: +48 from comments=2, likes=26, shares=0, saves=1, views=1749",
+     "2026-11-29: +65 from comments=2, likes=36, shares=2, saves=1, views=1426"
     ],
     "note": "Same rules as Theo's aura: real engagement on the previous episode Reel only. Started at 10 on the first episode that uses the format."
    },
@@ -568,32 +581,43 @@
      "length_s": 34.9,
      "cover": "DAY 13 / C0ME 2 MY T",
      "note": "Left-handed note \"c0me 2 my t0urney??\" read as \"turkey\"; Tyler spelled it in basketballs, ran out at T; asked out loud in the library (shushed); Jada: okay, front row, ace ur test first; Coach Reyes \"that's one\"; Dez: \"saved u a seat on OUR side\". No time jump."
+    },
+    {
+     "date": "2026-11-30",
+     "day": 14,
+     "media_id": "18115921106182206",
+     "video": "malik/s1d14.mp4",
+     "config": "pipeline/episodes/malik_d14.json",
+     "vote": "0 clean votes: y0ungest1ncharg3 'do chem while watching snippets of his film' (D13, Nov 30 13:24 UTC) = both options, not counted for either; Mon midday bonus 0 comments -> crowd's choice cram with Tyler, with the commenter's 'both' idea as the rule",
+     "length_s": 40.0,
+     "cover": "DAY 14 / SHE'S NINE",
+     "note": "Cram at Tyler's: Tyler's sister (9) knows more; rule from y0ungest1ncharg3: 1 right answer = 10 s of Dez's film; 4 snacks gone, 0 right; Tyler's mom quizzes: 1 mole = 6.02 x 10^23 (Avogadro); 12 right = 2 min of film, Dez always goes left; Coach Reyes 'that's one'; Dez: 'who told u i go left'. OVR 79 (IQ 10). IntelliStudy option in the Day 15 vote (test day)."
     }
    ]
   },
   "rosie": {
    "title": "Rosie's 30 days to the city cook-off",
-   "day": 12,
-   "last_post_date": "2026-11-29",
-   "last_media_id": "18007560959991499",
-   "image": "rosie_d12_jammy.jpg",
+   "day": 13,
+   "last_post_date": "2026-11-30",
+   "last_media_id": "18351243448275341",
+   "image": "rosie_d13_egg.jpg",
    "age": 19,
    "job": "line cook",
    "stats": {
     "Knife skills": 6,
     "Flavor": 10,
-    "Plating": 8,
+    "Plating": 9,
     "Speed": 8,
     "Confidence": 9
    },
    "open_vote": {
-    "question": "Dee tastes it or Milo spies?",
+    "question": "Confront Milo or change the dish?",
     "type": "two_choice",
     "options": [
-     "Invite judge Dee to taste it",
-     "Send Milo to spy on Julian's dish"
+     "Confront Milo about the texts",
+     "Change her cook-off dish"
     ],
-    "note": "Day 13 vote: count comments on Day 12 (18007560959991499) + Mon midday bonus. Julian caught Milo at the back door (\"Milo. Home. Now.\"); Marco: \"who taught you this?\" Nov 30 midday: 0 comments on D12 or the Nov 29 bonus since the last run; Milo grounded but came in a nori-mustache disguise ('I can still spy'); Dee asked who's tasting the ramen."
+    "note": "Day 14 vote: count comments on Day 13 (18351243448275341) + Tue midday bonus. Milo = Julian's 'agent'. IntelliStudy candidate for Rosie: Day 15 vote (~Dec 1-2). Time jump due soon (17 days for 15 evenings)."
    },
    "cast": {
     "Chef Marco": "her boss, doubts her",
@@ -655,7 +679,7 @@
     ]
    },
    "aura": {
-    "value": 95,
+    "value": 100,
     "max": 100,
     "label": "BUZZ",
     "rules": {
@@ -694,7 +718,8 @@
      "2026-11-24: +1 from comments=0, likes=0, shares=0, saves=0, views=117",
      "2026-11-25: +20 from comments=2, likes=14, shares=0, saves=0, views=434",
      "2026-11-26: +16 from comments=0, likes=8, shares=1, saves=0, views=357",
-     "2026-11-28: +44 from comments=4, likes=27, shares=0, saves=1, views=1039"
+     "2026-11-28: +44 from comments=4, likes=27, shares=0, saves=1, views=1039",
+     "2026-11-29: +42 from comments=0, likes=29, shares=0, saves=0, views=1361"
     ],
     "note": "Same rules as Theo's aura: real engagement on the previous episode Reel only. Started at 10 on the first episode that uses the format."
    },
@@ -802,15 +827,26 @@
      "length_s": 32.0,
      "cover": "DAY 12 / RAMEN MUD",
      "note": "Noodles cooked in the broth -> mud; THE TRICK sticker (noodles in their own pot); egg 12 min rubber, 6.5 min + ice jammy; Marco \"who taught you this?\"; Julian at the back door. Real classic shoyu-style ramen recipe in caption. No time jump."
+    },
+    {
+     "date": "2026-11-30",
+     "day": 13,
+     "media_id": "18351243448275341",
+     "video": "rosie/d13.mp4",
+     "config": "pipeline/episodes/rosie_d13.json",
+     "vote": "0-0 (0 comments on D12 18007560959991499 or the Mon midday bonus) -> crowd's choice: invite judge Dee to taste it",
+     "length_s": 33.6,
+     "cover": "DAY 13 / THE SAME EGG",
+     "note": "Dee 40 min early, broth 40 min late; Milo over-seasoned bowl 1; soy-mirin egg 8 h = 10/10, broth 'give it a week'; Dee: 'Julian made me the SAME egg'; Milo's phone: Julian 'good work, agent' (Milo is Julian's spy; callback 'how does Julian know?'). Recipe in caption: ajitama (1/2 cup soy, 1/2 cup mirin, 1/2 cup water; 6.5 min eggs, ice, marinate 4-12 h). THE TRICK sticker. Skill 84%."
     }
    ]
   },
   "horde": {
    "title": "The Trash Horde: real litter pickup damages a zombie horde",
    "type": "story_plus_real_hauls",
-   "day": 7,
-   "last_post_date": "2026-11-29",
-   "last_media_id": "17918926086553611",
+   "day": 8,
+   "last_post_date": "2026-11-30",
+   "last_media_id": "18133895671695507",
    "count_comments_on": [
     "18086748809339674",
     "18360182398220303",
@@ -909,7 +945,8 @@
     "Nov 29 ~1:59 PM ET (extras midday): read every comment on all Horde posts Nov 28-29 (Windsor comments query Nov 28-29: no Horde comments; media_comments_count 0 on every Horde Reel incl. this morning's 18249566914315429) -> 0 hauls; totals unchanged (Butt Goblin 2,700 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes midday beat 18081918869409058 ('THE CUP TOOK HIS CHAIR', 19.3 s). Sunday main run does the boss result (5c.5).",
     "Nov 29 ~6:10 PM ET (main run): read every comment on all Horde posts Nov 22-29 (Windsor comments last 7 days: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (0 dmg, 0 cleaners; community-reported and verified both 0). Sunday boss result (5c.5): Butt Goblin survived at 2,700 HP -> horde spreads; new boss Wrapper Wraith 2,200 HP, deadline Sun Dec 6. Posted Wes Day 6 17918926086553611 (32.3 s) + it as a story + day card + teaser.",
     "Nov 30 ~7:58 AM ET (extras morning): read every comment on all Horde posts Nov 28-30 (Windsor comments Nov 28-30: no Horde comments; media_comments_count 0 on every Horde Reel incl. Wes D6 17918926086553611) -> 0 hauls; totals unchanged (Wrapper Wraith 2,200 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes AM bonus 18473825866190847 ('GHOST TOOK MY VEST', 33.9 s) with the 2024 ICC wrappers fact + 60-second challenge.",
-    "Nov 30 ~1:58 PM ET (extras midday): read every comment on all Horde posts Nov 28-30 (Windsor comments Nov 28-30 filtered to @thetrashhorde: none; media_comments_count 0 on every Horde Reel incl. Wes D6 and the AM bonus 18473825866190847) -> 0 hauls; totals unchanged (Wrapper Wraith 2,200 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes midday beat 18215687131323211 ('DECOY WES', 20.3 s)."
+    "Nov 30 ~1:58 PM ET (extras midday): read every comment on all Horde posts Nov 28-30 (Windsor comments Nov 28-30 filtered to @thetrashhorde: none; media_comments_count 0 on every Horde Reel incl. Wes D6 and the AM bonus 18473825866190847) -> 0 hauls; totals unchanged (Wrapper Wraith 2,200 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes midday beat 18215687131323211 ('DECOY WES', 20.3 s).",
+    "Nov 30 ~6:10 PM ET (main): read every comment on all Horde posts Nov 28-30 (Windsor: none; media_comments_count 0 on every Horde Reel) -> 0 hauls, totals unchanged (Wrapper Wraith 2,200 HP; community-reported 0, verified 0). Posted Wes Days 7-8 18133895671695507 ('IT ATE THE TRAP', 32.9 s): crowd's choice night patrol with Brooke (0 votes); Wraith hates light; leaf blower wrong way; 41 wrappers/2 bags; Cole 'WHY IS MY GIRLFRIEND IN MY PARK AT 2AM'; vest returned with note 'REAL HITS ONLY. -W'. Park clean 16% (story stat, not real damage)."
    ],
    "format": {
     "tiles": [
@@ -937,7 +974,7 @@
     "status": "live from 2026-11-25",
     "lead": "Wes (toon who 'wes', scene 'street', orange hi-vis vest)",
     "premise": "Wes threw one cup out his car window; it hit park ranger Cole, his ex Brooke's new boyfriend. The judge gave him 30 days of litter duty in the park. At night the trash comes alive (the Horde). Park spotless by Day 30 or he starts over.",
-    "day": 6,
+    "day": 8,
     "start_date": "2026-11-25",
     "voice": "am_fenrir",
     "speed": 1.15,
@@ -953,13 +990,13 @@
      "HORDE HP (real hauls only)"
     ],
     "open_vote": {
-     "question": "Truce with Cole or patrol with Brooke?",
+     "question": "Truce with Cole or Brooke on day shift?",
      "type": "two_choice",
      "options": [
       "Ask Cole for a truce",
-      "Night patrol with Brooke"
+      "Recruit Brooke for the day shift too"
      ],
-     "note": "Day 7 vote: count comments on Day 6 (17918926086553611) + Mon bonuses. Wes told Brooke the truth: their first-date lemonade cup, Brooke in Cole's truck at a red light, he panicked. Brooke: \"u threw OUR cup at my boyfriend??\" Cole: \"IS SHE CRYING OR LAUGHING.\" Slots: 24 days for 16 evenings -> a 2-day jump about every other evening (or a 3-day jump), never on the finale. Nov 30 AM: 0 votes (0 comments on any Horde post)."
+     "note": "Day 9 vote: count comments on Days 7-8 (18133895671695507) + Tue bonuses. 22 days left for 15 evenings -> keep jumping ~every other evening. Regen rule: +100 HP from Dec 1 for Nov 30 if 0 hits."
     },
     "cadence": "AM bonus beat, midday short beat (<=20 s chat or real-haul shout-out), evening Day N (RUNBOOK 5i). Tonight Nov 25: main run posts a bonus beat (not Day 2: Day 1 went up ~10 AM); Day 2 = Nov 26 evening.",
     "real_hauls": "5c counting/verification unchanged; every real haul = damage to HORDE HP + comment card + 'reinforcement @handle' in the story. Never invent hauls.",
@@ -1077,6 +1114,16 @@
       "vote": "Crowd's choice: 0 votes on Days 2-3 + Fri/Sat bonuses -> Let Brooke help",
       "length_s": 30.9,
       "cover": "DAY 5 / INTO THE POND"
+     },
+     {
+      "date": "2026-11-30",
+      "day": "7-8",
+      "media_id": "18133895671695507",
+      "video": "horde/story_d07.mp4",
+      "config": "pipeline/episodes/horde_story_d07.json",
+      "vote": "0-0 -> crowd's choice night patrol with Brooke",
+      "length_s": 32.9,
+      "cover": "DAY 8 / IT ATE THE TRAP"
      }
     ],
     "episodes_log": [
@@ -1097,16 +1144,16 @@
    "status": "live",
    "setup_needed": [],
    "title": "Jess: 30 days until her ex is the best man at her sister's wedding",
-   "day": 9,
-   "last_post_date": "2026-11-29",
-   "last_media_id": "18149917018578446",
-   "image": "jess_d09_box.jpg",
+   "day": 11,
+   "last_post_date": "2026-11-30",
+   "last_media_id": "18140347117644214",
+   "image": "jess_d10_mirror.jpg",
    "stats": {
     "Hair": 6,
     "Skin": 8,
-    "Style": 6,
+    "Style": 7,
     "Fitness": 6,
-    "Confidence": 9
+    "Confidence": 10
    },
    "upgrades_so_far": [
     "Day 2 (Nov 22, ~12:47 PM ET): facial. Vote (top_comment, 1/user + likes): Facial 4 (bajaj_rhea 1+1 like, lucyjtaylor73 'hair appointment or facial' 1+1), Hair 3 (finn1gann 1 + lucyjtaylor73's comment also counted 2), Diet 2 (a.cxxpss 1+1). Sheet mask slid into her mouth, spa left her red 2 h, eye bags gone. Facialist = Sienna, Ryan's new girlfriend ('omg wait. you're ryan's jess??'); Jess replied 'ha' again; Sienna followed her. Images: jess_d02_red/glow/side.jpg (toon).",
@@ -1115,13 +1162,13 @@
     "Day 5 (Nov 25 ~5:58 PM ET) 18103405238426994: the dress. Vote (1/user latest + likes): The dress 6 (tj_you_dont_know_me 'The dress!' 1+3 likes, a.cxxpss 'The dress' 1+1 like, both on D4), A date 0; Wed bonus 0 comments. Didn't zip; Mom + Chloe with two pairs of pliers; photo of the zipper sent to Ryan by mistake: 'is that the dress' / 'need the color. for my tie'; Jess: 'ha' (#6); Grandma (40 years a seamstress) let out the seams, it zipped; Grandma: 'now give me my seat back'. Chloe notif 'fitting is FRIDAY. did it zip??'. Looks jess_d05_pliers/wrongchat/grandma/zipped. Style 2->5, Conf 6, glow-up 58%. 25.7 s, baseline format unchanged (1-or-2 ask, no motion, captions y1500)."
    ],
    "open_vote": {
-    "question": "1 or 2?",
+    "question": "Read his speech or ask Ryan?",
     "type": "two_choice",
     "options": [
-     "Brunch with Sienna (get the tea)",
-     "Practice the bridal dance with Ryan"
+     "Sneak a look at Ryan's speech",
+     "Ask Ryan who it's about"
     ],
-    "note": "Day 10 vote (Day 10 = major twist episode, 5n.1.7): count comments on Day 9 (18149917018578446) + Mon AM bonus. 1=Brunch with Sienna, 2=Practice the bridal dance with Ryan. Open: bridal party dance = maid of honor (Jess) + best man (Ryan); Sienna is teaching Ryan (two left feet); Walter: \"now do it with the young man\"; ha count = 13; Grandma coaches from a lawn chair. Nov 30 AM: lucyjtaylor73 '1' (D9, 09:27 UTC) -> Brunch leads 1-0. T5 adopted: tonight's Day 10 uses the natural question."
+    "note": "Day 12 vote: count comments on Days 10-11 (18140347117644214) + Tue AM bonus. Open: Ryan's speech draft 4 'the one that got away'; he's practicing it at Jess's family house tonight (doorbell cliffhanger); ha count = 15; Sienna's rule 'chin up, hoodie off'. Natural-question wording (T5 adopted on episodes)."
    },
    "cast": {
     "Ryan": "her ex; dumped her by text; he's the best man at her sister Chloe's wedding (Day 30); invited by Chloe to family Thanksgiving (Nov 26), seated next to Jess (place card glued)",
@@ -1185,7 +1232,8 @@
      "2026-11-24: +64 from comments=4, likes=21, shares=3, saves=3, views=1562",
      "2026-11-25: +50 from comments=0, likes=27, shares=1, saves=1, views=1528",
      "2026-11-26: +18 from comments=2, likes=7, shares=0, saves=0, views=984",
-     "2026-11-28: +26 from comments=2, likes=10, shares=0, saves=0, views=1412"
+     "2026-11-28: +26 from comments=2, likes=10, shares=0, saves=0, views=1412",
+     "2026-11-29: +15 from comments=2, likes=6, shares=0, saves=1, views=418"
     ],
     "label": "AURA"
    },
@@ -1392,6 +1440,17 @@
      "length_s": 40.7,
      "cover": "DAY 9 / STEP #14",
      "note": "First 35-40 s Day episode (T3 adopted); baseline otherwise (af_bella 1.18, no motion, captions s3 y1500, 1-or-2 vote while T5 is pending). Walter (81) lesson in Grandma's living room: broke his shoe, 14 stepped-on toes, the dip (both backs clicked), Grandma from a lawn chair \"count out loud, Jessica\", one clean box step; Ryan: bridal party dance = \"u and me\"; ha #13; Sienna: \"ryan asked ME to teach HIM. two left feet\". No time jump (yesterday was one)."
+    },
+    {
+     "date": "2026-11-30",
+     "day": "10-11",
+     "media_id": "18140347117644214",
+     "video": "jess/d10.mp4",
+     "config": "pipeline/episodes/jess_d10.json",
+     "vote": "Brunch with Sienna 1 (lucyjtaylor73 '1' on D9, Nov 30 09:27 UTC, 0 likes) vs Practice with Ryan 0; Mon AM bonus 0 comments",
+     "length_s": 39.2,
+     "cover": "DAY 11 / THE TEA",
+     "note": "Time jump Days 10-11 (21 days left for 16 evenings; last jump Nov 28). Major twist episode: Sienna's tea = Ryan's best man speech (draft 4) is about 'the one that got away'; Day 11 Chloe: Ryan practices the speech tonight at their house; ha #15; Grandma on speaker; phones in the bread basket. T5 natural-question vote used on the Day episode for the first time ('Sneak a look at his speech, or ask Ryan who it's about? What should Jess do?', vote title 'HER MOVE?'). Baseline otherwise (af_bella 1.18, no motion, captions s3 y1500)."
     }
    ]
   },
@@ -1399,16 +1458,16 @@
    "status": "live",
    "setup_needed": [],
    "title": "Danny: he told the reunion group chat he's a rich, ripped, engaged CEO. 30 days to make the lies true.",
-   "day": 9,
-   "last_post_date": "2026-11-29",
-   "last_media_id": "17941455852125397",
-   "image": "danny_d08_tara.jpg",
+   "day": 10,
+   "last_post_date": "2026-11-30",
+   "last_media_id": "18136877926784327",
+   "image": "danny_d10_ceo.jpg",
    "stats": {
     "Body": 6,
     "Money": 6,
-    "Style": 3,
+    "Style": 4,
     "Lies": 8,
-    "Confidence": 8
+    "Confidence": 9
    },
    "upgrades_so_far": [
     "Day 2 (Nov 22): CEO. Vote: CEO 5-0 (jagongetemm 1+2 likes, sisilia_ammar13 1+1). Renamed kiosk 'Danny Tech Solutions', Comic Sans business cards, $14 revenue vs $90 cards, mom = only employee asking for a raise. Brock asked the company name; Kayla: 'wait the kiosk at the mall?? he fixed my phone today'. Brock typing. LIES TRUE tile 0.5/3. Images danny_d02_ceo/shock.jpg.",
@@ -1417,13 +1476,13 @@
     "Day 5 (Nov 25 ~6:07 PM ET) 18090873785322193: get ripped = crowd's choice (0 votes on D4, Tue + Wed bonuses; only our own comment). 4/100 push-ups, Mom stepped over him with laundry; Brock: 'heard ur getting ripped lol' / 'turkey trot tmrw. 5k' / 'loser pays the reunion bar tab'; Danny: 'deal' (never ran a 5K); jogged to the end of the street, $9.40 ride back; real plan run 1 / walk 2 -> 2 miles; Tara: 'fyi my brother's been training since june'. Looks danny_d05_pushup/text/ride/run/june (tee, headband). Body 2->4, Conf 7. 37.7 s, speed 1.10, motion, natural-question vote, send sticker."
    ],
    "open_vote": {
-    "question": "Dinner with Tara or tell the truth?",
+    "question": "Tell the chat or keep the secret?",
     "type": "two_choice",
     "options": [
-     "Say yes to dinner with Tara",
-     "Tell Tara the CEO thing is a lie"
+     "Tell the reunion group chat the truth",
+     "Keep the secret and make the lies real with Tara"
     ],
-    "note": "Day 10 vote (major twist episode): count comments on Days 8-9 (17941455852125397) + Mon AM bonus. Lost the rematch 52 vs 100 -> owes $2,280, has $101. Tara: dinner Friday, NOT a business meeting. Brock: \"she told me. friday. i'm coming.\" Nov 30 AM count: Dinner 1 (certified._hitman 'Definitely dinner' on D8-9, Nov 29 23:52 UTC), Truth 1 (h.nguy3n07 '@30daystothereunion the truth' + 'Always be honest' on the Sun bonus, Nov 30 00:35 UTC = 1 vote). Tie -> earliest = dinner unless more votes come."
+    "note": "Day 11 vote: count comments on Day 10 (18136877926784327) + Tue AM bonus. Tara knows (not a CEO, phone kiosk); Brock doesn't; Danny owes Brock $2,280. Next Danny IntelliStudy option not before Dec 2. Time jump due next (20 days for 15 evenings)."
    },
    "cast": {
     "Brock": "high-school bully, now a realtor; doubts him in the group chat; Nov 25 bonus: got his phone fixed at the kiosk (full price + tax), left a 1-star review 'Fast. Rude. Would come back.'; Nov 25 D5: challenged Danny to the Thanksgiving turkey trot 5K, loser pays the reunion bar tab; 'training since June' (per Tara).",
@@ -1486,7 +1545,8 @@
      "2026-11-24: +5 from comments=0, likes=1, shares=0, saves=0, views=466",
      "2026-11-25: +44 from comments=5, likes=24, shares=0, saves=0, views=1575",
      "2026-11-26: +29 from comments=4, likes=12, shares=0, saves=1, views=1064",
-     "2026-11-28: +15 from comments=2, likes=7, shares=0, saves=1, views=379"
+     "2026-11-28: +15 from comments=2, likes=7, shares=0, saves=1, views=379",
+     "2026-11-29: +10 from comments=2, likes=6, shares=0, saves=0, views=276"
     ],
     "label": "AURA"
    },
@@ -1606,6 +1666,17 @@
      "length_s": 37.0,
      "cover": "DAY 9 / FACE, MEET MAT",
      "note": "Time jump Days 8-9 (5r.1: 23 days for 17 evenings). Coach Tara, no cocoa, her garage at 90F = \"the chamber\" (h.nguy3n07 credited on screen + caption); rematch at the old school gym: Danny 52, Brock 100 one-armed while texting; owes $2,280 / has $101; Tara: dinner Friday, not a business meeting; Brock: \"i'm coming\"."
+    },
+    {
+     "date": "2026-11-30",
+     "day": 10,
+     "media_id": "18136877926784327",
+     "video": "danny/d10.mp4",
+     "config": "pipeline/episodes/danny_d10.json",
+     "vote": "Dinner 1 (certified._hitman 'Definitely dinner' on D8-9, Nov 29 23:52 UTC) vs Truth 1 (h.nguy3n07 '@30daystothereunion the truth' + 'Always be honest' on Sun bonus, Nov 30 00:35 UTC); tie -> earliest = dinner; Mon AM bonus 0 comments",
+     "length_s": 35.3,
+     "cover": "DAY 10 / SHE KNEW",
+     "note": "Major twist episode (Day 10). $90 steakhouse, he has $113, sparkling water $8; Brock at table 6 ordered lobster on Danny's tab, sent it back twice; Tara ordered one steak two forks and paid; twist: Tara googled him on day one (phone kiosk, 5th St) and came anyway ('$101 in cocoa to spite my brother? that's a CEO'); Brock: 'why is she smiling'. The truth commenter (h.nguy3n07) shown as a card at the reveal. No time jump (yesterday was one)."
     }
    ]
   },
@@ -2318,6 +2389,26 @@
    "date": "2026-11-30",
    "run": "extras midday",
    "note": "Midday slot results (Windsor, ~20-26 h): Rosie Sun bonus 1,318 views / 29 likes (= her D12 1,358; first midday Rosie breakout, onion test = physical countable fail), Malik Sun bonus 391 / 2 likes (vs Sat bonus 1,794 and D13 1,347), Wes midday 118, History E9 150 (E8 Pig War 26). Posted today: Malik bonus 18062129015809699 (32.1 s, 'THE PRINTER ATE IT'), Rosie bonus 18127535158724693 (33.6 s, 'THE NORI MUSTACHE'), Wes midday 18215687131323211 (20.3 s, 'DECOY WES'), History E10 17943887187402657 (35.5 s, '1835 / MOON BAT-PEOPLE')."
+  },
+  {
+   "date": "2026-11-30",
+   "run": "main evening",
+   "24h_numbers": {
+    "jess_d09 (~24 h, cached)": "418 views / 329 reach / 6 likes / 2 comments / 1 save / 40.2% skip / 12.3 s avg  <- far under her 1,400 baseline; cache may be stale (no force refresh on trial)",
+    "jess_bonus_1130 (T6 loop, ~10 h)": "1,330 / 1,031 / 8 likes / 0 comments / 1 save / 31.3% / 17.3 s",
+    "theo_d13 (~24 h)": "148 / 135 / 1 like / 3 comments / 53.4% / 7.4 s",
+    "theo_bonus_1130 (~10 h)": "139 / 119 / 2 likes / 1 comment / 53.8% / 7.6 s",
+    "danny_d08-09 (~24 h)": "276 / 245 / 6 likes / 2 comments / 35.8% / 8.4 s",
+    "danny_bonus_1130 (~10 h)": "1,550 / 1,249 / 35 likes / 0 comments / 33.9% / 15.7 s  <- Danny's best Reel ever",
+    "malik_d13 (~24 h)": "1,426 / 1,041 / 36 likes / 2 comments / 2 shares / 1 save / 33.1% / 21.5 s",
+    "malik_bonus_1130m (~4 h)": "156 / 133 / 0 / 46.6% / 10.2 s",
+    "rosie_d12 (~24 h)": "1,361 / 1,114 / 29 likes / 0 comments / 29.8% / 13.7 s",
+    "rosie_bonus_1130m (~4 h)": "148 / 122 / 4 likes / 37.1% / 10.3 s",
+    "horde_d06 (~24 h)": "126 / 117 / 1 like / 28.4% / 7.0 s",
+    "horde_bonus_1130 / midday": "119 / 74 views, 44.8% / 69.4% skip",
+    "history_e10 (~4 h)": "0 views in cache (posted 18:59 UTC)"
+   },
+   "note": "Followers: Theo 25 (+1), Jess 11, Danny 5, Rosie 3, Malik 2 (+1), IntelliStudy 1, Horde 0, History 0. Windsor numbers are cached (trial plan can't force refresh), so the newest posts read low."
   }
  ],
  "lessons": [
@@ -2371,7 +2462,8 @@
   "Nov 29 midday extras: Saturday's midday slot split: Malik's bonus broke out (1,780 views, 44 likes = his best post ever, beat his own Day episode) while Rosie (141), Wes (134) and History E8 (26, barely distributed) stayed under their Day episodes for a 4th day -> per 5d the Sunday weekly review should move/cut the Rosie/Wes/History midday slots, but keep Malik's. What Malik's winners share: a physical, countable fail in the first line with a family member or coach as the enforcer (left hand only, cereal on the floor) -> applied today to Malik (Mom froze his ball, 4/10 -> 9/10) and Rosie (onion test, 40 onions). Applied the 5l.4 real comment card at 0 s and ~10 s on Malik/Rosie with a 'X LEADS 1-0' vote-screen sticker. Contact-sheet catches: word captions at y1200 hide props placed at y1090-1250 on toon pages (put prop text at y<=1050 or as engine stickers at y 600/800), and props centered at y 960 cover the face.",
   "Nov 29 evening (weekly review): every 1,000+ Reel this week cleared skip <= ~33% AND avg watch >= ~11.5 s (Jess all 12, Theo D9, Danny D5/D6, Malik Sat bonus + D11-12, Rosie D11); every Reel above ~40% skip stayed under 450. What the breakouts share: a physical, countable fail in the first line (left hand only, a sobbing dishwasher, 52 vs 100 push-ups), the ex in a chat by ~6-7 s, 30-37 s. Theo bonuses are the weakest format on any story page (44-62% skip, 6-9 s): the 3D face + a feeling-based hook (\"4 people asked\") loses; his Day episodes do better. Applied tonight: concrete fail hooks on all six (\"She broke his shoe\", \"Racing stripe\", \"Danny did 52\", \"c0me 2 my t0urney\", \"Now it's mud\", \"it was THEIR cup\"). Contact-sheet catches: the calendar at x840/y860 covered hook lines (moved to x230/y1480); s3 stickers at y800 land on the toon faces after the camera push (use y560-600); a comment card at y470 collides with the notification once the notif line has passed (put cards before notif_line); \"Why he threw the cup:\" overflowed (<= ~17 chars per hook line at size); \"DAYS 8-9\" overflows the cover (use the last day number).",
   "Nov 30 AM extras: Jess T5 (natural-question vote, no '1 or 2') PASSED at 24 h (1,405 views, 30.4% skip, 17.7 s avg) -> Day episodes use the natural question from Day 10. Warning sign: Jess D9 (first 40.7 s Day episode, hook 'Day 9: you voted dance lessons...' line 1 in the caption) sits at 295 views / 39.8% skip after 8.5 h, far below every earlier Jess episode at that age; if it's still under ~800 at 24 h, the evening run should go back to 25-30 s Day episodes and open on the physical fail (not the vote recap). Theo's Sun bonus (feeling hook '4 people asked') was 61.9% skip / 5.9 s: today's Theo bonus opens on a physical, countable fail (padlocked suit, 3 codes) per the weekly review. Contact-sheet catches: on Jess toon frames the extra-SVG y maps ~0.75x after the camera framing (y1090 lands on her chin, y1290 below the chest); props right of x ~760 are still cut by the push; vote-screen hints over ~30 chars overflow (keep 'X  or  Y' <= ~28 chars); stickers over ~40 chars at size 32+ overflow the width.",
-  "Nov 30 midday extras: Rosie's midday bonus finally broke out (Sun onion test 1,318 views, same as her Day episode) while Malik's Sun bonus (Mom froze his ball, quiz scores) fell to 391 after Saturday's 1,794: both opened on a physical countable fail, so the difference is likely the vote/comment card (Rosie: a real 'Ramen' card) and a single absurd image (40 onions, sobbing dishwasher) vs Malik's paper quiz scores. Applied today: one absurd central object per bonus (printer eating 32 tests, a nori mustache, a trash-bag decoy, moon bat-people), and Malik's real 'do both' comment drove the bonus beat (without deciding the vote). Contact-sheet catches: the engine's notification stays on screen for the rest of s3 once it appears (put it on the LAST s3 line or keep top-of-frame stickers below y ~600); toon chips at extra-y ~960-1000 land on the mouth (use y >= 1400 for chips, it maps to ~1050-1100); a cover subtitle over ~16 chars at that size overflows ('BAT-PEOPLE ON THE MOON' -> 'MOON BAT-PEOPLE')."
+  "Nov 30 midday extras: Rosie's midday bonus finally broke out (Sun onion test 1,318 views, same as her Day episode) while Malik's Sun bonus (Mom froze his ball, quiz scores) fell to 391 after Saturday's 1,794: both opened on a physical countable fail, so the difference is likely the vote/comment card (Rosie: a real 'Ramen' card) and a single absurd image (40 onions, sobbing dishwasher) vs Malik's paper quiz scores. Applied today: one absurd central object per bonus (printer eating 32 tests, a nori mustache, a trash-bag decoy, moon bat-people), and Malik's real 'do both' comment drove the bonus beat (without deciding the vote). Contact-sheet catches: the engine's notification stays on screen for the rest of s3 once it appears (put it on the LAST s3 line or keep top-of-frame stickers below y ~600); toon chips at extra-y ~960-1000 land on the mouth (use y >= 1400 for chips, it maps to ~1050-1100); a cover subtitle over ~16 chars at that size overflows ('BAT-PEOPLE ON THE MOON' -> 'MOON BAT-PEOPLE').",
+  "Nov 30 evening: every 1,000+ Reel today kept skip <= ~34% AND avg watch >= ~13.5 s (Danny Mon bonus 1,550 / 15.7 s, Malik D13 1,426 / 21.5 s at 40 s, Rosie D12 1,361 / 13.7 s, Jess bonus 1,330 / 17.3 s). The opener that won: a money/number stake in the first line (Danny '$90 steakhouse. He has $101.'). Applied tonight: number-first hooks on every page (Danny '$90 steakhouse / He has $113', Malik 'Tyler's sister is 9', Theo 'Autocorrect: for Uncle'), 33-40 s sitcom length kept. Theo stays the weak page (53% skip): still one 3D face; new images needed from Boris."
  ],
  "facts": [
   {
@@ -2777,9 +2869,21 @@
    "date": "2026-11-29",
    "episode": "Day 13 (18136528057684067)",
    "option": "Study for finals on IntelliStudy (vs Tell Maya the suit is for her)",
+   "result": "lost (1-1 tie; tie rule = earliest comment, which was Tell Maya)",
+   "votes": {
+    "Study for finals on IntelliStudy": 1,
+    "Tell Maya the suit is for her": 1
+   },
+   "note": "Theo's first use. Story reason: Mom says finals Friday, no B = no party. Caption: \"IntelliStudy (our own study app) link in bio\". Only account using it today. Next candidates: Malik (Dec 1-2), Rosie (Dec 2-3). | Nov 30 evening: 1-1 (5sta.r.angel 'studyyyyy' 19:03 UTC + 'studyyyy' on the AM bonus = 1 vote; ivannn_720 'Tell maya' 02:02 UTC = earlier). D13 (with the option) at ~24 h in cache: 148 views / 53.4% skip / 7.4 s avg vs D11-12 381 / 39.9% / 9.3 s; the AM bonus with the option 139 / 53.8%. Theo's numbers dropped but his bonus without the option (Nov 29) was also 61.9% skip, so not clearly caused by the option; it did produce Theo's only 2 study-related comments. Next Theo use not before Dec 3."
+  },
+  {
+   "series": "malik",
+   "date": "2026-11-30",
+   "episode": "Day 14 (18115921106182206)",
+   "option": "Last-minute chem review on IntelliStudy (vs Ask Jada to quiz him at the bus stop)",
    "result": "pending (count on next run)",
    "votes": null,
-   "note": "Theo's first use. Story reason: Mom says finals Friday, no B = no party. Caption: \"IntelliStudy (our own study app) link in bio\". Only account using it today. Next candidates: Malik (Dec 1-2), Rosie (Dec 2-3)."
+   "note": "Malik's 2nd use (first won 1-0 on Nov 25 -> real capture in D10). Story reason: chem test Tue Dec 1, no C = no tourney. Caption: 'IntelliStudy (our own study app) link in bio'. Only account using it today. Next candidates: Rosie (Dec 1-2 vote), Danny (Dec 2+), Jess last."
   }
  ],
  "plan_nov25_night": "Boris live: Jess unchanged; per-account soft shifts in RUNBOOK 5m (Theo needs a live image session; Danny = rom-com rivalry with Tara/Brock; Malik = high-school drama with basketball backdrop; Rosie = rom-com rivalry vs Julian; Horde = Wes story first, real game in background; History = recurring host Gus (toon 'gus'); IntelliStudy = Kai's IGCSE -> IB story series (toon 'kai') + 1 niche demo/day).",
