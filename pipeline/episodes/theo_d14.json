@@ -1,0 +1,417 @@
+{
+ "image": "theo_d14_hook.jpg",
+ "cx": -0.12,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "pill": "SEASON 1  •  DAY 14 / 30",
+ "accent": [
+  214,
+  48,
+  64
+ ],
+ "hook": [
+  "He told Maya.",
+  "Autocorrect:",
+  "\"for Uncle.\""
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 14: Tell Maya.",
+ "sub_line": "You voted  •  tell Maya",
+ "stats": [
+  [
+   "Hair",
+   9
+  ],
+  [
+   "Skin",
+   7
+  ],
+  [
+   "Style",
+   8
+  ],
+  [
+   "Fitness",
+   8
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Jake",
+  "msg": "heard u asked maya. cute. i'm asking her friday",
+  "emoji": "",
+  "color": [
+   235,
+   80,
+   95
+  ]
+ },
+ "notif_line": 5,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "22 days.",
+   "Smile: fixed."
+  ],
+  "Top comment = tomorrow's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment 1 or 2"
+ ],
+ "options": [
+  [
+   "📚",
+   "Study with Maya for finals"
+  ],
+  [
+   "🧵",
+   "Get the suit tailored before Friday"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: tell Maya the suit is for her. He typed it. Autocorrect sent: the suit is for Uncle."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Maya texted. Uncle who? Your uncle is in Florida."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Plan two: tell her at her locker. Jake's locker is next to hers."
+   ],
+   [
+    0.1,
+    "Plan three: a note in her backpack. It was Jake's backpack."
+   ],
+   [
+    0.1,
+    "Plan four: the bus stop. Out loud. The suit's for you."
+   ],
+   [
+    0.1,
+    "Maya: I know. Your mom told my mom. Pass finals. Then ask me properly."
+   ],
+   [
+    0.1,
+    "Glow-up plus two. Then Jake: heard you asked Maya. Cute."
+   ],
+   [
+    0.1,
+    "I'm asking her Friday."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Study with Maya for finals, or get the suit tailored before Friday? What should Theo do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "17",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "84%",
+    "from": "82%",
+    "at": [
+     "s3",
+     4
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1180,
+  "keywords": [
+   "maya",
+   "autocorrect",
+   "uncle",
+   "locker",
+   "jake's",
+   "note",
+   "backpack",
+   "bus",
+   "stop",
+   "suit's",
+   "you",
+   "mom",
+   "finals",
+   "properly",
+   "plus",
+   "two",
+   "cute",
+   "friday"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "ivannn_720",
+   "text": "Tell maya",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "delay": 0.3,
+   "user": "ivannn_720",
+   "text": "Tell maya",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.0
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "17",
+   "label": "PARTY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "-7,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "JAKE. AGAIN.",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": -5,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "WRONG BACKPACK",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 76,
+   "hold": 1.6,
+   "delay": 1.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "+3,000 AURA",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 86,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "PROPERLY??",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 2.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO GOT AUTOCORRECTED",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 36,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 14",
+  "FOR UNCLE"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Maya",
+  "sub": "the ex",
+  "msgs": [
+   [
+    "me",
+    "the suit is for Uncle"
+   ],
+   [
+    "them",
+    "uncle who??"
+   ],
+   [
+    "them",
+    "ur uncle is in florida"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "STUDY W/ MAYA  or  TAILOR THE SUIT"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "theo_d14_chat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "theo_d14_locker.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "theo_d14_note.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "theo_d14_said.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "theo_d14_maya.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "theo_d14_jake.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "theo_d14_hook.jpg"
+  }
+ ],
+ "notif_y": 380,
+ "motion": true,
+ "cover_image": "theo_d14_hook.jpg"
+}

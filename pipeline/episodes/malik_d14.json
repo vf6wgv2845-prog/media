@@ -1,0 +1,397 @@
+{
+ "image": "malik_d14_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "pill": "SEASON 1  •  DAY 14 / 30",
+ "accent": [
+  232,
+  120,
+  30
+ ],
+ "hook": [
+  "Chem test tomorrow.",
+  "Tyler's sister is 9.",
+  "She knows more."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 14: Cram with Tyler.",
+ "sub_line": "Crowd's choice  •  cram, film = reward",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   9
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Dez",
+  "msg": "nice notes. who told u i go left",
+  "emoji": "",
+  "color": [
+   235,
+   80,
+   95
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "📱",
+   "Last-minute chem review on IntelliStudy"
+  ],
+  [
+   "🚌",
+   "Ask Jada to quiz him at the bus stop"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "No clean votes, so the crowd's choice: cram chem at Tyler's. Chem test is tomorrow. Tyler's sister is nine. She knows more."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Tyler's rule, from one of you: one right answer, ten seconds of Dez's film."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Hour one. Four snacks. Zero snacks left. Zero right answers."
+   ],
+   [
+    0.1,
+    "Tyler's mom took over. Loudly. One mole? Six point oh two times ten to the twenty-third."
+   ],
+   [
+    0.1,
+    "Twelve right. Two minutes of film. Dez always goes left. Coach Reyes: that's one."
+   ],
+   [
+    0.1,
+    "Then Dez texted. Nice notes. Who told you I go left?"
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "A last-minute chem review on IntelliStudy, or Jada quizzes him at the bus stop? What should Malik do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAY",
+    "value": "14/30",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "OVR",
+    "value": "79",
+    "from": "78",
+    "at": [
+     "s3",
+     2
+    ],
+    "color": [
+     255,
+     150,
+     60
+    ]
+   },
+   {
+    "label": "HYPE",
+    "value": "100/100",
+    "from": "85/100",
+    "at": [
+     "s1",
+     0
+    ],
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "chem",
+   "tomorrow",
+   "tyler's",
+   "nine",
+   "snacks",
+   "zero",
+   "mom",
+   "mole",
+   "six",
+   "point",
+   "twelve",
+   "film",
+   "dez",
+   "left",
+   "one"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "delay": 0.2,
+   "user": "y0ungest1ncharg3",
+   "text": "do chem while watching snippets of his film",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.6
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "4",
+   "label": "TOURNEY IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 470,
+   "angle": -2,
+   "size": 56,
+   "hold": 2.2,
+   "delay": 0.1,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "SNACKS: 0",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 5,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.4
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "6.02 x 10^23",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 84,
+   "hold": 1.6,
+   "delay": 2.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "THAT'S ONE.",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 2.6
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "HOW??",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 1.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND CRAMMING TONIGHT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 40,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 14",
+  "SHE'S NINE"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Tyler",
+  "sub": "teammate",
+  "msgs": [
+   [
+    "them",
+    "the rule:"
+   ],
+   [
+    "them",
+    "1 right answer = 10 sec of dez's film"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "INTELLISTUDY  or  JADA QUIZZES HIM"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "malik_d14_tyler.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "malik_d14_snacks.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "malik_d14_mom.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "malik_d14_film.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "malik_d14_dez.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "malik_d14_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "malik_d14_hook.jpg"
+}

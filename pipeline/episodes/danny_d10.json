@@ -1,0 +1,431 @@
+{
+ "image": "danny_d10_hook.jpg",
+ "cx": -0.12,
+ "voice": "am_adam",
+ "speed": 1.1,
+ "pill": "DAY 10 / 30",
+ "accent": [
+  90,
+  150,
+  240
+ ],
+ "hook": [
+  "$90 steakhouse.",
+  "He has $113.",
+  "Brock sat behind him."
+ ],
+ "hook_emoji": "",
+ "name_line": "Day 10: Dinner with Tara.",
+ "sub_line": "You voted  •  dinner with Tara",
+ "stats": [
+  [
+   "Body",
+   6
+  ],
+  [
+   "Money",
+   6
+  ],
+  [
+   "Style",
+   4
+  ],
+  [
+   "Lies",
+   8
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Brock",
+  "msg": "why is she smiling. what did u do",
+  "emoji": "",
+  "color": [
+   235,
+   80,
+   95
+  ]
+ },
+ "notif_line": 5,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "27 days.",
+   "Lies true: 0.75/3."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "📣",
+   "Tell the reunion group chat the truth"
+  ],
+  [
+   "🤫",
+   "Keep the secret and make the lies real with Tara"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: dinner with Tara. Ninety dollar steakhouse. He has a hundred thirteen. Sparkling water: eight."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Brock texted. Table six. Right behind you. Ordered the lobster. Your tab, CEO?"
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Brock sent the lobster back. Twice."
+   ],
+   [
+    0.1,
+    "Tara ordered for both. One steak. Two forks."
+   ],
+   [
+    0.1,
+    "The check came. Danny reached. Tara was faster."
+   ],
+   [
+    0.1,
+    "Then she said it. I googled you on day one. Phone kiosk. Fifth Street."
+   ],
+   [
+    0.1,
+    "You made a hundred and one dollars in cocoa to spite my brother? That's a CEO."
+   ],
+   [
+    0.1,
+    "Then Brock. Why is she smiling. What did you do."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Tell the reunion chat the truth, or keep the secret and make the lies real with Tara? What should Danny do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "21",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "MONEY",
+    "value": "6/10",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "lobster",
+   "twice",
+   "tara",
+   "steak",
+   "forks",
+   "check",
+   "faster",
+   "googled",
+   "day",
+   "one",
+   "kiosk",
+   "fifth",
+   "cocoa",
+   "spite",
+   "ceo",
+   "brock",
+   "smiling"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "certified._hitman",
+   "text": "Definitely dinner",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "delay": 0.3,
+   "user": "h.nguy3n07",
+   "text": "Always be honest",
+   "likes": 0,
+   "y": 470,
+   "hold": 2.2
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "21",
+   "label": "REUNION IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "LOBSTER: $64",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.8,
+   "delay": 1.8
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "-8,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 5,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 0.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "TWO FORKS",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 1.0
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "TOO SLOW",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 96,
+   "hold": 1.6,
+   "delay": 1.0,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "SHE KNEW",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "+10,000 AURA",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 84,
+   "hold": 1.6,
+   "delay": 2.4
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO SPLITS ONE STEAK",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 38,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 10",
+  "SHE KNEW"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Brock",
+  "sub": "the bully",
+  "msgs": [
+   [
+    "them",
+    "table 6. right behind u"
+   ],
+   [
+    "them",
+    "ordered the lobster"
+   ],
+   [
+    "them",
+    "ur tab ceo?"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "TELL THE CHAT  or  KEEP THE SECRET"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "danny_d10_brock.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "danny_d10_lobster.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "danny_d10_forks.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "danny_d10_check.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "danny_d10_knew.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "danny_d10_ceo.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 5,
+   "image": "danny_d10_smiling.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "danny_d10_ceo.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "danny_d10_knew.jpg"
+}

@@ -1,0 +1,421 @@
+{
+ "image": "wes_d07_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_fenrir",
+ "speed": 1.15,
+ "pill": "SEASON 1  •  DAYS 7-8 / 30",
+ "accent": [
+  140,
+  255,
+  90
+ ],
+ "hook": [
+  "Candy bar trap.",
+  "The Wraith ate it.",
+  "Left the wrapper."
+ ],
+ "hook_emoji": "",
+ "name_line": "Days 7-8: Night patrol.",
+ "sub_line": "Crowd's choice  •  patrol with Brooke",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Ranger Cole",
+  "msg": "WES. WHY IS MY GIRLFRIEND IN MY PARK AT 2AM.",
+  "emoji": "",
+  "color": [
+   60,
+   110,
+   71
+  ]
+ },
+ "notif_line": 4,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🤝",
+   "Ask Cole for a truce"
+  ],
+  [
+   "🦺",
+   "Recruit Brooke for the day shift too"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Nobody voted, so the crowd's choice: night patrol with Brooke. His trap: a candy bar. The Wraith ate it. Left the wrapper."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Brooke texted. Outside the gate. Brought two flashlights. And your vest? No."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Then Brooke found out: the Wraith hates light."
+   ],
+   [
+    0.1,
+    "Wes grabbed a leaf blower. Wrong way. Forty wrappers. In his face."
+   ],
+   [
+    0.1,
+    "Two A M: forty-one wrappers. Two bags. Park cleaner."
+   ],
+   [
+    0.1,
+    "Day eight. Headlights. Cole. Wes. Why is my girlfriend in my park at two A M."
+   ],
+   [
+    0.1,
+    "Then, on the bench: his vest. And a note. Real hits only. W."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Ask Cole for a truce, or recruit Brooke for the day shift too? What should Wes do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "22",
+    "from": "24",
+    "at": [
+     "s3",
+     3
+    ],
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "PARK CLEAN",
+    "value": "16%",
+    "from": "12%",
+    "at": [
+     "s3",
+     2
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "HORDE HP",
+    "value": "2,200",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "brooke",
+   "wraith",
+   "light",
+   "leaf",
+   "blower",
+   "wrong",
+   "forty",
+   "face",
+   "forty-one",
+   "bags",
+   "cole",
+   "girlfriend",
+   "two",
+   "vest",
+   "note",
+   "real",
+   "hits"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "24",
+   "label": "DAYS LEFT",
+   "x": 230,
+   "y": 1480,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 470,
+   "angle": -2,
+   "size": 56,
+   "hold": 2.2,
+   "delay": 0.1,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "NO VEST",
+   "bg": [
+    224,
+    90,
+    140
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.8,
+   "delay": 2.0
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "IT HATES LIGHT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": 5,
+   "size": 76,
+   "hold": 1.6,
+   "delay": 0.8,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "-9,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 1.4
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "PARK CLEAN +4%",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 80,
+   "hold": 1.6,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "REAL HAULS ONLY: COMMENT YOURS + CITY",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 760,
+   "angle": -3,
+   "size": 40,
+   "hold": 2.4,
+   "delay": 2.0,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO'D BRING THE FLASHLIGHT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 34,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 8",
+  "IT ATE THE TRAP"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Brooke",
+  "sub": "the ex",
+  "msgs": [
+   [
+    "them",
+    "outside the gate"
+   ],
+   [
+    "them",
+    "brought 2 flashlights"
+   ],
+   [
+    "them",
+    "and ur vest?? no"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "TRUCE  or  BROOKE ON DAYS"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "wes_d07_brooke.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "wes_d07_light.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "wes_d07_blower.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "wes_d07_bags.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "wes_d07_cole.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "wes_d07_note.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "wes_d07_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "wes_d07_hook.jpg"
+}

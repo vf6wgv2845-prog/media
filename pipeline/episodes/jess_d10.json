@@ -1,0 +1,475 @@
+{
+ "image": "jess_d10_hook.jpg",
+ "cx": -0.12,
+ "voice": "af_bella",
+ "speed": 1.18,
+ "pill": "DAYS 10-11 / 30",
+ "accent": [
+  236,
+  110,
+  160
+ ],
+ "hook": [
+  "Brunch for the tea.",
+  "Sienna spilled it.",
+  "On Jess. Literally."
+ ],
+ "hook_emoji": "",
+ "name_line": "Days 10-11: The tea.",
+ "sub_line": "You voted  •  brunch with Sienna",
+ "stats": [
+  [
+   "Hair",
+   6
+  ],
+  [
+   "Skin",
+   8
+  ],
+  [
+   "Style",
+   7
+  ],
+  [
+   "Fitness",
+   6
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Chloe",
+  "msg": "ryan's practicing his speech tonight. at OUR house",
+  "emoji": "",
+  "color": [
+   224,
+   90,
+   140
+  ]
+ },
+ "notif_line": 4,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "25 days.",
+   "Confidence: 8/10."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "📝",
+   "Sneak a look at Ryan's speech"
+  ],
+  [
+   "🗣️",
+   "Ask Ryan who it's about"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "You voted: brunch with Sienna. She promised tea. She spilled it. On Jess. Actual tea."
+   ],
+   [
+    0.1,
+    "Then the real tea."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "First, Ryan texted. Missed you at practice. The mat was lonely."
+   ],
+   [
+    0.1,
+    "She sent: ha. Fifteenth time."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Attempt one: Sienna started. The waiter came. Forty minutes of menu."
+   ],
+   [
+    0.1,
+    "Attempt two: Grandma called. On speaker. Is she there? Is she pretty?"
+   ],
+   [
+    0.1,
+    "Attempt three: Jess put both phones in the bread basket."
+   ],
+   [
+    0.1,
+    "Sienna: Ryan's best man speech. Draft four. It's about the one that got away."
+   ],
+   [
+    0.1,
+    "Day eleven. Chloe texted. Ryan's practicing his speech tonight. At our house."
+   ],
+   [
+    0.1,
+    "Sienna's rule: chin up. Hoodie off."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Sneak a look at his speech, or ask Ryan who it's about? What should Jess do?"
+   ],
+   [
+    0.1,
+    "Because he just rang the doorbell."
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "20",
+    "from": "22",
+    "at": [
+     "s3",
+     4
+    ],
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "74%",
+    "from": "70%",
+    "at": [
+     "s3",
+     5
+    ],
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1500,
+  "keywords": [
+   "sienna",
+   "waiter",
+   "forty",
+   "menu",
+   "grandma",
+   "speaker",
+   "pretty",
+   "phones",
+   "bread",
+   "basket",
+   "ryan's",
+   "best",
+   "man",
+   "speech",
+   "draft",
+   "four",
+   "got",
+   "away",
+   "chloe",
+   "tonight",
+   "house",
+   "chin",
+   "hoodie"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "lucyjtaylor73",
+   "text": "1",
+   "likes": 0,
+   "y": 1450,
+   "hold": 2.2
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "delay": 0.3,
+   "user": "lucyjtaylor73",
+   "text": "1",
+   "likes": 0,
+   "y": 1650,
+   "hold": 2.0
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "22",
+   "y": 1400,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "SPLASH",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 520,
+   "angle": -5,
+   "size": 100,
+   "hold": 1.4,
+   "delay": 0.2
+  },
+  {
+   "scene": "sc",
+   "line": 1,
+   "text": "HA #15",
+   "bg": [
+    190,
+    195,
+    205
+   ],
+   "y": 1000,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.2,
+   "fg": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "40 MIN OF MENU",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 540,
+   "angle": 4,
+   "size": 76,
+   "hold": 1.4,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "-5,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 540,
+   "angle": -4,
+   "size": 84,
+   "hold": 1.4,
+   "delay": 2.0
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "PHONES: BREADED",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 540,
+   "angle": 3,
+   "size": 76,
+   "hold": 1.4,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "text": "THE ONE THAT GOT AWAY",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 540,
+   "angle": -3,
+   "size": 64,
+   "hold": 1.8,
+   "delay": 2.6
+  },
+  {
+   "scene": "s3",
+   "line": 5,
+   "text": "GLOW-UP +4%",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 540,
+   "angle": 3,
+   "size": 84,
+   "hold": 1.4,
+   "delay": 0.8
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO ALWAYS HAS TEA",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 42,
+   "hold": 2.6,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 11",
+  "THE TEA"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Ryan",
+  "sub": "the ex · best man",
+  "msgs": [
+   [
+    "them",
+    "missed u at practice"
+   ],
+   [
+    "them",
+    "the mat was lonely"
+   ],
+   [
+    "me",
+    "ha"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "HER MOVE?",
+  "hint": "READ HIS SPEECH  or  ASK RYAN"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "jess_d10_chat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "jess_d10_menu.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "jess_d10_grandma.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "jess_d10_basket.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "jess_d10_tea.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "jess_d10_chloe.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 5,
+   "image": "jess_d10_mirror.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "jess_d10_hook.jpg"
+  }
+ ],
+ "notif_y": -600,
+ "cover_image": "jess_d10_hook.jpg"
+}
