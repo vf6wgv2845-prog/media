@@ -1,0 +1,429 @@
+{
+ "image": "danny_b1130_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_adam",
+ "speed": 1.18,
+ "motion": true,
+ "pill": "DAY 9 / 30  •  BONUS",
+ "accent": [
+  47,
+  158,
+  143
+ ],
+ "hook": [
+  "Tara picked",
+  "a $90 steakhouse.",
+  "He has $101."
+ ],
+ "hook_emoji": "🥩",
+ "name_line": "Monday morning.",
+ "sub_line": "Bonus  •  Day 10 drops tonight",
+ "stats": [
+  [
+   "Body",
+   5
+  ],
+  [
+   "Money",
+   5
+  ],
+  [
+   "Style",
+   3
+  ],
+  [
+   "Lies",
+   8
+  ],
+  [
+   "Confidence",
+   8
+  ]
+ ],
+ "notif": {
+  "from": "Bank",
+  "msg": "Balance: $101.00",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 4,
+ "notif_y": 380,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "24 days.",
+   "Money: 5/10."
+  ],
+  "Top comment = tonight.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight?",
+  "Tell us"
+ ],
+ "options": [
+  [
+   "💌",
+   "Dinner with Tara"
+  ],
+  [
+   "🗣️",
+   "Tell her the truth"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Tara picked the restaurant for Friday. Ninety dollars a plate. Danny has a hundred and one."
+   ],
+   [
+    0.1,
+    "He owes her brother two thousand two hundred eighty."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Tara: booked it! The steakhouse on Fifth. CEOs love steak, right?"
+   ],
+   [
+    0.1,
+    "Danny: love it."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Plan one: menu math. Steak for her. Tap water for him. Bread is free. Bread is nine dollars."
+   ],
+   [
+    0.1,
+    "Plan two: twelve more cocoas. Plus twelve dollars."
+   ],
+   [
+    0.1,
+    "Plan three: Mom. A loan? For the CEO? No."
+   ],
+   [
+    0.1,
+    "Then Brock: booked the table next to yours. CEO pays, right?"
+   ],
+   [
+    0.1,
+    "Bank: a hundred thirteen. Steak: ninety. Brock: watching."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Say yes to dinner with Tara, or tell her the CEO thing is a lie? What should Danny do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "22",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "MONEY",
+    "value": "6/10",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "steak",
+   "water",
+   "bread",
+   "nine",
+   "twelve",
+   "cocoas",
+   "mom",
+   "loan",
+   "ceo",
+   "brock",
+   "table",
+   "ninety",
+   "watching"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "delay": 0.2,
+   "user": "certified._hitman",
+   "text": "Definitely dinner",
+   "likes": 0,
+   "y": 1450,
+   "hold": 2.2
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "delay": 0.3,
+   "user": "certified._hitman",
+   "text": "Definitely dinner",
+   "likes": 0,
+   "y": 1560,
+   "hold": 2.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "delay": 0.6,
+   "user": "h.nguy3n07",
+   "text": "Always be honest",
+   "likes": 0,
+   "y": 1720,
+   "hold": 2.6
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "$90 A PLATE",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 0.1
+  },
+  {
+   "scene": "sc",
+   "line": 1,
+   "text": "HE DOES NOT LOVE IT",
+   "bg": [
+    190,
+    195,
+    205
+   ],
+   "y": 1000,
+   "angle": 4,
+   "size": 64,
+   "hold": 1.3,
+   "delay": 0.4,
+   "fg": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "BREAD: $9",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": 5,
+   "size": 90,
+   "hold": 1.3,
+   "delay": 2.6
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "+$12",
+   "bg": [
+    102,
+    200,
+    92
+   ],
+   "y": 560,
+   "angle": -4,
+   "size": 110,
+   "hold": 1.3,
+   "delay": 0.8
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "-3,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.3,
+   "delay": 1.2
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "DINNER 1  TRUTH 1",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 585,
+   "angle": -3,
+   "size": 66,
+   "hold": 2.0,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND TO YOUR FRIEND WHO \"JUST HAS WATER\"",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1290,
+   "angle": -3,
+   "size": 40,
+   "hold": 3.0,
+   "delay": 2.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "BREAD IS $9"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Tara",
+  "sub": "Brock's sister",
+  "msgs": [
+   [
+    "them",
+    "booked it!! steakhouse on 5th"
+   ],
+   [
+    "them",
+    "ceos love steak right?"
+   ],
+   [
+    "me",
+    "love it"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "DINNER W/ TARA  or  TELL THE TRUTH"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "danny_b1130_tara.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "danny_b1130_bread.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "danny_b1130_cocoa.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "danny_b1130_mom.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "danny_b1130_brock.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "danny_b1130_hook.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "danny_b1130_hook.jpg"
+  }
+ ],
+ "cover_image": "danny_b1130_bread.jpg"
+}

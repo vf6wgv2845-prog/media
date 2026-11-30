@@ -1,0 +1,437 @@
+{
+ "image": "theo_b1130_hook.jpg",
+ "cx": -0.06,
+ "voice": "am_michael",
+ "speed": 1.18,
+ "motion": true,
+ "pill": "SEASON 1  •  MONDAY MORNING",
+ "accent": [
+  255,
+  190,
+  80
+ ],
+ "hook": [
+  "Mom padlocked",
+  "his suit.",
+  "Code = his grade."
+ ],
+ "hook_emoji": "🔒",
+ "name_line": "Monday morning.",
+ "sub_line": "Bonus  •  Day 14 drops tonight",
+ "stats": [
+  [
+   "Hair",
+   6
+  ],
+  [
+   "Skin",
+   7
+  ],
+  [
+   "Style",
+   6
+  ],
+  [
+   "Fitness",
+   8
+  ],
+  [
+   "Confidence",
+   10
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "finals FRIDAY. no B = no party",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 4,
+ "notif_y": 380,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "20 days.",
+   "Style: 6/10."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight?",
+  "Tell us"
+ ],
+ "options": [
+  [
+   "📚",
+   "Study on IntelliStudy"
+  ],
+  [
+   "💬",
+   "Tell Maya"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Theo's mom padlocked the suit for his ex's Christmas party. The code is his finals grade."
+   ],
+   [
+    0.1,
+    "Finals are Friday."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Maya: my mom says your mom locked your suit?"
+   ],
+   [
+    0.1,
+    "Theo: it's fine."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Code one: zero zero zero zero. Beep. No."
+   ],
+   [
+    0.1,
+    "Code two: his birthday. Beep. No."
+   ],
+   [
+    0.1,
+    "Code three: Maya's birthday. Beep. From the kitchen, Mom: I knew it."
+   ],
+   [
+    0.1,
+    "Then a note under his door. Friday. B or no suit."
+   ],
+   [
+    0.1,
+    "Codes tried: three. Suit: still locked. Mom: still right."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Study for finals on IntelliStudy, or tell Maya the suit is for her? What should Theo do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "18",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "82%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1180,
+  "keywords": [
+   "zero",
+   "beep",
+   "no",
+   "birthday",
+   "maya's",
+   "knew",
+   "friday",
+   "suit",
+   "three",
+   "locked",
+   "mom"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "ivannn_720",
+   "text": "Tell maya",
+   "likes": 0,
+   "y": 1450,
+   "hold": 2.2
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "delay": 0.3,
+   "user": "ivannn_720",
+   "text": "Tell maya",
+   "likes": 0,
+   "y": 1650,
+   "hold": 2.6
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "FRIDAY",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": -5,
+   "size": 110,
+   "hold": 1.4,
+   "delay": 0.1
+  },
+  {
+   "scene": "sc",
+   "line": 1,
+   "text": "IT'S NOT FINE",
+   "bg": [
+    190,
+    195,
+    205
+   ],
+   "y": 1000,
+   "angle": 4,
+   "size": 80,
+   "hold": 1.3,
+   "delay": 0.4,
+   "fg": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "BEEP",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": 4,
+   "size": 110,
+   "hold": 1.2,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "BEEP",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 560,
+   "angle": -4,
+   "size": 110,
+   "hold": 1.2,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "-8,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 640,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 2.6
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "CODES TRIED: 3",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 800,
+   "angle": -3,
+   "size": 80,
+   "hold": 1.4,
+   "delay": 0.4,
+   "fg": [
+    255,
+    214,
+    102
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "TELL MAYA LEADS 1-0",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 585,
+   "angle": -3,
+   "size": 66,
+   "hold": 2.0,
+   "delay": 0.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND TO THE FRIEND WHOSE PASSWORD IS THEIR EX'S BDAY",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1290,
+   "angle": -3,
+   "size": 34,
+   "hold": 3.0,
+   "delay": 2.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "THE CODE WAS MAYA"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Maya",
+  "sub": "",
+  "msgs": [
+   [
+    "them",
+    "my mom says ur mom LOCKED ur suit"
+   ],
+   [
+    "them",
+    "?? theo"
+   ],
+   [
+    "me",
+    "it's fine"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "STUDY (INTELLISTUDY)  or  TELL MAYA"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "theo_b1130_maya.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "theo_b1130_c1.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "theo_b1130_c2.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "theo_b1130_c3.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "theo_b1130_note.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "theo_b1130_hook.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "theo_b1130_hook.jpg"
+  }
+ ],
+ "cover_image": "theo_b1130_c3.jpg"
+}

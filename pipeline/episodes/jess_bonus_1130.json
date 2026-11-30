@@ -1,0 +1,467 @@
+{
+ "image": "jess_b1130_hook.jpg",
+ "cx": -0.12,
+ "voice": "af_bella",
+ "speed": 1.18,
+ "pill": "DAY 9 / 30  •  BONUS",
+ "accent": [
+  236,
+  110,
+  160
+ ],
+ "hook": [
+  "The bridal dance",
+  "has a LIFT.",
+  "Her ex lifts her."
+ ],
+ "hook_emoji": "💃",
+ "name_line": "Monday, 7 AM.",
+ "sub_line": "Bonus  •  Day 10 drops tonight",
+ "stats": [
+  [
+   "Hair",
+   6
+  ],
+  [
+   "Skin",
+   8
+  ],
+  [
+   "Style",
+   6
+  ],
+  [
+   "Fitness",
+   6
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Mom",
+  "msg": "sent a video to the family chat",
+  "emoji": "",
+  "color": [
+   52,
+   199,
+   89
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "25 days.",
+   "Confidence: 8/10."
+  ],
+  "Top comment = tonight's fix.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "🥂",
+   "Brunch with Sienna"
+  ],
+  [
+   "💃",
+   "Practice with Ryan"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Her sister just added a lift to the bridal party dance. Her ex, Ryan, has to lift her."
+   ],
+   [
+    0.1,
+    "In front of everyone."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Ryan: Chloe says there's a lift. Who lifts who? Asking for my back."
+   ],
+   [
+    0.1,
+    "She sent: ha. Fourteenth time."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Attempt one: she practiced with the mop. The mop won."
+   ],
+   [
+    0.1,
+    "Attempt two: Grandma's lawn chair. It folded. With Grandma in it. I'm fine. Get me out."
+   ],
+   [
+    0.1,
+    "Attempt three: Walter offered. His back said no before he did."
+   ],
+   [
+    0.1,
+    "Mom filmed all three. Family chat: forty-two laughs."
+   ],
+   [
+    0.1,
+    "Then two texts. Same minute. Sienna: brunch tomorrow, eleven? I have tea."
+   ],
+   [
+    0.1,
+    "Ryan: practice tomorrow, eleven? I have a mat."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Brunch with Sienna, or practice the lift with Ryan? What should Jess do?"
+   ],
+   [
+    0.1,
+    "Because Chloe just changed one more thing."
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "22",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "GLOW-UP",
+    "value": "70%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "AURA",
+    "value": "100/100",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s3"
+  ],
+  "y": 1500,
+  "keywords": [
+   "mop",
+   "won",
+   "grandma",
+   "chair",
+   "folded",
+   "walter",
+   "back",
+   "mom",
+   "forty-two",
+   "sienna",
+   "brunch",
+   "tea",
+   "ryan",
+   "practice",
+   "mat",
+   "eleven"
+  ]
+ },
+ "comments": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 0.15,
+   "user": "lucyjtaylor73",
+   "text": "1",
+   "likes": 0,
+   "y": 1450,
+   "hold": 2.2
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "delay": 0.3,
+   "user": "lucyjtaylor73",
+   "text": "1",
+   "likes": 0,
+   "y": 1650,
+   "hold": 2.6
+  }
+ ],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "delay": 2.6,
+   "kind": "calendar",
+   "text": "22",
+   "y": 1400,
+   "hold": 2.0
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "120 GUESTS",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 520,
+   "angle": -3,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 0.1,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 1,
+   "text": "HA #14",
+   "bg": [
+    190,
+    195,
+    205
+   ],
+   "y": 1000,
+   "angle": -4,
+   "size": 100,
+   "hold": 1.6,
+   "delay": 0.2,
+   "fg": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "MOP 1, JESS 0",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 540,
+   "angle": 4,
+   "size": 84,
+   "hold": 1.4,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "-5,000 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 540,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "*CLICK*",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 540,
+   "angle": 3,
+   "size": 100,
+   "hold": 1.3,
+   "delay": 1.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "text": "11 AM",
+   "bg": [
+    236,
+    110,
+    160
+   ],
+   "y": 800,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 1.6
+  },
+  {
+   "scene": "s3",
+   "line": 5,
+   "text": "ALSO 11 AM",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 90,
+   "hold": 1.4,
+   "delay": 1.2
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "BRUNCH LEADS 1-0",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 580,
+   "angle": -3,
+   "size": 72,
+   "hold": 2.2,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "DAY 9.5",
+  "THE MOP WON"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Ryan",
+  "sub": "the ex · best man",
+  "msgs": [
+   [
+    "them",
+    "chloe says there's a lift"
+   ],
+   [
+    "them",
+    "who lifts who"
+   ],
+   [
+    "them",
+    "asking for my back"
+   ],
+   [
+    "me",
+    "ha"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "HER MOVE?",
+  "hint": "BRUNCH  or  PRACTICE W/ RYAN"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "jess_b1130_ha.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "jess_b1130_mop.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "jess_b1130_chair.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "jess_b1130_walter.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "jess_b1130_mom.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 4,
+   "image": "jess_b1130_two.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "jess_b1130_two.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 1,
+   "image": "jess_b1130_hook.jpg"
+  }
+ ],
+ "notif_y": -600,
+ "cover_image": "jess_b1130_mop.jpg"
+}
