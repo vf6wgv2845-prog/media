@@ -109,7 +109,7 @@
      "Study for finals on IntelliStudy",
      "Tell Maya the suit is for her"
     ],
-    "note": "Day 14 vote: count comments on Day 13 (18136528057684067) + Mon AM bonus. Mom: finals Friday, no B = no party. Maya asked \"is it me\". If IntelliStudy wins, Day 14 genuinely shows Theo on intelli-study.com (real capture) + caption \"IntelliStudy (our own study app) link in bio\". Never resolve a 0-0 toward the app."
+    "note": "Day 14 vote: count comments on Day 13 (18136528057684067) + Mon AM bonus. Mom: finals Friday, no B = no party. Maya asked \"is it me\". If IntelliStudy wins, Day 14 genuinely shows Theo on intelli-study.com (real capture) + caption \"IntelliStudy (our own study app) link in bio\". Never resolve a 0-0 toward the app. Nov 30 AM: ivannn_720 'Tell maya' (D13, 02:02 UTC) -> Tell Maya leads 1-0."
    },
    "cast": {
     "Maya": "his ex; Day 2 viewed his selfie story twice; Day 3 texted 'wait... was that you at the gym?' (first text in 4 months). New boyfriend coming to the party. Day 4: 'nice hair. you still haven't answered me' (he still hasn't replied).",
@@ -273,6 +273,13 @@
      "video": "theo/bonus_1129.mp4",
      "config": "pipeline/episodes/theo_bonus_1129.json",
      "note": "Sunday ~8:00 AM ET bonus (NOT Day 13), 34.6 s: the suit is done, 4 people asked who it's for before 10 AM, answered 0 (callback). Maya 'my mom says ur suit is done' / 'so...?' / Theo 'k'; person one Maya's mom (tailor, pins in mouth) 'who's it for, honey?'; two Mom all caps; three Jake 'nice suit champ. who's it for'; mirror: suit 10/10, brows 10/10, hair: Day 1; tailor 'nice suit. shame about the hair.' (sets up the haircut option); person four Maya typing (open loop). Base theo_teeth_clean.jpg (brows fixed). 0 votes for Day 13 -> 'VOTES SO FAR: 0', no comment card. Send sticker 'FRIEND WHO REPLIES K'. motion, captions y1180."
+    },
+    {
+     "date": "2026-11-30",
+     "media_id": "17969476445982825",
+     "video": "theo/bonus_1130.mp4",
+     "config": "pipeline/episodes/theo_bonus_1130.json",
+     "note": "Monday ~7:55 AM ET bonus (NOT Day 14), 32.7 s: Mom padlocked the suit, code = his finals grade (finals Friday, no B = no party). Maya 'my mom says ur mom LOCKED ur suit' / '?? theo' / Theo 'it's fine'; code one 0000 beep, code two his birthday beep, code three Maya's birthday -> Mom from the kitchen 'I KNEW IT'; note under the door 'Friday. B or no suit.'; codes tried 3. Physical countable fail per the weekly review (PIL props on theo_haircut.jpg: theo_b1130_*). Card ivannn_720 'Tell maya' at 0.15 s + vote screen, 'TELL MAYA LEADS 1-0', send sticker 'password is their ex's bday'. Speed 1.18, motion, captions y1180. Vote kept open."
     }
    ],
    "follower_ladder": {
@@ -886,7 +893,8 @@
     "Nov 28 ~6:08 PM ET (main run): read every comment on all Horde posts Nov 21-28 (Windsor comments last 7 days: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (Butt Goblin 2,600 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes Days 4-5 17908887690355395 (30.9 s, time jump) + it as a story + day card + teaser. If still 0 hits by midnight: +100 -> 2,700 (next run applies it); deadline Sunday Nov 29.",
     "Nov 29 ~8:00 AM ET (extras morning): read every comment on all Horde posts Nov 27-29 (Windsor comments query Nov 27-29: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (0 dmg, 0 cleaners; community-reported and verified both 0). Applied the Nov 29 regen (+100, 0 hits Nov 28): Butt Goblin 2,700 HP, deadline TONIGHT (Sunday main run does the boss result per 5c.5). Posted Wes bonus 18249566914315429 ('THE CUP CAME BACK', 32.6 s).",
     "Nov 29 ~1:59 PM ET (extras midday): read every comment on all Horde posts Nov 28-29 (Windsor comments query Nov 28-29: no Horde comments; media_comments_count 0 on every Horde Reel incl. this morning's 18249566914315429) -> 0 hauls; totals unchanged (Butt Goblin 2,700 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes midday beat 18081918869409058 ('THE CUP TOOK HIS CHAIR', 19.3 s). Sunday main run does the boss result (5c.5).",
-    "Nov 29 ~6:10 PM ET (main run): read every comment on all Horde posts Nov 22-29 (Windsor comments last 7 days: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (0 dmg, 0 cleaners; community-reported and verified both 0). Sunday boss result (5c.5): Butt Goblin survived at 2,700 HP -> horde spreads; new boss Wrapper Wraith 2,200 HP, deadline Sun Dec 6. Posted Wes Day 6 17918926086553611 (32.3 s) + it as a story + day card + teaser."
+    "Nov 29 ~6:10 PM ET (main run): read every comment on all Horde posts Nov 22-29 (Windsor comments last 7 days: no Horde comments; media_comments_count 0 on every Horde Reel) -> 0 hauls; totals unchanged (0 dmg, 0 cleaners; community-reported and verified both 0). Sunday boss result (5c.5): Butt Goblin survived at 2,700 HP -> horde spreads; new boss Wrapper Wraith 2,200 HP, deadline Sun Dec 6. Posted Wes Day 6 17918926086553611 (32.3 s) + it as a story + day card + teaser.",
+    "Nov 30 ~7:58 AM ET (extras morning): read every comment on all Horde posts Nov 28-30 (Windsor comments Nov 28-30: no Horde comments; media_comments_count 0 on every Horde Reel incl. Wes D6 17918926086553611) -> 0 hauls; totals unchanged (Wrapper Wraith 2,200 HP, 0 dmg, 0 cleaners; community-reported and verified both 0). Posted Wes AM bonus 18473825866190847 ('GHOST TOOK MY VEST', 33.9 s) with the 2024 ICC wrappers fact + 60-second challenge."
    ],
    "format": {
     "tiles": [
@@ -936,7 +944,7 @@
       "Ask Cole for a truce",
       "Night patrol with Brooke"
      ],
-     "note": "Day 7 vote: count comments on Day 6 (17918926086553611) + Mon bonuses. Wes told Brooke the truth: their first-date lemonade cup, Brooke in Cole's truck at a red light, he panicked. Brooke: \"u threw OUR cup at my boyfriend??\" Cole: \"IS SHE CRYING OR LAUGHING.\" Slots: 24 days for 16 evenings -> a 2-day jump about every other evening (or a 3-day jump), never on the finale."
+     "note": "Day 7 vote: count comments on Day 6 (17918926086553611) + Mon bonuses. Wes told Brooke the truth: their first-date lemonade cup, Brooke in Cole's truck at a red light, he panicked. Brooke: \"u threw OUR cup at my boyfriend??\" Cole: \"IS SHE CRYING OR LAUGHING.\" Slots: 24 days for 16 evenings -> a 2-day jump about every other evening (or a 3-day jump), never on the finale. Nov 30 AM: 0 votes (0 comments on any Horde post)."
     },
     "cadence": "AM bonus beat, midday short beat (<=20 s chat or real-haul shout-out), evening Day N (RUNBOOK 5i). Tonight Nov 25: main run posts a bonus beat (not Day 2: Day 1 went up ~10 AM); Day 2 = Nov 26 evening.",
     "real_hauls": "5c counting/verification unchanged; every real haul = damage to HORDE HP + comment card + 'reinforcement @handle' in the story. Never invent hauls.",
@@ -1010,6 +1018,13 @@
       "video": "horde/story_midday_1129.mp4",
       "config": "pipeline/episodes/horde_story_midday_1129.json",
       "note": "Midday short beat ~1:59 PM ET, 19.3 s (<=20 s), continues the AM bonus ('WES. MY OFFICE. NOON.'): noon, Cole not there, the cup sitting in his chair; Cole 'DON'T SIT IN MY CHAIR.' / 'I'M AT LUNCH.'; Brooke 'cole's having lunch at my place' / 'why did u throw the cup'; the cup smiling in Cole's chair. Vote NOT decided (Tell Brooke why vs Truce with Cole), 'VOTES SO FAR: 0'. Sticker 'BUTT GOBLIN: 2,700 HP. DEADLINE TONIGHT' (real: 0 hits). No new fact. Looks wes_b1129m_*. Count this Reel for Day 6."
+     },
+     {
+      "date": "2026-11-30",
+      "media_id": "18473825866190847",
+      "video": "horde/story_bonus_1130.mp4",
+      "config": "pipeline/episodes/horde_story_bonus_1130.json",
+      "note": "Monday ~7:58 AM ET AM bonus (NOT Day 7), 33.9 s: the new boss Wrapper Wraith (2,200 HP, real game) appears wearing Wes's vest; Cole 'WHY IS A WRAPPER WEARING YOUR VEST.' / 'AND WHY IS IT DOING IT BETTER.'; picked up 1, 3 blew back; chased it 2 laps; Brooke 'patrol tonight? i'll bring the flashlight (and ur vest)'; Cole 'TRUCE TALK. MY OFFICE. 6PM.' (same time). Fact sticker '#1 CLEANUP ITEM IN 2024: WRAPPERS' (Ocean Conservancy '24-25 ICC report, logged in facts), 60-sec challenge sticker + caption. HUD 2,200 (no regen: 0 hits applies from Dec 1). Vote kept open (0 votes)."
      }
     ],
     "episodes": [
@@ -1084,7 +1099,7 @@
      "Brunch with Sienna (get the tea)",
      "Practice the bridal dance with Ryan"
     ],
-    "note": "Day 10 vote (Day 10 = major twist episode, 5n.1.7): count comments on Day 9 (18149917018578446) + Mon AM bonus. 1=Brunch with Sienna, 2=Practice the bridal dance with Ryan. Open: bridal party dance = maid of honor (Jess) + best man (Ryan); Sienna is teaching Ryan (two left feet); Walter: \"now do it with the young man\"; ha count = 13; Grandma coaches from a lawn chair."
+    "note": "Day 10 vote (Day 10 = major twist episode, 5n.1.7): count comments on Day 9 (18149917018578446) + Mon AM bonus. 1=Brunch with Sienna, 2=Practice the bridal dance with Ryan. Open: bridal party dance = maid of honor (Jess) + best man (Ryan); Sienna is teaching Ryan (two left feet); Walter: \"now do it with the young man\"; ha count = 13; Grandma coaches from a lawn chair. Nov 30 AM: lucyjtaylor73 '1' (D9, 09:27 UTC) -> Brunch leads 1-0. T5 adopted: tonight's Day 10 uses the natural question."
    },
    "cast": {
     "Ryan": "her ex; dumped her by text; he's the best man at her sister Chloe's wedding (Day 30); invited by Chloe to family Thanksgiving (Nov 26), seated next to Jess (place card glued)",
@@ -1223,6 +1238,13 @@
      "video": "jess/bonus_1129.mp4",
      "config": "pipeline/episodes/jess_bonus_1129.json",
      "note": "Sunday ~8:00 AM ET bonus (NOT Day 9), Jess test T5 (vote wording without '1 or 2': voice 'Dance lessons with Walter, or ask Sienna what Ryan said? What should Jess do?', title 'HER MOVE?', hint 'DANCE W/ WALTER  or  ASK SIENNA', caption a natural question) on the T3 length that passed (38.8 s); baseline otherwise (af_bella 1.18, no motion, captions y1500 s3, no send sticker). 3 AM replaying Sienna's 'ryan never shuts up about you' (212 replays); Ryan 3:04 AM 'u up' / 'sienna showed me ur glam pic' / 'u looked' (stopped typing); ha #12; Mom 'he means pretty. GO TO SLEEP'; 40 tabs; unsent text to Sienna (thumb hovered 1 h); Walter 7 AM: lesson one 10am, flat shoes, blush tie; Sienna 'brunch? i have tea'; Ryan typing again (open loop). Card mads.xoxo14 'dance lessons' at 0.15 s + vote screen, 'DANCE LEADS 1-0'. Looks jess_b1129_hook/ha/mom/tabs/hover/walter/brunch (hoodie, props at y1110 so captions don't cover them). Vote kept open."
+    },
+    {
+     "date": "2026-11-30",
+     "media_id": "17965618596000431",
+     "video": "jess/bonus_1130.mp4",
+     "config": "pipeline/episodes/jess_bonus_1130.json",
+     "note": "Monday ~7:54 AM ET bonus (NOT Day 10), Jess test T6 (seamless loop: last voice line 'Because Chloe just changed one more thing.' leads into the hook 'The bridal dance has a LIFT', last beat = the hook image); T5 natural-question wording kept (adopted). 40.6 s, af_bella 1.18, no motion, captions y1500 s3. Chloe added a lift to the bridal party dance (Ryan lifts Jess); Ryan 'chloe says there's a lift' / 'who lifts who' / 'asking for my back'; ha #14; mop won; Grandma's lawn chair folded with her in it ('I'm fine. Get me out.'); Walter's back said no; Mom filmed it for the family chat; Sienna 'brunch tmrw 11? i have tea' and Ryan 'practice tmrw 11? i have a mat' in the same minute. Card lucyjtaylor73 '1' at 0.15 s + vote screen, 'BRUNCH LEADS 1-0'. Looks jess_b1130_* (jess_bedroom + dining). Vote kept open."
     }
    ],
    "image_prompt": "3D animated movie style (same style as Theo), 22-year-old woman, messy bun, choppy uneven bangs, tired eyes, wearing an oversized grey men's hoodie, sitting on an unmade bed in a small bedroom, bridesmaid dress in a garment bag hanging on the door behind her, phone in hand, sad-funny expression, soft warm lamp light, vertical 9:16, full upper body, centered",
@@ -1287,6 +1309,14 @@
       "posted": "2026-11-29 ~08:00 ET",
       "length_s": 38.8,
       "review_due": "2026-11-30 ~08:00 ET (24 h): keep rule 5i + comments vs baseline (0-1 per bonus). If kept, Day episodes switch to the natural question too.",
+      "result": "~24 h (Nov 30 ~12:40 UTC): 1,405 views, 1,069 reach, 10 likes, 2 comments (1 viewer: mysdeefyme 'Dance lessons' + our reply), 0 shares, 0 saves, skip 30.4%, avg watch 17.7 s on 38.8 s (46%). PASSES the 5i keep rule (views >= 1,400, skip <= 38%, avg >= 11 s); comments = baseline (1 viewer). Verdict: ADOPTED -> Jess Day episodes switch to the natural-question vote (no '1 or 2') from Day 10. Caution: Jess D9 (first 40.7 s Day episode, still '1 or 2') was only 295 views / 39.8% skip / 11.6 s at ~8.5 h vs her ~1,400 baseline; check it at 24 h before keeping 35-40 s Day episodes."
+     },
+     {
+      "test": "T6 seamless loop ending",
+      "media_id": "17965618596000431",
+      "posted": "2026-11-30 ~07:54 ET",
+      "length_s": 40.6,
+      "review_due": "2026-12-01 ~08:00 ET (24 h): keep rule 5i + avg watch % vs T5 (46%) and T3 (45%); a loop should raise avg watch / length.",
       "result": "pending"
      }
     ],
@@ -1371,7 +1401,7 @@
      "Say yes to dinner with Tara",
      "Tell Tara the CEO thing is a lie"
     ],
-    "note": "Day 10 vote (major twist episode): count comments on Days 8-9 (17941455852125397) + Mon AM bonus. Lost the rematch 52 vs 100 -> owes $2,280, has $101. Tara: dinner Friday, NOT a business meeting. Brock: \"she told me. friday. i'm coming.\""
+    "note": "Day 10 vote (major twist episode): count comments on Days 8-9 (17941455852125397) + Mon AM bonus. Lost the rematch 52 vs 100 -> owes $2,280, has $101. Tara: dinner Friday, NOT a business meeting. Brock: \"she told me. friday. i'm coming.\" Nov 30 AM count: Dinner 1 (certified._hitman 'Definitely dinner' on D8-9, Nov 29 23:52 UTC), Truth 1 (h.nguy3n07 '@30daystothereunion the truth' + 'Always be honest' on the Sun bonus, Nov 30 00:35 UTC = 1 vote). Tie -> earliest = dinner unless more votes come."
    },
    "cast": {
     "Brock": "high-school bully, now a realtor; doubts him in the group chat; Nov 25 bonus: got his phone fixed at the kiosk (full price + tax), left a 1-star review 'Fast. Rude. Would come back.'; Nov 25 D5: challenged Danny to the Thanksgiving turkey trot 5K, loser pays the reunion bar tab; 'training since June' (per Tara).",
@@ -1509,6 +1539,13 @@
      "video": "danny/bonus_1129.mp4",
      "config": "pipeline/episodes/danny_bonus_1129.json",
      "note": "Sunday ~8:00 AM ET bonus (NOT Day 8), 33.3 s: rematch day (noon), h.nguy3n07's 'Do both 8 hours working out 8 hours side hustling' (card at ~3 s + vote screen, credited) -> push-ups and cocoa in the same 8 hours; Brock 'noon.' / 'bring ur wallet' / 'ceo'; cocoa one on the customer; Brock review '★☆☆☆☆ Still hot. Still rude. See u at noon.' (callback); Tara 'noon right? want a coach? (not for free)'; tally 31 push-ups, 9 cocoas, 1 burn, 11:59 (rematch NOT shown: Day 8 tonight). 0 clear votes for Day 8 (h.nguy3n07's 'do both' names neither option; matthew_m3010 'Side hustle' was for the closed Day 7 vote) -> 'VOTES SO FAR: 0'. Looks danny_b1129_* (store)."
+    },
+    {
+     "date": "2026-11-30",
+     "media_id": "18128056471904444",
+     "video": "danny/bonus_1130.mp4",
+     "config": "pipeline/episodes/danny_bonus_1130.json",
+     "note": "Monday ~7:56 AM ET bonus (NOT Day 10), 34.1 s: Tara booked a $90-a-plate steakhouse for Friday; Danny has $101 (owes Brock $2,280). Tara 'booked it!! steakhouse on 5th' / 'ceos love steak right?' / Danny 'love it'; menu math (bread is $9), 12 more cocoas (+$12, bank $113), Mom 'a loan? for the CEO? lol. no.'; Brock 'booked the table next to urs' / 'ceo pays right?'. Cards certified._hitman 'Definitely dinner' + h.nguy3n07 'Always be honest', sticker 'DINNER 1  TRUTH 1'. Looks danny_b1130_*. Vote kept open (tied)."
     }
    ],
    "premise_note": "Changed Nov 21 to the 'lie becomes true' angle so it isn't a copy of @30daystofix (reunion + prom-queen ex). Different from Jess (rom-com wedding) and Theo (party, ex).",
@@ -2225,6 +2262,28 @@
     "history_e09 (~4 h)": "150 / 134 / 0 / 49.3% / 6.8 s"
    },
    "note": "Followers: Theo 24, Jess 11 (+1), Danny 5, Rosie 3 (+1), IntelliStudy 2, Malik 1, Horde 1, History 0. Rosie D11 became her first 1,000+ Reel (Julian rivalry, crying dishwasher); her Sunday midday bonus is at 743 in 4 h, so the midday slot works for her now."
+  },
+  {
+   "date": "2026-11-30",
+   "run": "extras morning",
+   "numbers": {
+    "jess_bonus_1129 (T5, ~24 h)": "1,405 views / 1,069 reach / 10 likes / 1 viewer comment / 0 shares / 30.4% skip / 17.7 s avg (38.8 s)",
+    "jess_d09 (~8.5 h, 40.7 s)": "295 / 239 / 3 likes / 1 viewer comment / 39.8% / 11.6 s  <- far under her ~1,400 baseline",
+    "theo_bonus_1129 (~24 h)": "131 / 115 / 0 / 61.9% / 5.9 s",
+    "theo_d13 (~8.5 h)": "145 / 134 / 1 like / 1 viewer comment / 53.4% / 7.0 s",
+    "danny_bonus_1129 (~24 h)": "203 / 165 / 2 likes / 1 save / 38.0% / 11.8 s",
+    "danny_d08-09 (~8.5 h)": "261 / 227 / 5 likes / 1 viewer comment / 36.4% / 8.1 s",
+    "horde_bonus_1129 (~24 h)": "136 / 119 / 2 likes / 40.7% / 10.2 s",
+    "horde_midday_1129": "118 / 56.9% / 5.3 s",
+    "wes_d06 (~8.5 h)": "126 / 117 / 1 like / 28.4% / 7.0 s"
+   },
+   "note": "Followers: Theo 25 (+1), Jess 11, Danny 5, Rosie 3, Malik 2 (+1), IntelliStudy 2, Horde 1, History 0. 0 Horde hauls.",
+   "posted": {
+    "jess_bonus_1130": "17965618596000431 (40.6 s, T6 loop)",
+    "theo_bonus_1130": "17969476445982825 (32.7 s)",
+    "danny_bonus_1130": "18128056471904444 (34.1 s)",
+    "horde_story_bonus_1130": "18473825866190847 (33.9 s)"
+   }
   }
  ],
  "lessons": [
@@ -2276,7 +2335,8 @@
   "Nov 28 evening main: the 35-37 s cut keeps winning on watch time where the hook is concrete: Jess T3 bonus (36.6 s) 28.6% skip / 16.6 s avg / 2 shares in ~10 h vs her 25 s episodes (~37% / 12.9 s), and Malik's Sat bonus (left hand only, 30 s) got his best skip ever (29.2%). Theo's Day 10 (62% skip, 6.7 s) is the worst Day episode this week: it opened on a plain statement ('He took a dance class') over the same 3D face. Applied today: every non-Jess Day episode 30-34 s with 5-6 picture changes, hooks that are a countable fail ('Bar tab $1,140. Danny has $11.', 'It turned grey.'), covers = the fail at the last day number ('DAY 12 / STORM CLOUD'; 'DAYS 11-12' overflowed the cover width). Contact-sheet catches: the s3 notification card sits at y ~380 and hides stickers at y 600 for the rest of s3 (put s3 stickers at y 800), the default calendar at x800/y620 covers hook line 1 (use x230/y1480), and on Jess captions at y1500 hide props at y1240+ (props at y1130-1200).",
   "Nov 29 AM extras: Jess T3 (36.6 s bonus) PASSED at 24 h (1,445 views, 28.8% skip, 16.5 s avg, 2 shares) -> her Day episodes go 35-40 s; T5 (natural-question vote) now on the bonus. Malik broke out on Saturday (bonus 1,582 / 28% skip / 15.4 s; Days 11-12 1,743 / 30.8% / 13.6 s): both open on a concrete physical gag a stranger gets instantly (left hand only, cereal on the floor) with the ex in the frame by ~7 s and ~30 s length -> Theo (the weakest at 9 s avg) gets the same: a countable physical fail in the hook, not a feeling. Contact-sheet catches: on Jess, props must sit at y <= ~1120 (captions at y1500 hid the lower half of y1200 props); emoji in chat bubbles/stickers render as boxes (use text like 'k'); props right of x ~780 get cut by the camera push; the s3 notification hides stickers at y 560 from its line on (use y 800 after the notif line).",
   "Nov 29 midday extras: Saturday's midday slot split: Malik's bonus broke out (1,780 views, 44 likes = his best post ever, beat his own Day episode) while Rosie (141), Wes (134) and History E8 (26, barely distributed) stayed under their Day episodes for a 4th day -> per 5d the Sunday weekly review should move/cut the Rosie/Wes/History midday slots, but keep Malik's. What Malik's winners share: a physical, countable fail in the first line with a family member or coach as the enforcer (left hand only, cereal on the floor) -> applied today to Malik (Mom froze his ball, 4/10 -> 9/10) and Rosie (onion test, 40 onions). Applied the 5l.4 real comment card at 0 s and ~10 s on Malik/Rosie with a 'X LEADS 1-0' vote-screen sticker. Contact-sheet catches: word captions at y1200 hide props placed at y1090-1250 on toon pages (put prop text at y<=1050 or as engine stickers at y 600/800), and props centered at y 960 cover the face.",
-  "Nov 29 evening (weekly review): every 1,000+ Reel this week cleared skip <= ~33% AND avg watch >= ~11.5 s (Jess all 12, Theo D9, Danny D5/D6, Malik Sat bonus + D11-12, Rosie D11); every Reel above ~40% skip stayed under 450. What the breakouts share: a physical, countable fail in the first line (left hand only, a sobbing dishwasher, 52 vs 100 push-ups), the ex in a chat by ~6-7 s, 30-37 s. Theo bonuses are the weakest format on any story page (44-62% skip, 6-9 s): the 3D face + a feeling-based hook (\"4 people asked\") loses; his Day episodes do better. Applied tonight: concrete fail hooks on all six (\"She broke his shoe\", \"Racing stripe\", \"Danny did 52\", \"c0me 2 my t0urney\", \"Now it's mud\", \"it was THEIR cup\"). Contact-sheet catches: the calendar at x840/y860 covered hook lines (moved to x230/y1480); s3 stickers at y800 land on the toon faces after the camera push (use y560-600); a comment card at y470 collides with the notification once the notif line has passed (put cards before notif_line); \"Why he threw the cup:\" overflowed (<= ~17 chars per hook line at size); \"DAYS 8-9\" overflows the cover (use the last day number)."
+  "Nov 29 evening (weekly review): every 1,000+ Reel this week cleared skip <= ~33% AND avg watch >= ~11.5 s (Jess all 12, Theo D9, Danny D5/D6, Malik Sat bonus + D11-12, Rosie D11); every Reel above ~40% skip stayed under 450. What the breakouts share: a physical, countable fail in the first line (left hand only, a sobbing dishwasher, 52 vs 100 push-ups), the ex in a chat by ~6-7 s, 30-37 s. Theo bonuses are the weakest format on any story page (44-62% skip, 6-9 s): the 3D face + a feeling-based hook (\"4 people asked\") loses; his Day episodes do better. Applied tonight: concrete fail hooks on all six (\"She broke his shoe\", \"Racing stripe\", \"Danny did 52\", \"c0me 2 my t0urney\", \"Now it's mud\", \"it was THEIR cup\"). Contact-sheet catches: the calendar at x840/y860 covered hook lines (moved to x230/y1480); s3 stickers at y800 land on the toon faces after the camera push (use y560-600); a comment card at y470 collides with the notification once the notif line has passed (put cards before notif_line); \"Why he threw the cup:\" overflowed (<= ~17 chars per hook line at size); \"DAYS 8-9\" overflows the cover (use the last day number).",
+  "Nov 30 AM extras: Jess T5 (natural-question vote, no '1 or 2') PASSED at 24 h (1,405 views, 30.4% skip, 17.7 s avg) -> Day episodes use the natural question from Day 10. Warning sign: Jess D9 (first 40.7 s Day episode, hook 'Day 9: you voted dance lessons...' line 1 in the caption) sits at 295 views / 39.8% skip after 8.5 h, far below every earlier Jess episode at that age; if it's still under ~800 at 24 h, the evening run should go back to 25-30 s Day episodes and open on the physical fail (not the vote recap). Theo's Sun bonus (feeling hook '4 people asked') was 61.9% skip / 5.9 s: today's Theo bonus opens on a physical, countable fail (padlocked suit, 3 codes) per the weekly review. Contact-sheet catches: on Jess toon frames the extra-SVG y maps ~0.75x after the camera framing (y1090 lands on her chin, y1290 below the chest); props right of x ~760 are still cut by the push; vote-screen hints over ~30 chars overflow (keep 'X  or  Y' <= ~28 chars); stickers over ~40 chars at size 32+ overflow the width."
  ],
  "facts": [
   {
@@ -2417,6 +2477,13 @@
    "url": "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858",
    "used_in": "history e09 2026-11-29",
    "verified": "2026-11-29"
+  },
+  {
+   "fact": "2024 International Coastal Cleanup: food wrappers (candy, chips, etc.) were the #1 item collected worldwide, 1,442,860 (then plastic beverage bottles 1,284,225, cigarette butts 1,227,124); 486,706 volunteers, 7,467,721 lbs, 17,820,206 items total (a record).",
+   "source": "Ocean Conservancy, International Coastal Cleanup '24-25 Report, p.14 'Global Top 10 Items Collected' and p.2 Global Highlights",
+   "url": "https://oceanconservancy.org/wp-content/uploads/2025/09/ICCAnnualReport_Digital.pdf",
+   "verified": "2026-11-30 (PDF read)",
+   "used": "horde_story_bonus_1130"
   }
  ],
  "post_queue": [],
