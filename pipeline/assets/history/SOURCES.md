@@ -46,3 +46,9 @@ Note: images.metmuseum.org and Wikimedia are blocked/rate-limited from the cloud
 - whistler_black_lion_wharf_1859.jpg: James McNeill Whistler, Black Lion Wharf (Thames Set), 1859 (AIC 50837, public domain) [the Thames in 1859]
 - monet_parliament_1900.jpg: Claude Monet, Houses of Parliament, London, 1900-01 (AIC 16584, public domain) [painted later, shown as art]
 - baxter_parliament_1851.jpg: George Baxter, The Houses of Parliament, 1851 (AIC 54199, public domain)
+## E10 The Great Moon Hoax (Nov 30)
+- daumier_newspaper_family_1835.jpg: Honoré-Victorin Daumier, Reading the Newspaper in the Family Circle, c. 1835 (AIC 79905, public domain)
+- daubigny_moonlight_1877.jpg: Charles-François Daubigny, Moonlight at Valmondois, 1877 (AIC 22884, public domain) [cattle under the moon, shown for the 'tiny bison']
+- tischbein_beavers_1800.jpg: Wilhelm Tischbein, Three Beavers Building a Dam, c. 1800 (AIC 186414, public domain)
+- issho_bat_pine.jpg: Issho, A Bat Flying near a Pine Tree, 19th century (AIC 41357, public domain)
+- moonrise_64754.jpg: George Inness, Moonrise, 1891 (AIC 64754, public domain)

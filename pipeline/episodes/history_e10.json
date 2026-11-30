@@ -1,0 +1,385 @@
+{
+ "image": "gus_e10_point_news.jpg",
+ "cx": 0.0,
+ "voice": "bm_george",
+ "speed": 1.08,
+ "pill": "THAT REALLY HAPPENED  •  STORY #10",
+ "accent": [
+  200,
+  160,
+  90
+ ],
+ "hook": [
+  "1835: a newspaper",
+  "found bat-people",
+  "on the moon."
+ ],
+ "hook_emoji": "🌕",
+ "name_line": "Gus, night guard.",
+ "sub_line": "True story  •  sources in caption",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Museum Director",
+  "msg": "GUS. ARE U WHISPERING?",
+  "emoji": "",
+  "color": [
+   236,
+   110,
+   180
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "👕",
+   "New fit"
+  ],
+  [
+   "🪒",
+   "Fix the eyebrows"
+  ],
+  [
+   "💬",
+   "Reply to Maya"
+  ],
+  [
+   "🏋️",
+   "Gym, day 3"
+  ],
+  [
+   "😁",
+   "Fix the smile"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "1835. A New York newspaper reported bat-people on the moon."
+   ],
+   [
+    0.1,
+    "Seen through a giant telescope, it said."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "The director texted. Gus. Stop talking to the exhibits."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Tiny bison. Beavers on two legs. Then winged people. Half bat."
+   ],
+   [
+    0.1,
+    "Edgar Allan Poe: not one person in ten discredited it."
+   ],
+   [
+    0.1,
+    "Yale scientists came for the source journal. It had stopped printing years before."
+   ],
+   [
+    0.1,
+    "September sixteenth: The Sun admitted the hoax. Sales didn't suffer."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "That really happened. Which true story tomorrow night?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "YEAR",
+    "value": "1835",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "ARTICLES",
+    "value": "6",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "1835",
+   "newspaper",
+   "bat-people",
+   "moon",
+   "sun",
+   "telescope",
+   "six",
+   "bison",
+   "beavers",
+   "two",
+   "legs",
+   "bat",
+   "poe",
+   "ten",
+   "yale",
+   "journal",
+   "hoax",
+   "sales"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "THE GREAT MOON HOAX, AUG 1835",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 560,
+   "angle": -3,
+   "size": 54,
+   "hold": 1.6,
+   "delay": 0.4,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "BEAVERS: UPRIGHT",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 800,
+   "angle": 4,
+   "size": 70,
+   "hold": 1.5,
+   "delay": 1.2
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "+10,000 AURA (THE BATS)",
+   "bg": [
+    120,
+    225,
+    120
+   ],
+   "y": 800,
+   "angle": -4,
+   "size": 60,
+   "hold": 1.0,
+   "delay": 3.1,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "-5,000 AURA (YALE)",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 980,
+   "angle": 3,
+   "size": 60,
+   "hold": 1.6,
+   "delay": 2.6
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO BELIEVES EVERY HEADLINE",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1250,
+   "angle": -3,
+   "size": 36,
+   "hold": 3.0,
+   "delay": 1.0,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "1835",
+  "MOON BAT-PEOPLE"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Museum Director",
+  "sub": "boss",
+  "msgs": [
+   [
+    "them",
+    "GUS."
+   ],
+   [
+    "them",
+    "STOP TALKING TO THE EXHIBITS."
+   ],
+   [
+    "me",
+    "this one has moon beavers"
+   ],
+   [
+    "them",
+    "...go on."
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "NEXT TRUE STORY?",
+  "hint": "NAME A STORY YOU WANT"
+ },
+ "beats": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "image": "gus_e10_ex_news.jpg"
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "gus_e10_phone.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "gus_e10_ex_moon.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "gus_e10_ex_beavers.jpg",
+   "delay": 1.0
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "gus_e10_ex_bat.jpg",
+   "delay": 2.9
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "gus_e10_poe.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "gus_e10_yale.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "gus_e10_admit.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "gus_e10_point_news.jpg"
+  }
+ ],
+ "motion": true,
+ "cover_image": "gus_e10_point_news.jpg",
+ "notif_y": 380
+}

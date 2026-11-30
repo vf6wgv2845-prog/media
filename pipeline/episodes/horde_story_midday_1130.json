@@ -1,0 +1,330 @@
+{
+ "image": "wes_b1130m_hook.jpg",
+ "cx": 0.0,
+ "voice": "am_fenrir",
+ "speed": 1.15,
+ "motion": true,
+ "pill": "THE TRASH HORDE  •  BONUS",
+ "accent": [
+  140,
+  255,
+  90
+ ],
+ "hook": [
+  "Booked twice.",
+  "So: a decoy.",
+  "Made of trash bags."
+ ],
+ "hook_emoji": "🗑️",
+ "name_line": "Friday, 6 AM.",
+ "sub_line": "Bonus  •  Day 4 tonight",
+ "stats": [
+  [
+   "Park",
+   4
+  ]
+ ],
+ "notif": {
+  "from": "Brooke",
+  "msg": "6pm patrol. don't be late",
+  "emoji": "",
+  "color": [
+   236,
+   110,
+   160
+  ]
+ },
+ "notif_line": 0,
+ "notif_y": 380,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "27 days.",
+   "Park: 4%"
+  ],
+  "Top comment decides.",
+  [
+   "Start from Day 1,",
+   "it's on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tonight?",
+  "Tell us"
+ ],
+ "options": [
+  [
+   "🤝",
+   "Let Brooke help"
+  ],
+  [
+   "✋",
+   "Tell her no"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Six P M: Cole's office and Brooke's patrol. Same time. So Wes built a decoy. Out of trash bags."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Ranger Cole: Why is a trash bag in my chair. It has better posture than you."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Then the Wrapper Wraith stole the decoy's vest. Now it has two."
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Truce with Cole, or patrol with Brooke? What should Wes do? Real litter you pick up hits the Wraith."
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "24",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "PARK CLEAN",
+    "value": "12%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "HORDE HP",
+    "value": "2,200",
+    "color": [
+     235,
+     80,
+     95
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "six",
+   "cole",
+   "brooke",
+   "decoy",
+   "trash",
+   "bags",
+   "wraith",
+   "vest",
+   "two"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 0,
+   "text": "DECOY WES (BETTER)",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 600,
+   "angle": 4,
+   "size": 70,
+   "hold": 1.6,
+   "delay": 3.4,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "ALL CAPS AGAIN",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 64,
+   "hold": 1.6,
+   "delay": 1.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "VESTS STOLEN: 2",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 1420,
+   "angle": -4,
+   "size": 70,
+   "hold": 1.6,
+   "delay": 2.3
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "WRAPPER WRAITH: 2,200 HP. REAL HITS: 0",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1420,
+   "angle": 3,
+   "size": 34,
+   "hold": 1.9,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 585,
+   "angle": -3,
+   "size": 66,
+   "hold": 2.0,
+   "delay": 0.3,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND TO THE FRIEND WHO DOUBLE-BOOKS EVERYTHING",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1250,
+   "angle": -3,
+   "size": 34,
+   "hold": 2.6,
+   "delay": 0.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "DECOY WES"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Ranger Cole",
+  "sub": "his boss (her bf)",
+  "msgs": [
+   [
+    "them",
+    "WES."
+   ],
+   [
+    "them",
+    "WHY IS A TRASH BAG IN MY CHAIR."
+   ],
+   [
+    "them",
+    "IT HAS BETTER POSTURE THAN YOU."
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "WHAT NOW?",
+  "hint": "TRUCE  or  PATROL W/ BROOKE"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "wes_b1130m_cole.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "wes_b1130m_wraith.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "wes_b1130m_hook.jpg"
+  }
+ ],
+ "cover_image": "wes_b1130m_hook.jpg"
+}

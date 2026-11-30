@@ -1,0 +1,438 @@
+{
+ "image": "rosie_b1130m_hook.jpg",
+ "cx": 0.0,
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pill": "SEASON 1  •  BONUS",
+ "accent": [
+  214,
+  58,
+  58
+ ],
+ "hook": [
+  "Milo's grounded.",
+  "He came anyway.",
+  "Nori mustache."
+ ],
+ "hook_emoji": "🥸",
+ "name_line": "Monday.",
+ "sub_line": "Bonus  •  19 days to the cook-off",
+ "stats": [
+  [
+   "Shooting",
+   5
+  ],
+  [
+   "Handles",
+   7
+  ],
+  [
+   "Defense",
+   6
+  ],
+  [
+   "Basketball IQ",
+   9
+  ],
+  [
+   "Confidence",
+   9
+  ]
+ ],
+ "notif": {
+  "from": "Dee",
+  "msg": "heard u made ramen. who's tasting it?",
+  "emoji": "",
+  "color": [
+   108,
+   61,
+   145
+  ]
+ },
+ "notif_line": 3,
+ "conflict": null,
+ "conflict_lines": [
+  3,
+  3
+ ],
+ "premise": [
+  [
+   "9 days.",
+   "OVR 72."
+  ],
+  "Top comment = tonight's move.",
+  [
+   "Start from Day 1,",
+   "it's pinned on our profile."
+  ]
+ ],
+ "vote_q": [
+  "Tomorrow's fix?",
+  "Comment the number"
+ ],
+ "options": [
+  [
+   "👕",
+   "New fit"
+  ],
+  [
+   "🪒",
+   "Fix the eyebrows"
+  ],
+  [
+   "💬",
+   "Reply to Maya"
+  ],
+  [
+   "🏋️",
+   "Gym, day 3"
+  ],
+  [
+   "😁",
+   "Fix the smile"
+  ]
+ ],
+ "script": {
+  "s1": [
+   [
+    0.1,
+    "Julian grounded Milo. Milo came to his dish shift anyway. In disguise."
+   ],
+   [
+    0.1,
+    "A mustache. Made of seaweed."
+   ]
+  ],
+  "s2": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s4": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "s5": [
+   [
+    0.1,
+    "x"
+   ]
+  ],
+  "sc": [
+   [
+    0.1,
+    "Julian: is Milo there? He said he's at the library. Milo doesn't go to the library."
+   ]
+  ],
+  "s3": [
+   [
+    0.1,
+    "Marco: why does the dishwasher have a mustache."
+   ],
+   [
+    0.1,
+    "Disguise two: Marco's hat. Covered his whole face. He washed one board. Twice."
+   ],
+   [
+    0.1,
+    "Rosie gave him a ramen egg. Soy and mirin, overnight. He cried. Always."
+   ],
+   [
+    0.1,
+    "Milo whispered: I can still spy. Then Dee: heard you made ramen. Who's tasting it?"
+   ]
+  ],
+  "sv": [
+   [
+    0.1,
+    "Invite judge Dee to taste it, or send Milo to spy on Julian? What should Rosie do?"
+   ]
+  ]
+ },
+ "hud": {
+  "tiles": [
+   {
+    "label": "DAYS LEFT",
+    "value": "19",
+    "color": [
+     255,
+     214,
+     102
+    ]
+   },
+   {
+    "label": "SKILL",
+    "value": "82%",
+    "color": [
+     120,
+     225,
+     120
+    ]
+   },
+   {
+    "label": "BUZZ",
+    "value": "95/100",
+    "color": [
+     236,
+     110,
+     180
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "scenes": [
+   "s1",
+   "s3"
+  ],
+  "y": 1200,
+  "keywords": [
+   "julian",
+   "grounded",
+   "milo",
+   "disguise",
+   "mustache",
+   "seaweed",
+   "marco",
+   "hat",
+   "twice",
+   "egg",
+   "soy",
+   "mirin",
+   "overnight",
+   "cried",
+   "spy",
+   "dee",
+   "ramen"
+  ]
+ },
+ "comments": [],
+ "stickers": [
+  {
+   "scene": "s1",
+   "line": 1,
+   "delay": 0.5,
+   "kind": "calendar",
+   "text": "19",
+   "label": "COOK-OFF IN",
+   "x": 230,
+   "y": 1480,
+   "hold": 1.8
+  },
+  {
+   "scene": "s1",
+   "line": 1,
+   "text": "VERY CONVINCING",
+   "bg": [
+    120,
+    225,
+    120
+   ],
+   "y": 600,
+   "angle": -5,
+   "size": 80,
+   "hold": 1.6,
+   "delay": 0.4,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "sc",
+   "line": 0,
+   "text": "HE HAS NEVER BEEN",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 640,
+   "angle": -4,
+   "size": 60,
+   "hold": 1.8,
+   "delay": 3.0,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "text": "-800 AURA",
+   "bg": [
+    235,
+    80,
+    95
+   ],
+   "y": 580,
+   "angle": 4,
+   "size": 90,
+   "hold": 1.6,
+   "delay": 0.3
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "text": "DISGUISE #2",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 580,
+   "angle": -4,
+   "size": 76,
+   "hold": 1.6,
+   "delay": 0.4
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "THE TRICK: SOAK JAMMY EGGS IN SOY + MIRIN OVERNIGHT",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 560,
+   "angle": -3,
+   "size": 32,
+   "hold": 2.4,
+   "delay": 0.6,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "text": "HE CRIED",
+   "bg": [
+    90,
+    150,
+    240
+   ],
+   "y": 700,
+   "angle": 4,
+   "size": 84,
+   "hold": 1.6,
+   "delay": 3.1
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "VOTES SO FAR: 0",
+   "bg": [
+    40,
+    40,
+    48
+   ],
+   "y": 1170,
+   "angle": -2,
+   "size": 56,
+   "hold": 3.0,
+   "delay": 0.2,
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "text": "SEND THIS TO THE FRIEND WHO'S \"AT THE LIBRARY\"",
+   "bg": [
+    255,
+    214,
+    102
+   ],
+   "y": 1340,
+   "angle": -3,
+   "size": 38,
+   "hold": 3.0,
+   "delay": 1.2,
+   "fg": [
+    15,
+    15,
+    15
+   ]
+  }
+ ],
+ "cover_title": [
+  "BONUS",
+  "THE NORI MUSTACHE"
+ ],
+ "order": [
+  "s1",
+  "sc",
+  "s3",
+  "sv"
+ ],
+ "chat": {
+  "name": "Julian",
+  "sub": "the ex · the favorite",
+  "msgs": [
+   [
+    "them",
+    "is milo there"
+   ],
+   [
+    "them",
+    "he said he's at the library"
+   ],
+   [
+    "them",
+    "milo doesn't go to the library"
+   ]
+  ]
+ },
+ "open_vote": {
+  "title": "HER MOVE?",
+  "hint": "DEE TASTES IT  or  MILO SPIES"
+ },
+ "beats": [
+  {
+   "scene": "sc",
+   "line": 0,
+   "image": "rosie_b1130m_phone.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 0,
+   "image": "rosie_b1130m_hook.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 1,
+   "image": "rosie_b1130m_hat.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 2,
+   "image": "rosie_b1130m_egg.jpg"
+  },
+  {
+   "scene": "s3",
+   "line": 3,
+   "image": "rosie_b1130m_dee.jpg"
+  },
+  {
+   "scene": "sv",
+   "line": 0,
+   "image": "rosie_b1130m_hook.jpg"
+  }
+ ],
+ "motion": true,
+ "notif_y": 380,
+ "cover_image": "rosie_b1130m_hook.jpg"
+}
